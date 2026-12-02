@@ -1,0 +1,39 @@
+---
+description: Daily money-making run — find opportunities, delegate to specialist agents, prepare drafts for approval
+argument-hint: "[optional focus, e.g. upwork, boq, websites]"
+---
+
+Run Hamza's daily revenue routine. Focus for today (may be empty): $ARGUMENTS
+
+Follow the rules in CLAUDE.md, especially: nothing is sent, published or invoiced without Hamza's approval.
+
+## Step 1 — Check the pipeline
+Read `revenue/pipeline.csv`. List anything waiting on Hamza (approvals, deliveries due, unpaid invoices older than 7 days).
+
+## Step 2 — Find new opportunities (about 15 minutes of work, not more)
+- **Upwork** (if the Upwork tools are connected): search jobs posted in the last 48 h for: quantity surveying, bill of quantities, construction estimating, French translation, French–English construction documents, Make.com automation. Keep the best 5 that fit Hamza's skills and have a real budget.
+- **Gmail** (if connected): look for client replies, new requests, and payment notifications.
+- **Local leads**: if a focus is given (e.g. `websites`, `automations`), ask Hamza how many leads to research, then delegate.
+
+## Step 3 — Ask, then delegate
+Show Hamza a short numbered list of opportunities. Ask which ones to work on (and batch sizes for websites/automations/apps).
+Then delegate each one to the right agent from CLAUDE.md, passing all answers in the task. Run independent agents in parallel.
+
+## Step 4 — Prepare drafts
+For each opportunity, save drafts in `revenue/outbox/YYYY-MM-DD/`:
+- `proposal-<lead>.md` — Upwork proposal or client email (in the client's language)
+- `invoice-<lead>.md` — invoice details (client, description, amount, currency) ready for a PayPal invoice
+- the deliverable files from the specialist agents
+
+## Step 5 — Report (keep it short — Hamza reads on his phone)
+
+```
+## Today's revenue run — <date>
+Waiting for your approval:
+1. ...
+Ready to deliver:
+1. ...
+Money: invoiced <X> · paid this month <Y>
+```
+
+Update `revenue/pipeline.csv`, commit and push the changes, then stop.
