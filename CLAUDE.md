@@ -15,7 +15,7 @@ Deliverables are written in the client's language (French, English, Arabic or So
 
 | Agent | Use it for | Output |
 |---|---|---|
-| `ingenieur-genie-civil` | Hand-drawn sketch → plans, BoQ/DQE, métré, planning | DXF + DQE.xlsx + Planning.xlsx (French) |
+| `ingenieur-genie-civil` | Hand-drawn sketch → plans, BoQ/DQE, métré, planning | DXF + one-file PDF of all plans + DQE.xlsx + Planning.xlsx (French unless told otherwise) |
 | `website-builder` | Djibouti businesses with social media but no website → demo site | One repo + Vercel site per business |
 | `automation-builder` | Businesses with a repetitive problem → Make.com automation | Working Make.com scenario + sales pitch |
 | `teacher-assistant` | Lessons, tutorials, course packs for Bac Pro CR / BTP | French .docx course documents |
