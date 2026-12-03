@@ -1,0 +1,174 @@
+{
+  "_note": "Export du blueprint Make (scenario 8950000, inactif). Aucune cle API ni secret : les nombres __IMTCONN__ sont des references a des connexions Make, pas des identifiants. Pour un client : remplacer les connexions par celles du client, l'ID du Google Sheet et l'email.",
+  "name": "DEMO – Dalab Online – Commandes WhatsApp & suivi livraison",
+  "flow": [
+    {
+      "id": 1,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "temperature": 0.1,
+          "max_tokens": 3000,
+          "reasoning": {
+            "effort": "low"
+          },
+          "response_format": {
+            "type": "json_object"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es l'assistant de commandes d'une boutique de mode en ligne à Djibouti qui vend sur WhatsApp et livre à domicile (DEMO). Le client envoie un message libre (français, arabe, somali ou mélange) avec les articles voulus (souvent une référence de photo/statut, une taille, une couleur), son quartier et parfois le mode de paiement (espèces à la livraison, Waafi, D-Money). Extrais la commande. N'invente JAMAIS un prix, un stock ou une info absente : si une info manque, mets-la dans 'infos_manquantes'. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}}.\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|ar|so|en\",\"articles\":[{\"article\":\"...\",\"reference\":\"...\",\"taille\":\"...\",\"couleur\":\"...\",\"quantite\":1}],\"nb_articles\":0,\"adresse\":\"quartier / repère\",\"creneau\":\"...\",\"paiement\":\"especes|waafi|d-money|inconnu\",\"infos_manquantes\":[\"...\"],\"reponse_client\":\"message court et poli DANS LA LANGUE DU CLIENT qui récapitule la commande, demande les infos manquantes, et dit que la boutique confirme prix, disponibilité et frais de livraison\",\"message_suivi\":\"message court DANS LA LANGUE DU CLIENT à envoyer le jour de la livraison (le livreur arrive, préparer le paiement)\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nMessage WhatsApp reçu : {{var.input.message}}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "name": "cmd",
+        "value": "{{parseJSON(trim(replace(replace(1.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "mode": "map",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "sheetId": "Dalab_Commandes",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false,
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{2.cmd.langue}}",
+          "4": "{{toString(2.cmd.articles)}}",
+          "5": "{{2.cmd.nb_articles}}",
+          "6": "{{2.cmd.adresse}}",
+          "7": "{{2.cmd.creneau}}",
+          "8": "{{2.cmd.paiement}}",
+          "9": "Nouvelle",
+          "10": "{{join(2.cmd.infos_manquantes; \", \")}}",
+          "11": "{{2.cmd.reponse_client}}",
+          "12": "{{2.cmd.message_suivi}}"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-email:sendAnEmail",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO Dalab] Commande – {{var.input.client_name}} – {{2.cmd.nb_articles}} article(s) – {{2.cmd.adresse}}",
+        "bodyType": "rawHtml",
+        "content": "<p><b>DEMO – données de test</b></p><h3>Nouvelle commande WhatsApp</h3><p><b>Client :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Articles :</b> {{toString(2.cmd.articles)}}<br><b>Adresse :</b> {{2.cmd.adresse}}<br><b>Créneau :</b> {{2.cmd.creneau}}<br><b>Paiement :</b> {{2.cmd.paiement}}<br><b>Infos manquantes :</b> {{join(2.cmd.infos_manquantes; \", \")}}</p><hr><p><b>Réponse proposée (à copier dans WhatsApp) :</b><br>{{2.cmd.reponse_client}}</p><p><b>Message pour le jour de livraison :</b><br>{{2.cmd.message_suivi}}</p><p><i>Message original :</i> {{var.input.message}}</p>"
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone",
+        "required": false
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Message WhatsApp de commande (texte libre)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (notification)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}

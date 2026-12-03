@@ -2,3 +2,6 @@ date,stream,client_or_lead,status,next_action,value_djf,value_usd,paid
 2026-12-02,websites,VOGUE Djibouti,proposal_drafted,Hamza: make demo public + send DM,75000,,no
 2026-12-02,websites,Clinique Moukaram,proposal_drafted,Hamza: check FB page still active + send,75000,,no
 2026-12-02,websites,Pharmacie Al-Ouma,proposal_drafted,Hamza: make demo public + send DM,50000,,no
+2026-12-03,automations,Le Fournil de Djibouti,proposal_drafted,Hamza: Run once scenario 8949990 + find contact + send pitch,45000,,no
+2026-12-03,automations,Dalab Online,proposal_drafted,Hamza: Run once scenario 8950000 + send pitch,45000,,no
+2026-12-03,automations,A.C. Ries location,proposal_drafted,Hamza: Run once 8950001 + check acries.com has no booking form + send,45000,,no

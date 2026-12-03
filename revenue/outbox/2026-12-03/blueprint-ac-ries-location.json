@@ -1,0 +1,175 @@
+{
+  "_note": "Export du blueprint Make (scenario 8950001, inactif). Aucune cle API ni secret : les nombres __IMTCONN__ sont des references a des connexions Make, pas des identifiants. Pour un client : remplacer les connexions par celles du client, l'ID du Google Sheet et l'email.",
+  "name": "DEMO – A.C. Ries Location – Demandes de réservation véhicule",
+  "flow": [
+    {
+      "id": 1,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "temperature": 0.1,
+          "max_tokens": 3000,
+          "reasoning": {
+            "effort": "low"
+          },
+          "response_format": {
+            "type": "json_object"
+          },
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es l'assistant réservations d'une agence de location de véhicules à Djibouti, avec ou sans chauffeur (DEMO). Le client envoie une demande libre (français, arabe, somali ou anglais : expatriés, ONG, entreprises). Extrais la demande. Calcule le nombre de jours entre date de début et date de fin (inclus) si les deux sont connues. N'invente JAMAIS un tarif ou une disponibilité : si une info manque, mets-la dans 'infos_manquantes'. Documents standards à demander : permis de conduire valide et pièce d'identité/passeport si sans chauffeur ; pièce d'identité si avec chauffeur ; la caution est fixée par l'agence. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}}.\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|ar|so|en\",\"categorie\":\"citadine|berline|4x4|minibus|utilitaire|inconnu\",\"avec_chauffeur\":\"oui|non|inconnu\",\"date_debut\":\"YYYY-MM-DD\",\"date_fin\":\"YYYY-MM-DD\",\"nb_jours\":0,\"lieu_prise_en_charge\":\"...\",\"destination_usage\":\"ville|intérieur du pays|...\",\"documents\":[\"...\"],\"infos_manquantes\":[\"...\"],\"reponse_client\":\"message court et poli DANS LA LANGUE DU CLIENT qui récapitule la demande, liste les documents à préparer, pose les questions manquantes et dit que l'agence confirme disponibilité et tarif\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nDemande reçue : {{var.input.message}}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "name": "resa",
+        "value": "{{parseJSON(trim(replace(replace(1.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "mode": "map",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "sheetId": "ACRies_Reservations",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false,
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{2.resa.langue}}",
+          "4": "{{2.resa.categorie}}",
+          "5": "{{2.resa.avec_chauffeur}}",
+          "6": "{{2.resa.date_debut}}",
+          "7": "{{2.resa.date_fin}}",
+          "8": "{{2.resa.nb_jours}}",
+          "9": "{{2.resa.lieu_prise_en_charge}}",
+          "10": "{{2.resa.destination_usage}}",
+          "11": "{{join(2.resa.documents; \", \")}}",
+          "12": "{{join(2.resa.infos_manquantes; \", \")}}",
+          "13": "{{2.resa.reponse_client}}"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-email:sendAnEmail",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO A.C. Ries] Demande – {{var.input.client_name}} – {{2.resa.categorie}} – {{2.resa.date_debut}} ({{2.resa.nb_jours}} j)",
+        "bodyType": "rawHtml",
+        "content": "<p><b>DEMO – données de test</b></p><h3>Nouvelle demande de location</h3><p><b>Client :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Véhicule :</b> {{2.resa.categorie}} – avec chauffeur : {{2.resa.avec_chauffeur}}<br><b>Du</b> {{2.resa.date_debut}} <b>au</b> {{2.resa.date_fin}} ({{2.resa.nb_jours}} jours)<br><b>Prise en charge :</b> {{2.resa.lieu_prise_en_charge}}<br><b>Usage :</b> {{2.resa.destination_usage}}<br><b>Documents :</b> {{join(2.resa.documents; \", \")}}<br><b>Infos manquantes :</b> {{join(2.resa.infos_manquantes; \", \")}}</p><hr><p><b>Réponse proposée au client :</b><br>{{2.resa.reponse_client}}</p><p><i>Message original :</i> {{var.input.message}}</p>"
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone",
+        "required": false
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Demande de réservation (texte libre)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (notification)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}
