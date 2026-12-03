@@ -20,6 +20,11 @@ Deliverables are written in the client's language (French, English, Arabic or So
 | `automation-builder` | Businesses with a repetitive problem → Make.com automation | Working Make.com scenario + sales pitch |
 | `teacher-assistant` | Lessons, tutorials, course packs for Bac Pro CR / BTP | French .docx course documents |
 | `android-app-factory` | Offline money-making Android apps | Signed APK/AAB + store listing |
+| `tender-hunter` | Appels d'offres, AMI, consultancies (Djibouti, World Bank, UN, AfDB…) | Ranked tender list + draft bid dossier |
+| `upwork-scout` | Upwork job search (read-only) + proposal drafts | Jobs table + `proposal-upwork-*.md` |
+| `ngo-document-services` | NGO/UN/firm translations (FR/EN/AR/SO), reports, proposals, NGO consultancy leads | .docx deliverables + cover letters |
+| `digital-product-maker` | Construction templates and bundles for Payhip | Excel/Word product + listing + cover |
+| `kdp-book-builder` | Books/workbooks for Amazon KDP as "Dicin" | Interior PDF + cover + KDP listing |
 
 Routing rules:
 - BoQ, DQE, métré, plans, croquis, DXF, planning de chantier → `ingenieur-genie-civil`
@@ -27,7 +32,12 @@ Routing rules:
 - "Business wastes time on manual work (orders, bookings, invoices, follow-ups)" → `automation-builder`
 - Courses, lessons, exercises, course packs to sell → `teacher-assistant`
 - App ideas → `android-app-factory`
-- Translation, reports, proposals, cover letters, NGO documents → do it yourself in the main session (no specialist needed)
+- Tenders, appels d'offres, marchés publics, bid dossiers → `tender-hunter` (works DQE still → `ingenieur-genie-civil`)
+- Upwork search and proposals → `upwork-scout`
+- Translation, NGO/donor documents, reports, grant proposals, NGO consultancy leads → `ngo-document-services`
+- Payhip templates / downloadable products → `digital-product-maker`
+- KDP books, ebooks, workbooks → `kdp-book-builder`
+- Short one-off cover letters or replies → do it yourself in the main session
 
 Important: subagents cannot start other subagents and cannot ask Hamza questions mid-run.
 So **you** ask Hamza every question (batch size, which ideas, prices) **before** delegating,

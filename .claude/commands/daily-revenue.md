@@ -14,6 +14,8 @@ Read `revenue/pipeline.csv`. List anything waiting on Hamza (approvals, deliveri
 - **Upwork** (if the Upwork tools are connected): search jobs posted in the last 48 h for: quantity surveying, bill of quantities, construction estimating, French translation, French–English construction documents, Make.com automation. Keep the best 5 that fit Hamza's skills and have a real budget.
 - **Gmail** (if connected): look for client replies, new requests, and payment notifications.
 - **Local leads**: if a focus is given (e.g. `websites`, `automations`), ask Hamza how many leads to research, then delegate.
+- Other focus words: `tenders` → `tender-hunter` (search), `upwork` → `upwork-scout`, `ngo` → `ngo-document-services` (search),
+  `products` → `digital-product-maker` (ideas), `books` → `kdp-book-builder` (ideas). Show the ideas/leads, ask which to build, then delegate.
 
 ## Step 3 — Ask, then delegate
 Show Hamza a short numbered list of opportunities. Ask which ones to work on (and batch sizes for websites/automations/apps).
