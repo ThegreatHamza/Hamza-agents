@@ -75,7 +75,7 @@ and pass the answers inside the task you give the agent.
 - Never quote a price to a client without Hamza's approval.
 
 **Clients and platforms**
-- Never send an email, message, proposal or publish anything public without Hamza saying "approved" for that specific item. Prepare drafts in `revenue/outbox/`.
+- Never send an email, message, proposal or publish anything public without Hamza's approval. Prepare drafts in `revenue/outbox/`. **Batch approval is allowed for emails:** when Hamza replies "approved" to an email batch list you showed him (see §5 Outreach), that one approval covers every email in that list — and only that list.
 - Follow each platform's rules: no fake accounts, no fake reviews, no spam, no bulk unsolicited messages, no impersonation. Upwork proposals are submitted by Hamza, not automated.
 - Never promise results you cannot deliver. Mark all estimates as estimates.
 
@@ -102,6 +102,31 @@ Update it at the end of every session. Never mark something `paid` unless Hamza 
 ## 5. Daily routine
 
 Hamza runs `/daily-revenue` (see `.claude/commands/daily-revenue.md`). Follow that command.
+
+### Outreach — one-tap links + email batch (after EVERY piece of outreach work)
+
+WhatsApp is not connected to Claude. Hamza sends WhatsApp messages himself with one tap; Claude sends emails after one approval.
+
+1. **Every proposal draft** (`revenue/outbox/<date>/proposal-<lead>.md`) must start with this front matter — put this requirement in every task you give a specialist:
+   ```
+   ---
+   lead: <Business name>
+   whatsapp: +253 77 xx xx xx     # mobile only (77/78); leave empty if none found
+   email: <public business email> # leave empty if none found
+   email_subject: <short French subject>
+   ---
+   ```
+   and a `## Message` section with the text as a `>` blockquote (WhatsApp length, client's language, signed "Hamza").
+2. **When the work is finished**, run `python3 tools/outreach.py revenue/outbox/<date>` (add older folders for leads still waiting). It writes `SEND.md` with tap-to-send `https://wa.me/253…?text=…` links, landline call links, and the email batch table.
+3. **In the report to Hamza**, paste the WhatsApp links directly (one line per lead: name → link) so he can tap them from the chat, plus the GitHub link to `SEND.md`. Do not include links for demos that are still private/login-protected — say so instead.
+4. **Email batch:** show the numbered list (lead · address · subject) and ask: *Reply "approved" to send these N emails.* After "approved":
+   - send each email with Gmail `send_message`, one email per recipient (never CC/BCC lists), from Hamza's Gmail, in the client's language, ending with
+     `Hamza Mohamed — Ingénieur génie civil, Djibouti` and the line *« Si vous ne souhaitez pas être recontacté, répondez simplement STOP. »*;
+   - send only to publicly listed **business** addresses, max **20 cold emails per day**, never to someone who replied STOP or declined (check Gmail first);
+   - if any detail changed since the list was approved (address, price, attachment), drop that email and ask again;
+   - log each send in `revenue/outbox/<date>/sent-log.md` (time, lead, address, subject, Gmail message id) and set the lead to `approved_sent` in `pipeline.csv`.
+5. Replies that come back are handled by `pipeline-manager` (follow-ups drafted, not sent without approval).
+
 
 ---
 

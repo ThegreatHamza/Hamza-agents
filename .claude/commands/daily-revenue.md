@@ -28,10 +28,19 @@ For each opportunity, save drafts in `revenue/outbox/YYYY-MM-DD/`:
 - `invoice-<lead>.md` — invoice details (client, description, amount, currency) ready for a PayPal invoice
 - the deliverable files from the specialist agents
 
+## Step 4 bis — Outreach (one-tap links + email batch)
+Follow "Outreach" in CLAUDE.md §5: make sure every proposal has the front matter, run
+`python3 tools/outreach.py revenue/outbox/<today> <older folders with waiting leads>`, then put the
+WhatsApp links and the email batch list in the report.
+
 ## Step 5 — Report (keep it short — Hamza reads on his phone)
 
 ```
 ## Today's revenue run — <date>
+📲 Send now on WhatsApp (tap → Send):
+1. <Lead> → <wa.me link>
+✉️ Emails ready — reply "approved" to send all N:
+1. <Lead> · <address> · <subject>
 Waiting for your approval:
 1. ...
 Ready to deliver:
