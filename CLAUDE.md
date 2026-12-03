@@ -25,6 +25,11 @@ Deliverables are written in the client's language (French, English, Arabic or So
 | `ngo-document-services` | NGO/UN/firm translations (FR/EN/AR/SO), reports, proposals, NGO consultancy leads | .docx deliverables + cover letters |
 | `digital-product-maker` | Construction templates and bundles for Payhip | Excel/Word product + listing + cover |
 | `kdp-book-builder` | Books/workbooks for Amazon KDP as "Dicin" | Interior PDF + cover + KDP listing |
+| `content-studio` | Faceless short videos, posts, carousels promoting Hamza's services/products | Ready-to-post content pack (Hamza posts) |
+| `pipeline-manager` | Follow-ups, payment reminders, invoice drafts, revenue reports | Draft messages + monthly report |
+| `cyber-checkup` | Passive, consent-based security check-up + staff awareness training | Security report + training + pitch |
+| `materials-price-bulletin` | Sourced Djibouti construction price database + monthly bulletin to sell | prices.xlsx + monthly PDF bulletin |
+| `local-seo-optimizer` | Google Maps / social profile audits and optimisation for local businesses | Audit + optimised profile + pitch |
 
 Routing rules:
 - BoQ, DQE, métré, plans, croquis, DXF, planning de chantier → `ingenieur-genie-civil`
@@ -37,6 +42,11 @@ Routing rules:
 - Translation, NGO/donor documents, reports, grant proposals, NGO consultancy leads → `ngo-document-services`
 - Payhip templates / downloadable products → `digital-product-maker`
 - KDP books, ebooks, workbooks → `kdp-book-builder`
+- Videos, social posts, marketing, content calendar → `content-studio`
+- Follow-ups, unpaid invoices, reminders, revenue reports → `pipeline-manager`
+- Cybersecurity check-ups, security training → `cyber-checkup` (client mode only with written authorisation)
+- Material prices, unit rates, price bulletin → `materials-price-bulletin`
+- Google Maps / Business Profile, local SEO, social profile fixes → `local-seo-optimizer`
 - Short one-off cover letters or replies → do it yourself in the main session
 
 Important: subagents cannot start other subagents and cannot ask Hamza questions mid-run.

@@ -15,7 +15,8 @@ Read `revenue/pipeline.csv`. List anything waiting on Hamza (approvals, deliveri
 - **Gmail** (if connected): look for client replies, new requests, and payment notifications.
 - **Local leads**: if a focus is given (e.g. `websites`, `automations`), ask Hamza how many leads to research, then delegate.
 - Other focus words: `tenders` → `tender-hunter` (search), `upwork` → `upwork-scout`, `ngo` → `ngo-document-services` (search),
-  `products` → `digital-product-maker` (ideas), `books` → `kdp-book-builder` (ideas). Show the ideas/leads, ask which to build, then delegate.
+  `products` → `digital-product-maker` (ideas), `books` → `kdp-book-builder` (ideas), `content` → `content-studio`, `followup` → `pipeline-manager`,
+  `cyber` → `cyber-checkup` (leads), `prices` → `materials-price-bulletin`, `seo` → `local-seo-optimizer`. Show the ideas/leads, ask which to build, then delegate.
 
 ## Step 3 — Ask, then delegate
 Show Hamza a short numbered list of opportunities. Ask which ones to work on (and batch sizes for websites/automations/apps).
