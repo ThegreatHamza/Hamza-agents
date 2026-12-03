@@ -18,7 +18,7 @@
 > Bonjour,
 > Je m'appelle Hamza, je crée des sites web pour des établissements à Djibouti. La Clinique Moukaram n'a pas encore de site internet, alors j'ai préparé une maquette gratuite pour vous montrer comment vos patients pourraient trouver facilement vos services, votre adresse et votre numéro :
 > https://demo-clinique-moukaram-djibouti.vercel.app/
-> C'est une démonstration non officielle : les horaires, spécialités et photos sont à compléter avec vous. Si cela vous intéresse : création [PRIX À VALIDER PAR HAMZA] + hébergement/maintenance [PRIX À VALIDER PAR HAMZA] par mois.
+> C'est une démonstration non officielle : les horaires, spécialités et photos sont à compléter avec vous. Si cela vous intéresse : création 75 000 DJF (paiement unique) + hébergement/maintenance 5 000 DJF par mois (nom de domaine en option).
 > Je serais ravi d'en discuter à votre convenance. Cordialement, Hamza.
 
 ## Notes pour Hamza

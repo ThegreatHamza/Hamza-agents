@@ -18,7 +18,7 @@
 > Bonjour,
 > Je m'appelle Hamza, je crée des sites web pour des commerces à Djibouti. La Pharmacie Al-Ouma n'a pas encore de site, alors j'ai préparé une maquette gratuite pour montrer comment les habitants de Balbala pourraient trouver votre adresse, vos horaires et vous appeler en un clic :
 > https://demo-pharmacie-al-ouma-djibouti.vercel.app/
-> C'est une démonstration non officielle, avec des images provisoires. Si elle vous plaît, je peux la finaliser avec vous : création [PRIX À VALIDER PAR HAMZA] + hébergement/maintenance [PRIX À VALIDER PAR HAMZA] par mois.
+> C'est une démonstration non officielle, avec des images provisoires. Si elle vous plaît, je peux la finaliser avec vous : création 50 000 DJF (paiement unique) + hébergement/maintenance 5 000 DJF par mois (nom de domaine en option).
 > Merci pour votre temps, et bonne journée !
 
 ## Notes pour Hamza

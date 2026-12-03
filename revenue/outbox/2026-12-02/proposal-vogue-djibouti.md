@@ -18,7 +18,7 @@
 > Bonjour l'équipe VOGUE,
 > Je m'appelle Hamza, je réalise des sites web pour des établissements à Djibouti. J'ai remarqué que VOGUE est très actif sur Instagram mais n'a pas encore de site, alors j'ai préparé une maquette gratuite pour vous montrer ce que cela pourrait donner (menu, réservation WhatsApp, horaires, plan) :
 > https://demo-vogue-djibouti.vercel.app/
-> Il s'agit d'une démonstration non officielle, avec des images provisoires à remplacer par vos photos. Si elle vous plaît, je peux la finaliser avec votre logo et votre carte : création [PRIX À VALIDER PAR HAMZA] + hébergement/maintenance [PRIX À VALIDER PAR HAMZA] par mois.
+> Il s'agit d'une démonstration non officielle, avec des images provisoires à remplacer par vos photos. Si elle vous plaît, je peux la finaliser avec votre logo et votre carte : création 75 000 DJF (paiement unique) + hébergement/maintenance 5 000 DJF par mois (nom de domaine en option).
 > Je reste disponible pour en parler quand cela vous convient. Bonne journée !
 
 ## Notes pour Hamza
