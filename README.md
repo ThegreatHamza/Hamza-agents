@@ -1,11 +1,13 @@
 # hamza-agents
 
-Hamza's Claude Code "agent HQ": one orchestrator plus five specialist subagents.
+Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
 
 ## How to use
 1. Open **Claude Code on the web** and start a session on this repo.
 2. Type `/daily-revenue` for the daily money-making run, or just ask for something
    (for example "make a DQE from this sketch" or "build 3 websites for Djibouti cafés").
+   For jobs: `/apply-jobs 5` prepares 5 applications in Djibouti; `/apply-jobs 3 remote` looks for remote jobs.
+   Open `revenue/outbox/<date>/candidatures/APPROVE.md` on your phone and tap each link to send.
 3. The orchestrator (`CLAUDE.md`) picks the right agent, prepares the work, and asks for your approval
    before anything is sent, published or invoiced.
 
@@ -18,7 +20,11 @@ Hamza's Claude Code "agent HQ": one orchestrator plus five specialist subagents.
 | `.claude/agents/automation-builder.md` | Make.com automations with free OpenRouter AI |
 | `.claude/agents/teacher-assistant.md` | Bac Pro CR lessons, exercises and course packs (French .docx) |
 | `.claude/agents/android-app-factory.md` | Offline Android apps, signed APK/AAB |
+| `.claude/agents/job-applicant.md` | Job applications with your CV: one-click WhatsApp links and Gmail drafts |
 | `.claude/commands/daily-revenue.md` | The `/daily-revenue` routine |
+| `.claude/commands/apply-jobs.md` | `/apply-jobs 5` (Djibouti) or `/apply-jobs 3 Ethiopia` |
+| `tools/build_applications.py` | Builds the one-tap approval page for a batch of applications |
+| `revenue/applications.csv` | Every job application and its status |
 | `revenue/pipeline.csv` | Every lead, proposal, invoice and payment |
 | `revenue/outbox/` | Drafts waiting for your approval |
 | `exemples-cours/` | Your own Word lessons, used as the style model |

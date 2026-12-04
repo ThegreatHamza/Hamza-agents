@@ -20,6 +20,7 @@ Deliverables are written in the client's language (French, English, Arabic or So
 | `automation-builder` | Businesses with a repetitive problem → Make.com automation | Working Make.com scenario + sales pitch |
 | `teacher-assistant` | Lessons, tutorials, course packs for Bac Pro CR / BTP | French .docx course documents |
 | `android-app-factory` | Offline money-making Android apps | Signed APK/AAB + store listing |
+| `job-applicant` | Job offers for Hamza (Djibouti first) → tailored applications with his CV and portfolio | One-click WhatsApp links + Gmail drafts + `APPROVE.md` |
 
 Routing rules:
 - BoQ, DQE, métré, plans, croquis, DXF, planning de chantier → `ingenieur-genie-civil`
@@ -27,6 +28,7 @@ Routing rules:
 - "Business wastes time on manual work (orders, bookings, invoices, follow-ups)" → `automation-builder`
 - Courses, lessons, exercises, course packs to sell → `teacher-assistant`
 - App ideas → `android-app-factory`
+- Job offers, "apply to jobs", "send my CV", candidatures, recrutement → `job-applicant` (ask Hamza how many applications and, if not Djibouti, where; or he runs `/apply-jobs <number> [scope]`)
 - Translation, reports, proposals, cover letters, NGO documents → do it yourself in the main session (no specialist needed)
 
 Important: subagents cannot start other subagents and cannot ask Hamza questions mid-run.
@@ -82,6 +84,8 @@ Update it at the end of every session. Never mark something `paid` unless Hamza 
 ## 5. Daily routine
 
 Hamza runs `/daily-revenue` (see `.claude/commands/daily-revenue.md`). Follow that command.
+For job applications he runs `/apply-jobs <number> [scope]` (see `.claude/commands/apply-jobs.md`).
+Applications are tracked separately in `revenue/applications.csv`.
 
 ---
 
@@ -91,4 +95,5 @@ Hamza runs `/daily-revenue` (see `.claude/commands/daily-revenue.md`). Follow th
 - Languages: French, Arabic, Somali, English.
 - Expertise: civil engineering, organisation de chantier, étude de prix, cybersecurity, teaching.
 - Connected tools: GitHub, Vercel, Supabase, Make.com (with free OpenRouter models), Upwork, Gmail, Google Drive/Sheets, Canva, ElevenLabs (American-accent voices, one take per script), OpusClip, Tally.
+- CV and portfolio: https://ingenieurhamza.vercel.app (repo `ThegreatHamza/MyCivilPortfolio`, CV facts in `data/cv.json`, PDFs in `cv/`).
 - Existing products: HAMZAMETREUR (BoQ builder), ChiefPlanner (Gantt planner), Payhip store "The Thinking Shelf", KDP author name "Dicin".
