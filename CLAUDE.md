@@ -15,12 +15,22 @@ Deliverables are written in the client's language (French, English, Arabic or So
 
 | Agent | Use it for | Output |
 |---|---|---|
-| `ingenieur-genie-civil` | Hand-drawn sketch → plans, BoQ/DQE, métré, planning | DXF + DQE.xlsx + Planning.xlsx (French) |
+| `ingenieur-genie-civil` | Hand-drawn sketch → plans, BoQ/DQE, métré, planning | DXF + one-file PDF of all plans + DQE.xlsx + Planning.xlsx (French unless told otherwise) |
 | `website-builder` | Djibouti businesses with social media but no website → demo site | One repo + Vercel site per business |
 | `automation-builder` | Businesses with a repetitive problem → Make.com automation | Working Make.com scenario + sales pitch |
 | `teacher-assistant` | Lessons, tutorials, course packs for Bac Pro CR / BTP | French .docx course documents |
 | `android-app-factory` | Offline money-making Android apps | Signed APK/AAB + store listing |
 | `job-applicant` | Job offers for Hamza (Djibouti first) → tailored applications with his CV and portfolio | One-click WhatsApp links + Gmail drafts + `APPROVE.md` |
+| `tender-hunter` | Appels d'offres, AMI, consultancies (Djibouti, World Bank, UN, AfDB…) | Ranked tender list + draft bid dossier |
+| `upwork-scout` | Upwork job search (read-only) + proposal drafts | Jobs table + `proposal-upwork-*.md` |
+| `ngo-document-services` | NGO/UN/firm translations (FR/EN/AR/SO), reports, proposals, NGO consultancy leads | .docx deliverables + cover letters |
+| `digital-product-maker` | Construction templates and bundles for Payhip | Excel/Word product + listing + cover |
+| `kdp-book-builder` | Books/workbooks for Amazon KDP as "Dicin" | Interior PDF + cover + KDP listing |
+| `content-studio` | Faceless short videos, posts, carousels promoting Hamza's services/products | Ready-to-post content pack (Hamza posts) |
+| `pipeline-manager` | Follow-ups, payment reminders, invoice drafts, revenue reports | Draft messages + monthly report |
+| `cyber-checkup` | Passive, consent-based security check-up + staff awareness training | Security report + training + pitch |
+| `materials-price-bulletin` | Sourced Djibouti construction price database + monthly bulletin to sell | prices.xlsx + monthly PDF bulletin |
+| `local-seo-optimizer` | Google Maps / social profile audits and optimisation for local businesses | Audit + optimised profile + pitch |
 
 Routing rules:
 - BoQ, DQE, métré, plans, croquis, DXF, planning de chantier → `ingenieur-genie-civil`
@@ -29,7 +39,17 @@ Routing rules:
 - Courses, lessons, exercises, course packs to sell → `teacher-assistant`
 - App ideas → `android-app-factory`
 - Job offers, "apply to jobs", "send my CV", candidatures, recrutement → `job-applicant` (ask Hamza how many applications and, if not Djibouti, where; or he runs `/apply-jobs <number> [scope]`)
-- Translation, reports, proposals, cover letters, NGO documents → do it yourself in the main session (no specialist needed)
+- Tenders, appels d'offres, marchés publics, bid dossiers → `tender-hunter` (works DQE still → `ingenieur-genie-civil`)
+- Upwork search and proposals → `upwork-scout`
+- Translation, NGO/donor documents, reports, grant proposals, NGO consultancy leads → `ngo-document-services`
+- Payhip templates / downloadable products → `digital-product-maker`
+- KDP books, ebooks, workbooks → `kdp-book-builder`
+- Videos, social posts, marketing, content calendar → `content-studio`
+- Follow-ups, unpaid invoices, reminders, revenue reports → `pipeline-manager`
+- Cybersecurity check-ups, security training → `cyber-checkup` (client mode only with written authorisation)
+- Material prices, unit rates, price bulletin → `materials-price-bulletin`
+- Google Maps / Business Profile, local SEO, social profile fixes → `local-seo-optimizer`
+- Short one-off cover letters or replies → do it yourself in the main session
 
 Important: subagents cannot start other subagents and cannot ask Hamza questions mid-run.
 So **you** ask Hamza every question (batch size, which ideas, prices) **before** delegating,
@@ -57,7 +77,7 @@ and pass the answers inside the task you give the agent.
 - Never quote a price to a client without Hamza's approval.
 
 **Clients and platforms**
-- Never send an email, message, proposal or publish anything public without Hamza saying "approved" for that specific item. Prepare drafts in `revenue/outbox/`.
+- Never send an email, message, proposal or publish anything public without Hamza's approval. Prepare drafts in `revenue/outbox/`. **Batch approval is allowed for emails:** when Hamza replies "approved" to an email batch list you showed him (see §5 Outreach), that one approval covers every email in that list — and only that list.
 - Follow each platform's rules: no fake accounts, no fake reviews, no spam, no bulk unsolicited messages, no impersonation. Upwork proposals are submitted by Hamza, not automated.
 - Never promise results you cannot deliver. Mark all estimates as estimates.
 
@@ -86,6 +106,31 @@ Update it at the end of every session. Never mark something `paid` unless Hamza 
 Hamza runs `/daily-revenue` (see `.claude/commands/daily-revenue.md`). Follow that command.
 For job applications he runs `/apply-jobs <number> [scope]` (see `.claude/commands/apply-jobs.md`).
 Applications are tracked separately in `revenue/applications.csv`.
+
+### Outreach — one-tap links + email batch (after EVERY piece of outreach work)
+
+WhatsApp is not connected to Claude. Hamza sends WhatsApp messages himself with one tap; Claude sends emails after one approval.
+
+1. **Every proposal draft** (`revenue/outbox/<date>/proposal-<lead>.md`) must start with this front matter — put this requirement in every task you give a specialist:
+   ```
+   ---
+   lead: <Business name>
+   whatsapp: +253 77 xx xx xx     # mobile only (77/78); leave empty if none found
+   email: <public business email> # leave empty if none found
+   email_subject: <short French subject>
+   ---
+   ```
+   and a `## Message` section with the text as a `>` blockquote (WhatsApp length, client's language, signed "Hamza").
+2. **When the work is finished**, run `python3 tools/outreach.py revenue/outbox/<date>` (add older folders for leads still waiting). It writes `SEND.md` with tap-to-send `https://wa.me/253…?text=…` links, landline call links, and the email batch table.
+3. **In the report to Hamza**, paste the WhatsApp links directly (one line per lead: name → link) so he can tap them from the chat, plus the GitHub link to `SEND.md`. Do not include links for demos that are still private/login-protected — say so instead.
+4. **Email batch:** show the numbered list (lead · address · subject) and ask: *Reply "approved" to send these N emails.* After "approved":
+   - send each email with Gmail `send_message`, one email per recipient (never CC/BCC lists), from Hamza's Gmail, in the client's language, ending with
+     `Hamza Mohamed — Ingénieur génie civil, Djibouti` and the line *« Si vous ne souhaitez pas être recontacté, répondez simplement STOP. »*;
+   - send only to publicly listed **business** addresses, max **20 cold emails per day**, never to someone who replied STOP or declined (check Gmail first);
+   - if any detail changed since the list was approved (address, price, attachment), drop that email and ask again;
+   - log each send in `revenue/outbox/<date>/sent-log.md` (time, lead, address, subject, Gmail message id) and set the lead to `approved_sent` in `pipeline.csv`.
+5. Replies that come back are handled by `pipeline-manager` (follow-ups drafted, not sent without approval).
+
 
 ---
 

@@ -1,6 +1,12 @@
 date,stream,client_or_lead,status,next_action,value_djf,value_usd,paid
-2026-12-04,automation,SOMELEC (AC maintenance reminders),proposal_drafted,Hamza: test-run demo 8983913 + approve price/pitch,55000,,no
-2026-12-04,automation,EDalab (home repair request triage),proposal_drafted,Hamza: check if same as Dalab Online; test-run 8983925,48000,,no
-2026-12-04,automation,Garage auto (type - pick named business),proposal_drafted,Hamza: pick a named garage; test-run 8983932,36000,,no
-2026-12-04,automation,Imprimerie (type - pick named business),proposal_drafted,Hamza: pick a named print shop; test-run 8983943,36000,,no
-2026-12-04,automation,Salon de beauté (type - pick named business),proposal_drafted,Hamza: pick a named salon; test-run 8983954,30000,,no
+2026-12-02,websites,VOGUE Djibouti,proposal_drafted,Hamza: make demo public + send DM,75000,,no
+2026-12-02,websites,Clinique Moukaram,proposal_drafted,Hamza: check FB page still active + send,75000,,no
+2026-12-02,websites,Pharmacie Al-Ouma,proposal_drafted,Hamza: make demo public + send DM,50000,,no
+2026-12-03,automations,Le Fournil de Djibouti,proposal_drafted,Hamza: Run once scenario 8949990 + find contact + send pitch,45000,,no
+2026-12-03,automations,Dalab Online,proposal_drafted,Hamza: Run once scenario 8950000 + send pitch,45000,,no
+2026-12-03,automations,A.C. Ries location,proposal_drafted,Hamza: Run once 8950001 + check acries.com has no booking form + send,45000,,no
+2026-12-04,automations,SOMELEC (AC maintenance reminders),proposal_drafted,Hamza: test-run demo 8983913 + approve price/pitch,55000,,no
+2026-12-04,automations,EDalab (home repair request triage),proposal_drafted,Hamza: check if same as Dalab Online; test-run 8983925,48000,,no
+2026-12-04,automations,Garage auto (type - pick named business),proposal_drafted,Hamza: pick a named garage; test-run 8983932,36000,,no
+2026-12-04,automations,Imprimerie (type - pick named business),proposal_drafted,Hamza: pick a named print shop; test-run 8983943,36000,,no
+2026-12-04,automations,Salon de beauté (type - pick named business),proposal_drafted,Hamza: pick a named salon; test-run 8983954,30000,,no

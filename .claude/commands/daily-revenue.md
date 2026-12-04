@@ -14,6 +14,9 @@ Read `revenue/pipeline.csv`. List anything waiting on Hamza (approvals, deliveri
 - **Upwork** (if the Upwork tools are connected): search jobs posted in the last 48 h for: quantity surveying, bill of quantities, construction estimating, French translation, French–English construction documents, Make.com automation. Keep the best 5 that fit Hamza's skills and have a real budget.
 - **Gmail** (if connected): look for client replies, new requests, and payment notifications.
 - **Local leads**: if a focus is given (e.g. `websites`, `automations`), ask Hamza how many leads to research, then delegate.
+- Other focus words: `tenders` → `tender-hunter` (search), `upwork` → `upwork-scout`, `ngo` → `ngo-document-services` (search),
+  `products` → `digital-product-maker` (ideas), `books` → `kdp-book-builder` (ideas), `content` → `content-studio`, `followup` → `pipeline-manager`,
+  `cyber` → `cyber-checkup` (leads), `prices` → `materials-price-bulletin`, `seo` → `local-seo-optimizer`. Show the ideas/leads, ask which to build, then delegate.
 
 ## Step 3 — Ask, then delegate
 Show Hamza a short numbered list of opportunities. Ask which ones to work on (and batch sizes for websites/automations/apps).
@@ -25,10 +28,19 @@ For each opportunity, save drafts in `revenue/outbox/YYYY-MM-DD/`:
 - `invoice-<lead>.md` — invoice details (client, description, amount, currency) ready for a PayPal invoice
 - the deliverable files from the specialist agents
 
+## Step 4 bis — Outreach (one-tap links + email batch)
+Follow "Outreach" in CLAUDE.md §5: make sure every proposal has the front matter, run
+`python3 tools/outreach.py revenue/outbox/<today> <older folders with waiting leads>`, then put the
+WhatsApp links and the email batch list in the report.
+
 ## Step 5 — Report (keep it short — Hamza reads on his phone)
 
 ```
 ## Today's revenue run — <date>
+📲 Send now on WhatsApp (tap → Send):
+1. <Lead> → <wa.me link>
+✉️ Emails ready — reply "approved" to send all N:
+1. <Lead> · <address> · <subject>
 Waiting for your approval:
 1. ...
 Ready to deliver:
