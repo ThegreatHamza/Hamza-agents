@@ -1,0 +1,174 @@
+{
+  "name": "DEMO – EDalab – Tri des demandes de dépannage à domicile",
+  "flow": [
+    {
+      "id": 1,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es le dispatcher d'un service de dépannage à domicile à Djibouti-Ville et Balbala (plomberie, électricité, climatisation, ménage, peinture) (DEMO). Le client écrit librement en français, somali, arabe ou anglais, souvent un mélange. Extrais la demande. Urgence : 'urgente' si fuite importante, inondation, odeur de brûlé, étincelles, fils dénudés, plus de courant, clim en panne avec malade/bébé/personne âgée ; 'normale' si gênant mais sans danger ; 'planifiable' sinon. Si danger électrique ou fuite de gaz, conseil_securite doit dire de couper le disjoncteur / l'arrivée et de s'éloigner. N'invente JAMAIS un prix ni une heure d'arrivée garantie. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}}.\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|so|ar|en\",\"metier\":\"plomberie|electricite|climatisation|menage|peinture|autre\",\"urgence\":\"urgente|normale|planifiable\",\"quartier\":\"...\",\"adresse_repere\":\"...\",\"creneau_souhaite\":\"...\",\"description_courte\":\"...\",\"materiel_probable\":[\"...\"],\"questions\":[\"...\"],\"conseil_securite\":\"... ou vide\",\"fiche_technicien\":\"3-4 lignes en français pour le technicien\",\"reponse_client\":\"message court DANS LA LANGUE DU CLIENT : accuse réception, rappelle le conseil de sécurité s'il y en a, pose les questions, dit que le dispatch confirme l'heure et le prix\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nMessage reçu : {{var.input.message}}"
+            }
+          ],
+          "reasoning": {
+            "effort": "low"
+          },
+          "max_tokens": 3000,
+          "temperature": 0.1,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "mapper": {
+        "name": "job",
+        "value": "{{parseJSON(trim(replace(replace(1.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "mapper": {
+        "mode": "map",
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{2.job.langue}}",
+          "4": "{{2.job.metier}}",
+          "5": "{{2.job.urgence}}",
+          "6": "{{2.job.quartier}}",
+          "7": "{{2.job.adresse_repere}}",
+          "8": "{{2.job.creneau_souhaite}}",
+          "9": "{{2.job.description_courte}}",
+          "10": "{{join(2.job.materiel_probable; \", \")}}",
+          "11": "{{join(2.job.questions; \", \")}}",
+          "12": "{{2.job.fiche_technicien}}",
+          "13": "{{2.job.reponse_client}}"
+        },
+        "sheetId": "EDalab_Interventions",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-email:createADraft",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO EDalab] {{upper(2.job.urgence)}} – {{2.job.metier}} – {{2.job.quartier}} – {{var.input.client_name}}",
+        "bodyType": "rawHtml",
+        "content": "<p style=\"color:#b00\"><b>DEMO – données de test – brouillon, rien n'a été envoyé au client.</b></p><h3>Nouvelle demande d'intervention</h3><p><b>Urgence :</b> {{2.job.urgence}}<br><b>Métier :</b> {{2.job.metier}}<br><b>Client :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Quartier :</b> {{2.job.quartier}} – {{2.job.adresse_repere}}<br><b>Créneau :</b> {{2.job.creneau_souhaite}}<br><b>Description :</b> {{2.job.description_courte}}<br><b>Matériel probable :</b> {{join(2.job.materiel_probable; \", \")}}<br><b>Sécurité :</b> {{2.job.conseil_securite}}</p><p><b>Fiche technicien :</b><br>{{2.job.fiche_technicien}}</p><hr><p><b>Réponse proposée au client :</b><br>{{2.job.reponse_client}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(2.job.reponse_client)}}\">Envoyer la réponse sur WhatsApp (1 clic)</a></p><p><i>Message original :</i> {{var.input.message}}</p>"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone WhatsApp (77xxxxxx ou +253...)",
+        "required": false
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Message reçu (texte libre, WhatsApp/Facebook)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (brouillon de notification)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}

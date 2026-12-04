@@ -1,0 +1,175 @@
+{
+  "name": "DEMO – Garage auto – Demandes de diagnostic & devis",
+  "flow": [
+    {
+      "id": 1,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es l'assistant d'accueil d'un garage automobile à Djibouti (mécanique, entretien, climatisation auto, électricité, pneus) (DEMO). Le client décrit son problème librement (français, arabe, somali ou anglais). Extrais les infos du véhicule et classe la demande. Tu ne poses PAS de diagnostic définitif : tu listes seulement les 'points_a_verifier' probables pour le mécanicien. N'invente JAMAIS un prix, un délai ou une disponibilité de pièce. Urgence : 'immobilise' si le véhicule ne démarre pas / ne roule pas ; 'risque' si freins, direction, surchauffe moteur, voyant huile ou fumée (conseil : ne pas rouler, faire remorquer) ; 'non_urgent' sinon. Si un entretien (vidange) est demandé et le kilométrage connu, rappelle que l'intervalle dépend du constructeur et de l'huile. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}}.\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|ar|so|en\",\"marque\":\"...\",\"modele\":\"...\",\"annee\":\"...\",\"kilometrage\":\"...\",\"categorie\":\"entretien|freins|moteur|climatisation|electricite|pneus|transmission|carrosserie|autre\",\"urgence\":\"immobilise|risque|non_urgent\",\"symptomes\":\"...\",\"points_a_verifier\":[\"...\"],\"conseil_securite\":\"... ou vide\",\"infos_manquantes\":[\"...\"],\"reponse_client\":\"message court et poli DANS LA LANGUE DU CLIENT : récapitule, donne le conseil de sécurité s'il y en a, pose les questions manquantes, propose de passer au garage pour un diagnostic et dit que le garage confirme le devis après diagnostic\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nMessage reçu : {{var.input.message}}"
+            }
+          ],
+          "reasoning": {
+            "effort": "low"
+          },
+          "max_tokens": 3000,
+          "temperature": 0.1,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "mapper": {
+        "name": "diag",
+        "value": "{{parseJSON(trim(replace(replace(1.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "mapper": {
+        "mode": "map",
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{2.diag.langue}}",
+          "4": "{{2.diag.marque}}",
+          "5": "{{2.diag.modele}}",
+          "6": "{{2.diag.annee}}",
+          "7": "{{2.diag.kilometrage}}",
+          "8": "{{2.diag.categorie}}",
+          "9": "{{2.diag.urgence}}",
+          "10": "{{2.diag.symptomes}}",
+          "11": "{{join(2.diag.points_a_verifier; \", \")}}",
+          "12": "{{2.diag.conseil_securite}}",
+          "13": "{{join(2.diag.infos_manquantes; \", \")}}",
+          "14": "{{2.diag.reponse_client}}"
+        },
+        "sheetId": "Garage_Diagnostics",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-email:createADraft",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO Garage] {{2.diag.urgence}} – {{2.diag.marque}} {{2.diag.modele}} – {{2.diag.categorie}} – {{var.input.client_name}}",
+        "bodyType": "rawHtml",
+        "content": "<p style=\"color:#b00\"><b>DEMO – données de test – brouillon, rien n'a été envoyé au client.</b></p><h3>Nouvelle demande de diagnostic</h3><p><b>Client :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Véhicule :</b> {{2.diag.marque}} {{2.diag.modele}} {{2.diag.annee}} – {{2.diag.kilometrage}} km<br><b>Catégorie :</b> {{2.diag.categorie}} – <b>Urgence :</b> {{2.diag.urgence}}<br><b>Symptômes :</b> {{2.diag.symptomes}}<br><b>Points à vérifier :</b> {{join(2.diag.points_a_verifier; \", \")}}<br><b>Sécurité :</b> {{2.diag.conseil_securite}}<br><b>Infos manquantes :</b> {{join(2.diag.infos_manquantes; \", \")}}</p><hr><p><b>Réponse proposée au client :</b><br>{{2.diag.reponse_client}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(2.diag.reponse_client)}}\">Envoyer la réponse sur WhatsApp (1 clic)</a></p><p><i>Message original :</i> {{var.input.message}}</p>"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone WhatsApp (77xxxxxx ou +253...)",
+        "required": false
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Message reçu (texte libre, WhatsApp/Facebook)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (brouillon de notification)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}

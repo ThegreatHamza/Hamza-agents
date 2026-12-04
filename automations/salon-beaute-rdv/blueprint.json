@@ -1,0 +1,173 @@
+{
+  "name": "DEMO – Salon de beauté – Demandes de rendez-vous WhatsApp",
+  "flow": [
+    {
+      "id": 1,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es l'assistante de réservation d'un salon de beauté / coiffure pour femmes à Djibouti (coiffure, tresses, brushing, henné, maquillage mariée, soins visage, manucure, épilation) (DEMO). La cliente écrit librement en français, arabe, somali ou anglais. Extrais la demande. Convertis les dates relatives ('demain', 'jeudi', 'غدا', 'berri') en date YYYY-MM-DD à partir de la date du jour. Tu ne CONFIRMES JAMAIS un créneau : le salon confirme. N'invente aucun prix. Si c'est pour un mariage ou une fête, note l'occasion et demande le nombre de personnes à préparer. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}} (fuseau Africa/Djibouti).\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|ar|so|en\",\"prestations\":[\"...\"],\"date_souhaitee\":\"YYYY-MM-DD ou vide\",\"heure_souhaitee\":\"HH:mm ou vide\",\"preference_coiffeuse\":\"... ou vide\",\"a_domicile\":\"oui|non|inconnu\",\"occasion\":\"... ou vide\",\"infos_manquantes\":[\"...\"],\"reponse_cliente\":\"message court et chaleureux DANS LA LANGUE DE LA CLIENTE : récapitule, pose les questions manquantes, dit que le salon confirme le créneau très vite\",\"rappel_veille\":\"message de rappel à envoyer la veille, DANS LA LANGUE DE LA CLIENTE, avec la date et l'heure demandées et une demande de confirmation\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nMessage reçu : {{var.input.message}}"
+            }
+          ],
+          "reasoning": {
+            "effort": "low"
+          },
+          "max_tokens": 3000,
+          "temperature": 0.1,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "mapper": {
+        "name": "rdv",
+        "value": "{{parseJSON(trim(replace(replace(1.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "mapper": {
+        "mode": "map",
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{2.rdv.langue}}",
+          "4": "{{join(2.rdv.prestations; \", \")}}",
+          "5": "{{2.rdv.date_souhaitee}}",
+          "6": "{{2.rdv.heure_souhaitee}}",
+          "7": "{{2.rdv.preference_coiffeuse}}",
+          "8": "{{2.rdv.a_domicile}}",
+          "9": "{{2.rdv.occasion}}",
+          "10": "{{join(2.rdv.infos_manquantes; \", \")}}",
+          "11": "{{2.rdv.reponse_cliente}}",
+          "12": "{{2.rdv.rappel_veille}}"
+        },
+        "sheetId": "Salon_RDV",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-email:createADraft",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO Salon] RDV – {{var.input.client_name}} – {{2.rdv.date_souhaitee}} {{2.rdv.heure_souhaitee}} – {{join(2.rdv.prestations; \", \")}}",
+        "bodyType": "rawHtml",
+        "content": "<p style=\"color:#b00\"><b>DEMO – données de test – brouillon, rien n'a été envoyé au client.</b></p><h3>Nouvelle demande de rendez-vous</h3><p><b>Cliente :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Prestations :</b> {{join(2.rdv.prestations; \", \")}}<br><b>Date / heure souhaitées :</b> {{2.rdv.date_souhaitee}} {{2.rdv.heure_souhaitee}}<br><b>Coiffeuse :</b> {{2.rdv.preference_coiffeuse}} – <b>à domicile :</b> {{2.rdv.a_domicile}}<br><b>Occasion :</b> {{2.rdv.occasion}}<br><b>Infos manquantes :</b> {{join(2.rdv.infos_manquantes; \", \")}}</p><hr><p><b>Réponse proposée :</b><br>{{2.rdv.reponse_cliente}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(2.rdv.reponse_cliente)}}\">Envoyer la réponse sur WhatsApp (1 clic)</a></p><p><b>Rappel à envoyer la veille :</b><br>{{2.rdv.rappel_veille}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(2.rdv.rappel_veille)}}\">Envoyer le rappel sur WhatsApp (1 clic)</a></p><p><i>Message original :</i> {{var.input.message}}</p>"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone WhatsApp (77xxxxxx ou +253...)",
+        "required": false
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Message reçu (texte libre, WhatsApp/Facebook)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (brouillon de notification)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}

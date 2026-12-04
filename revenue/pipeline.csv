@@ -1,1 +1,6 @@
 date,stream,client_or_lead,status,next_action,value_djf,value_usd,paid
+2026-12-04,automation,SOMELEC (AC maintenance reminders),proposal_drafted,Hamza: test-run demo 8983913 + approve price/pitch,55000,,no
+2026-12-04,automation,EDalab (home repair request triage),proposal_drafted,Hamza: check if same as Dalab Online; test-run 8983925,48000,,no
+2026-12-04,automation,Garage auto (type - pick named business),proposal_drafted,Hamza: pick a named garage; test-run 8983932,36000,,no
+2026-12-04,automation,Imprimerie (type - pick named business),proposal_drafted,Hamza: pick a named print shop; test-run 8983943,36000,,no
+2026-12-04,automation,Salon de beauté (type - pick named business),proposal_drafted,Hamza: pick a named salon; test-run 8983954,30000,,no

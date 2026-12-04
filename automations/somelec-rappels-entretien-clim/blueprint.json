@@ -1,0 +1,232 @@
+{
+  "name": "DEMO – SOMELEC – Rappels entretien clim & relances factures",
+  "flow": [
+    {
+      "id": 1,
+      "module": "util:SetVariables",
+      "version": 1,
+      "mapper": {
+        "variables": [
+          {
+            "name": "next_service",
+            "value": "{{formatDate(addMonths(parseDate(var.input.last_service_date; \"YYYY-MM-DD\"); ifempty(var.input.interval_months; 3)); \"YYYY-MM-DD\")}}"
+          },
+          {
+            "name": "days_late",
+            "value": "{{round((parseNumber(formatDate(now; \"X\")) - parseNumber(formatDate(parseDate(var.input.due_date; \"YYYY-MM-DD\"); \"X\"))) / 86400)}}"
+          }
+        ]
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es l'assistant administratif d'une entreprise de froid et climatisation à Djibouti (DEMO). On te donne la fiche d'un client sous contrat d'entretien : appareils, date du prochain entretien (déjà calculée), et éventuellement une facture impayée avec le nombre de jours de retard (déjà calculé). Rédige des messages WhatsApp courts, polis et professionnels DANS LA LANGUE indiquée (fr, ar, so ou en ; si vide, français). Règles : ne change JAMAIS les montants, dates ou numéros de facture fournis ; n'invente aucun tarif, remise ou pénalité ; si montant dû = 0, message_relance doit être une chaîne vide ; si jours de retard <= 0 c'est un rappel d'échéance aimable ; si 1 à 30 jours, relance polie ; au-delà de 30 jours, relance ferme mais respectueuse qui propose d'appeler le service client. Le message d'entretien rappelle qu'un entretien régulier réduit les pannes et la consommation en saison chaude, propose de fixer un créneau et demande de répondre par WhatsApp. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}}.\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|ar|so|en\",\"message_entretien\":\"...\",\"message_relance\":\"... ou vide\",\"ton_relance\":\"aucune|rappel_aimable|relance_polie|relance_ferme\",\"resume_gerant\":\"1 phrase en français pour le gérant\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nLangue préférée : {{var.input.language}}\nAppareils : {{var.input.units}}\nDernier entretien : {{var.input.last_service_date}}\nProchain entretien prévu : {{1.next_service}}\nFacture : {{var.input.invoice_ref}} – montant dû : {{var.input.amount_due_djf}} DJF – échéance : {{var.input.due_date}} – jours de retard : {{1.days_late}}"
+            }
+          ],
+          "reasoning": {
+            "effort": "low"
+          },
+          "max_tokens": 3000,
+          "temperature": 0.1,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "mapper": {
+        "name": "rap",
+        "value": "{{parseJSON(trim(replace(replace(2.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "mapper": {
+        "mode": "map",
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{var.input.units}}",
+          "4": "{{var.input.last_service_date}}",
+          "5": "{{1.next_service}}",
+          "6": "{{var.input.invoice_ref}}",
+          "7": "{{var.input.amount_due_djf}}",
+          "8": "{{var.input.due_date}}",
+          "9": "{{1.days_late}}",
+          "10": "{{3.rap.langue}}",
+          "11": "{{3.rap.message_entretien}}",
+          "12": "{{3.rap.message_relance}}"
+        },
+        "sheetId": "Somelec_Rappels",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "module": "google-email:createADraft",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO SOMELEC] Rappel – {{var.input.client_name}} – entretien {{1.next_service}} – {{3.rap.ton_relance}}",
+        "bodyType": "rawHtml",
+        "content": "<p style=\"color:#b00\"><b>DEMO – données de test – brouillon, rien n'a été envoyé au client.</b></p><h3>Rappel entretien / relance facture</h3><p><b>Client :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Appareils :</b> {{var.input.units}}<br><b>Dernier entretien :</b> {{var.input.last_service_date}} → <b>prochain :</b> {{1.next_service}}<br><b>Facture :</b> {{var.input.invoice_ref}} – {{var.input.amount_due_djf}} DJF – échéance {{var.input.due_date}} ({{1.days_late}} j de retard)<br><b>Résumé :</b> {{3.rap.resume_gerant}}</p><hr><p><b>Message entretien :</b><br>{{3.rap.message_entretien}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(3.rap.message_entretien)}}\">Envoyer le message entretien sur WhatsApp (1 clic)</a></p><p><b>Message relance :</b><br>{{3.rap.message_relance}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(3.rap.message_relance)}}\">Envoyer la relance sur WhatsApp (1 clic)</a></p>"
+      },
+      "metadata": {
+        "designer": {
+          "x": 1200,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone WhatsApp",
+        "required": false
+      },
+      {
+        "name": "language",
+        "type": "text",
+        "label": "Langue (fr/ar/so/en)",
+        "required": false
+      },
+      {
+        "name": "units",
+        "type": "text",
+        "label": "Appareils sous contrat",
+        "required": true
+      },
+      {
+        "name": "last_service_date",
+        "type": "text",
+        "label": "Dernier entretien (YYYY-MM-DD)",
+        "required": true
+      },
+      {
+        "name": "interval_months",
+        "type": "text",
+        "label": "Intervalle entretien en mois (défaut 3)",
+        "required": false
+      },
+      {
+        "name": "invoice_ref",
+        "type": "text",
+        "label": "N° facture (vide si aucune)",
+        "required": false
+      },
+      {
+        "name": "amount_due_djf",
+        "type": "text",
+        "label": "Montant dû DJF (0 si rien)",
+        "required": true
+      },
+      {
+        "name": "due_date",
+        "type": "text",
+        "label": "Échéance facture (YYYY-MM-DD)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (brouillon)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "name": "DEMO – Imprimerie – Demandes de devis impression",
+  "flow": [
+    {
+      "id": 1,
+      "module": "open-router:makeAnApiCall",
+      "version": 1,
+      "parameters": {
+        "__IMTCONN__": 12399603
+      },
+      "mapper": {
+        "url": "/v1/chat/completions",
+        "method": "POST",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "models": [
+            "inclusionai/ling-3.2-flash:free",
+            "google/gemma-4-31b-it:free",
+            "baidu/ernie-5.5-flash-preview:free"
+          ],
+          "messages": [
+            {
+              "role": "system",
+              "content": "Tu es l'assistant devis d'une imprimerie / atelier d'impression numérique à Djibouti (cartes de visite, flyers, affiches, bâches, roll-up, kakémonos, autocollants, tampons, t-shirts) (DEMO). Le client envoie une demande libre (français, arabe, somali ou anglais). Pour CHAQUE produit, extrais quantité, format/dimensions, recto/verso, papier ou support, finition. N'invente JAMAIS un prix ni un délai de fabrication. Si le fichier n'est pas prêt, indique besoin_graphisme='oui'. Rappelle les formats de fichier acceptés : PDF haute définition (300 dpi), avec 3 mm de fond perdu pour le papier. Date du jour : {{formatDate(now; \"YYYY-MM-DD\"; \"Africa/Djibouti\")}}.\n\nRéponds avec UN SEUL objet JSON, sans markdown :\n{\"langue\":\"fr|ar|so|en\",\"produits\":[{\"produit\":\"...\",\"quantite\":\"...\",\"format\":\"...\",\"recto_verso\":\"recto|recto-verso|inconnu\",\"support\":\"...\",\"finition\":\"...\"}],\"resume_produits\":\"une ligne par produit : quantité x produit format support finition\",\"nb_produits\":1,\"date_limite\":\"YYYY-MM-DD ou vide\",\"fichier_fourni\":\"oui|non|inconnu\",\"besoin_graphisme\":\"oui|non|inconnu\",\"livraison\":\"retrait|livraison|inconnu\",\"infos_manquantes\":[\"...\"],\"reponse_client\":\"message court et poli DANS LA LANGUE DU CLIENT : récapitule chaque produit, pose les questions manquantes, rappelle le format de fichier, dit que l'imprimerie envoie le devis chiffré\"}"
+            },
+            {
+              "role": "user",
+              "content": "Client : {{var.input.client_name}} (tél. {{var.input.phone}})\nMessage reçu : {{var.input.message}}"
+            }
+          ],
+          "reasoning": {
+            "effort": "low"
+          },
+          "max_tokens": 3000,
+          "temperature": 0.1,
+          "response_format": {
+            "type": "json_object"
+          }
+        }
+      },
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "util:SetVariable2",
+      "version": 1,
+      "mapper": {
+        "name": "dv",
+        "value": "{{parseJSON(trim(replace(replace(1.body.choices[].message.content; \"```json\"; \"\"); \"```\"; \"\")))}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "google-sheets:addRow",
+      "version": 2,
+      "parameters": {
+        "__IMTCONN__": 10819562
+      },
+      "mapper": {
+        "mode": "map",
+        "values": {
+          "0": "{{formatDate(now; \"YYYY-MM-DD HH:mm\"; \"Africa/Djibouti\")}}",
+          "1": "{{var.input.client_name}}",
+          "2": "{{var.input.phone}}",
+          "3": "{{2.dv.langue}}",
+          "4": "{{2.dv.resume_produits}}",
+          "5": "{{2.dv.nb_produits}}",
+          "6": "{{2.dv.date_limite}}",
+          "7": "{{2.dv.fichier_fourni}}",
+          "8": "{{2.dv.besoin_graphisme}}",
+          "9": "{{2.dv.livraison}}",
+          "10": "{{join(2.dv.infos_manquantes; \", \")}}",
+          "11": "{{2.dv.reponse_client}}"
+        },
+        "sheetId": "Imprimerie_Devis",
+        "spreadsheetId": "14n45hsh-wC_omuwy1PnqswivMNB-NGlWlua7w8eo8Os",
+        "tableFirstRow": "A1:Z1",
+        "valueInputOption": "RAW",
+        "insertUnformatted": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "google-email:createADraft",
+      "version": 4,
+      "parameters": {
+        "__IMTCONN__": 10920123
+      },
+      "mapper": {
+        "to": [
+          "{{ifempty(var.input.owner_email; \"hamzamohamedmoud@gmail.com\")}}"
+        ],
+        "subject": "[DEMO Imprimerie] Devis – {{var.input.client_name}} – {{2.dv.nb_produits}} produit(s) – pour le {{ifempty(2.dv.date_limite; \"?\")}}",
+        "bodyType": "rawHtml",
+        "content": "<p style=\"color:#b00\"><b>DEMO – données de test – brouillon, rien n'a été envoyé au client.</b></p><h3>Nouvelle demande de devis impression</h3><p><b>Client :</b> {{var.input.client_name}} ({{var.input.phone}})<br><b>Produits :</b><br>{{replace(2.dv.resume_produits; \"/\\n/g\"; \"<br>\")}}<br><b>Date limite :</b> {{2.dv.date_limite}}<br><b>Fichier fourni :</b> {{2.dv.fichier_fourni}} – <b>graphisme :</b> {{2.dv.besoin_graphisme}}<br><b>Livraison :</b> {{2.dv.livraison}}<br><b>Infos manquantes :</b> {{join(2.dv.infos_manquantes; \", \")}}</p><p><i>À faire : chiffrer chaque ligne avec la grille de prix de l'atelier.</i></p><hr><p><b>Réponse proposée au client :</b><br>{{2.dv.reponse_client}}</p><p><a href=\"https://wa.me/{{if(length(replace(var.input.phone; \"/[^0-9]/g\"; emptystring)) = 8; \"253\"; emptystring)}}{{replace(var.input.phone; \"/[^0-9]/g\"; emptystring)}}?text={{encodeURL(2.dv.reponse_client)}}\">Envoyer la réponse sur WhatsApp (1 clic)</a></p><p><i>Message original :</i> {{var.input.message}}</p>"
+      },
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "dlq": false,
+      "dataloss": false,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "roundtrips": 1,
+      "sequential": false,
+      "confidential": false
+    }
+  },
+  "scheduling": {
+    "type": "on-demand"
+  },
+  "interface": {
+    "input": [
+      {
+        "name": "client_name",
+        "type": "text",
+        "label": "Nom du client",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "type": "text",
+        "label": "Téléphone WhatsApp (77xxxxxx ou +253...)",
+        "required": false
+      },
+      {
+        "name": "message",
+        "type": "text",
+        "label": "Message reçu (texte libre, WhatsApp/Facebook)",
+        "required": true
+      },
+      {
+        "name": "owner_email",
+        "type": "text",
+        "label": "Email du gérant (brouillon de notification)",
+        "required": false
+      }
+    ],
+    "output": []
+  }
+}
