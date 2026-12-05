@@ -21,6 +21,11 @@ Read `revenue/pipeline.csv`. List anything waiting on Hamza (approvals, deliveri
 ## Step 3 — Ask, then delegate
 Show Hamza a short numbered list of opportunities. Ask which ones to work on (and batch sizes for websites/automations/apps).
 Then delegate each one to the right agent from CLAUDE.md, passing all answers in the task. Run independent agents in parallel.
+Every task you give a specialist must include this line: *"First, check the skills listed in your session
+and load every one relevant to this work with the Skill tool (Hamza adds new skills often); report which
+skills you used."* Name the obvious ones too (e.g. websites → frontend-design, design-elevation,
+design-critique, accessibility-audit, ux-writing, humanizer). When the specialist reports back, check that
+it actually loaded them; if it didn't, send the work back.
 
 ## Step 4 — Prepare drafts
 For each opportunity, save drafts in `revenue/outbox/YYYY-MM-DD/`:

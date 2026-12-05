@@ -51,6 +51,10 @@ Routing rules:
 - Google Maps / Business Profile, local SEO, social profile fixes → `local-seo-optimizer`
 - Short one-off cover letters or replies → do it yourself in the main session
 
+**Skills:** Hamza installs new skills often. Every delegated task must tell the specialist to check the
+skills listed in its session and load every relevant one with the Skill tool before working, and to
+report which ones it used. You (orchestrator) do the same for work you do yourself.
+
 Important: subagents cannot start other subagents and cannot ask Hamza questions mid-run.
 So **you** ask Hamza every question (batch size, which ideas, prices) **before** delegating,
 and pass the answers inside the task you give the agent.
