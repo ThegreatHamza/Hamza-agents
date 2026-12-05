@@ -11,3 +11,4 @@ date,stream,client_or_lead,status,next_action,value_djf,value_usd,paid
 2026-12-04,automations,Imprimerie (type - pick named business),proposal_drafted,Hamza: pick a named print shop; test-run 8983943,36000,,no
 2026-12-04,automations,Salon de beauté (type - pick named business),proposal_drafted,Hamza: pick a named salon; test-run 8983954,30000,,no
 2026-12-03,boq_metre,Maison R+1 2 apparts (croquis RDC),lead,Hamza checks dossier + confirms RDC changes with client; set fee (construction est. 25.6M DJF HT),,,no
+2026-12-05,tenders,ADDS AMI 002/2026 PIRC (Dikhil/Holl Holl/Obock) via partner bureau,lead,Hamza: pick 2-3 bureaux d'études to partner; deadline 16/12/2026 08:00,,,no
