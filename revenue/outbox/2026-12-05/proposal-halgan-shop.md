@@ -23,10 +23,10 @@ email_subject: Un catalogue en ligne gratuit pour Halgan Shop
 ## Message (WhatsApp)
 
 > Bonjour Halgan Shop,
-> Je m'appelle Hamza, je crée des sites web pour des entreprises à Djibouti. Je suis vos meubles sur TikTok et Facebook, et j'ai remarqué que la boutique n'a pas encore de site. J'ai préparé une maquette gratuite : un petit catalogue avec un bouton WhatsApp sur chaque article, et une page pour votre service de vente de meubles d'occasion :
+> Je suis Hamza, je fais des sites web pour les commerces de Djibouti. Je vois passer vos meubles sur TikTok et Facebook, mais la boutique n'a pas encore de site, alors je vous ai préparé une maquette gratuite. On y trouve un petit catalogue avec un bouton WhatsApp sous chaque article, et une partie pour votre service de vente de meubles d'occasion :
 > https://demo-halgan-shop-djibouti.vercel.app/
-> C'est une démonstration non officielle, avec des images provisoires à remplacer par vos photos. Si elle vous plaît, je peux la finaliser avec votre logo et vos informations : création 65 000 DJF (paiement unique) + hébergement/maintenance 5 000 DJF par mois (nom de domaine en option).
-> Je reste disponible pour en parler quand cela vous convient. Bonne journée !
+> C'est une démonstration non officielle. Les images sont provisoires et seront remplacées par vos photos. Si elle vous plaît, je la termine avec votre logo et vos informations : création 65 000 DJF (paiement unique), puis hébergement et maintenance 5 000 DJF par mois. Le nom de domaine est en option.
+> Dites-moi si vous voulez en parler. Bonne journée !
 > Hamza
 
 ## Notes pour Hamza

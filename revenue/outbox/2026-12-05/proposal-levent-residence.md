@@ -23,10 +23,10 @@ email_subject: Un site de réservation directe pour la Résidence Levent
 ## Message (WhatsApp)
 
 > Bonjour,
-> Je m'appelle Hamza, je crée des sites web pour des entreprises à Djibouti. J'ai vu les appartements de la Résidence Levent au Héron sur Instagram et Booking, mais pas de site propre. J'ai donc préparé une maquette gratuite, en français et en anglais, avec une demande de réservation directe sur WhatsApp (sans commission d'intermédiaire) :
+> Je suis Hamza, je fais des sites web pour des entreprises à Djibouti. J'ai vu les appartements de la Résidence Levent au Héron sur Instagram et Booking, mais je n'ai pas trouvé de site à votre nom. Je vous ai donc préparé une maquette gratuite, en français et en anglais, où le client envoie sa demande de réservation directement sur votre WhatsApp, sans commission d'intermédiaire :
 > https://demo-levent-residence-djibouti.vercel.app/
-> C'est une démonstration non officielle, avec des images provisoires à remplacer par vos photos. Si elle vous plaît, je peux la finaliser avec votre logo et vos informations : création 75 000 DJF (paiement unique) + hébergement/maintenance 5 000 DJF par mois (nom de domaine en option).
-> Je reste disponible pour en parler quand cela vous convient. Bonne journée !
+> C'est une démonstration non officielle. Les images sont provisoires et seront remplacées par vos photos. Si elle vous plaît, je la finalise avec votre logo et vos informations : 75 000 DJF pour la création (paiement unique), puis 5 000 DJF par mois pour l'hébergement et la maintenance. Le nom de domaine est en option.
+> On peut en parler quand cela vous arrange. Bonne journée,
 > Hamza
 
 ## Notes pour Hamza

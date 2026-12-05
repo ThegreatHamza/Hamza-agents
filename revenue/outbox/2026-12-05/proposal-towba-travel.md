@@ -23,10 +23,10 @@ email_subject: Une maquette de site gratuite pour Towba Travel Agency
 ## Message (WhatsApp)
 
 > Bonjour l'équipe Towba Travel Agency,
-> Je m'appelle Hamza, je crée des sites web pour des entreprises à Djibouti. J'ai vu vos départs Omra sur internet mais je n'ai pas trouvé de site web pour l'agence, alors j'ai préparé une maquette gratuite pour vous montrer ce que cela pourrait donner (formules, prochains départs, demande de réservation sur WhatsApp, plan d'accès) :
+> Je m'appelle Hamza, je fais des sites web pour les entreprises de Djibouti. J'ai vu vos départs Omra en ligne, mais je n'ai pas trouvé de site pour l'agence. Je vous ai donc préparé une maquette gratuite avec vos formules, le prochain départ, la demande de réservation par WhatsApp et le plan d'accès :
 > https://demo-towba-travel-djibouti.vercel.app/
-> C'est une démonstration non officielle, avec des images provisoires à remplacer par vos photos. Si elle vous plaît, je peux la finaliser avec votre logo et vos informations : création 60 000 DJF (paiement unique) + hébergement/maintenance 5 000 DJF par mois (nom de domaine en option).
-> Je reste disponible pour en parler quand cela vous convient. Bonne journée !
+> C'est une démo non officielle. Les images sont provisoires et seront remplacées par vos photos. Si vous voulez la garder, je la termine avec votre logo et vos informations : 60 000 DJF pour la création (paiement unique), puis 5 000 DJF par mois pour l'hébergement et la maintenance. Le nom de domaine est en option.
+> Je peux vous en parler quand cela vous convient. Bonne journée,
 > Hamza
 
 ## Notes pour Hamza
