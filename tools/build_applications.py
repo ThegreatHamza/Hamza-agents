@@ -4,9 +4,10 @@
 Usage:
     python3 tools/build_applications.py revenue/outbox/2026-12-04/candidatures/batch.json
 
-batch.json is written by the job-applicant agent. Format:
+batch.json is written by the job-applicant-engineer or job-applicant-tech agent. Format:
 {
   "date": "2026-12-04",
+  "track": "engineer" | "tech",             # which portfolio and CV to link (default "engineer")
   "scope": "Djibouti",
   "items": [
     {
@@ -22,7 +23,7 @@ batch.json is written by the job-applicant agent. Format:
       "subject": "Candidature : ...",        # email only
       "apply_url": "https://...",           # portal only (online form)
       "language": "fr" | "en" | "ar",
-      "cv": "FR" | "EN",
+      "cv": "FR" | "EN",                    # language of the CV for this track
       "message": "Full message text (WhatsApp text or email body)",
       "gmail_draft_url": "https://mail.google.com/...",  # email only, if a Gmail draft was created
       "fit": "One line: why Hamza fits"
@@ -41,10 +42,19 @@ import sys
 import urllib.parse
 from pathlib import Path
 
-PORTFOLIO = "https://ingenieurhamza.vercel.app"
-CV_URL = {
-    "FR": PORTFOLIO + "/cv/Hamza-Mohamed-Mahamoud-CV-FR.pdf",
-    "EN": PORTFOLIO + "/cv/Hamza-Mohamed-Mahamoud-CV-EN.pdf",
+TRACKS = {
+    # Civil engineering: repo ThegreatHamza/MyCivilPortfolio
+    "engineer": {
+        "portfolio": "https://ingenieurhamza.vercel.app",
+        "cv": {"FR": "https://ingenieurhamza.vercel.app/cv/Hamza-Mohamed-Mahamoud-CV-FR.pdf",
+               "EN": "https://ingenieurhamza.vercel.app/cv/Hamza-Mohamed-Mahamoud-CV-EN.pdf"},
+    },
+    # Web development, AI agents, automation: repo ThegreatHamza/portfo
+    "tech": {
+        "portfolio": "https://hamza-mahamoud.vercel.app",
+        "cv": {"FR": "https://hamza-mahamoud.vercel.app/cv/Hamza-Mohamed-Mahamoud-CV-Dev-FR.pdf",
+               "EN": "https://hamza-mahamoud.vercel.app/cv/Hamza-Mohamed-Mahamoud-CV-Dev-EN.pdf"},
+    },
 }
 
 
@@ -85,15 +95,22 @@ def main(path):
     p = Path(path)
     batch = json.loads(p.read_text(encoding="utf-8"))
     items = batch["items"]
+    track = batch.get("track", "engineer")
+    if track not in TRACKS:
+        sys.exit(f"unknown track {track!r}: use 'engineer' or 'tech'")
+    PORTFOLIO, CV_URL = TRACKS[track]["portfolio"], TRACKS[track]["cv"]
     for it in items:
         it["_label"], it["_href"] = action(it)
         it["_cv"] = CV_URL[it.get("cv", "FR")]
+        for bad in ("[", "<", "TODO", "XXX"):
+            if bad in it["message"]:
+                print(f"warning: item {it['id']} message contains {bad!r}: check for a placeholder")
         if it["channel"] == "whatsapp" and len(it["message"]) > 1200:
             print(f"warning: item {it['id']} WhatsApp message is long ({len(it['message'])} chars)")
 
     # ---- Markdown
     md = [f"# Job applications to approve — {batch['date']}", "",
-          f"Scope: **{batch.get('scope', 'Djibouti')}** · {len(items)} applications · "
+          f"Track: **{track}** · Scope: **{batch.get('scope', 'Djibouti')}** · {len(items)} applications · "
           f"Portfolio: {PORTFOLIO}", "",
           "Tap a link: WhatsApp opens with the message ready, you press **Send**. "
           "Email opens the Gmail draft with the CV attached, you press **Send**. "

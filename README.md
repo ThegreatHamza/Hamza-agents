@@ -6,7 +6,7 @@ Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
 1. Open **Claude Code on the web** and start a session on this repo.
 2. Type `/daily-revenue` for the daily money-making run, or just ask for something
    (for example "make a DQE from this sketch" or "build 3 websites for Djibouti cafés").
-   For jobs: `/apply-jobs 5` prepares 5 applications in Djibouti; `/apply-jobs 3 remote` looks for remote jobs.
+   For jobs: `/apply-jobs 5 engineer` prepares 5 civil-engineering applications in Djibouti; `/apply-jobs 5 tech` prepares 5 developer / automation applications (Djibouti + remote).
    Open `revenue/outbox/<date>/candidatures/APPROVE.md` on your phone and tap each link to send.
 3. The orchestrator (`CLAUDE.md`) picks the right agent, prepares the work, and asks for your approval
    before anything is sent, published or invoiced.
@@ -20,9 +20,10 @@ Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
 | `.claude/agents/automation-builder.md` | Make.com automations with free OpenRouter AI |
 | `.claude/agents/teacher-assistant.md` | Bac Pro CR lessons, exercises and course packs (French .docx) |
 | `.claude/agents/android-app-factory.md` | Offline Android apps, signed APK/AAB |
-| `.claude/agents/job-applicant.md` | Job applications with your CV: one-click WhatsApp links and Gmail drafts |
+| `.claude/agents/job-applicant-engineer.md` | Engineering job applications with your engineer CV (ingenieurhamza.vercel.app): one-click WhatsApp links and Gmail drafts |
+| `.claude/agents/job-applicant-tech.md` | Developer, AI and automation job applications with your tech CV (hamza-mahamoud.vercel.app): one-click WhatsApp links and Gmail drafts |
 | `.claude/commands/daily-revenue.md` | The `/daily-revenue` routine |
-| `.claude/commands/apply-jobs.md` | `/apply-jobs 5` (Djibouti) or `/apply-jobs 3 Ethiopia` |
+| `.claude/commands/apply-jobs.md` | `/apply-jobs 5 engineer` (Djibouti), `/apply-jobs 5 tech` (Djibouti + remote) or `/apply-jobs 3 engineer Ethiopia` |
 | `tools/build_applications.py` | Builds the one-tap approval page for a batch of applications |
 | `revenue/applications.csv` | Every job application and its status |
 | `revenue/pipeline.csv` | Every lead, proposal, invoice and payment |
