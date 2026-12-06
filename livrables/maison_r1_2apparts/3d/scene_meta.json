@@ -1,0 +1,951 @@
+{
+ "style": "djibouti-contemporain",
+ "label": "Djibouti contemporain — blanc chaud, accents sable, pierre de corail, menuiseries anthracite",
+ "materials": {
+  "peinture_facade": {
+   "name": "Peinture façade — Blanc chaud",
+   "hex": "#F1ECE2",
+   "ral": "RAL 9001",
+   "recipe": "plaster"
+  },
+  "menuiserie": {
+   "name": "Menuiserie aluminium — Anthracite",
+   "hex": "#33363A",
+   "ral": "RAL 7016",
+   "recipe": "metal_painted"
+  },
+  "vitrage": {
+   "name": "Vitrage clair 4/12/4",
+   "hex": "#9DB8C4",
+   "ral": "-",
+   "recipe": "glass"
+  },
+  "porte_entree": {
+   "name": "Porte d'entrée — Bois teck",
+   "hex": "#7A4E2D",
+   "ral": "-",
+   "recipe": "wood"
+  },
+  "ferronnerie": {
+   "name": "Ferronnerie — Anthracite",
+   "hex": "#2B2D30",
+   "ral": "RAL 7021",
+   "recipe": "metal_painted"
+  },
+  "enduit_interieur": {
+   "name": "Enduit intérieur + peinture blanche",
+   "hex": "#ECE8E1",
+   "ral": "RAL 9016",
+   "recipe": "plaster"
+  },
+  "porte_interieure": {
+   "name": "Porte isoplane bois",
+   "hex": "#B08A62",
+   "ral": "-",
+   "recipe": "wood"
+  },
+  "beton": {
+   "name": "Béton brut lissé",
+   "hex": "#BDB8AF",
+   "ral": "-",
+   "recipe": "concrete"
+  },
+  "couvertine": {
+   "name": "Couvertine béton blanc",
+   "hex": "#E6E2DA",
+   "ral": "-",
+   "recipe": "concrete_smooth"
+  },
+  "dallage_terrasse": {
+   "name": "Carrelage terrasse — Grès beige",
+   "hex": "#D4C3A6",
+   "ral": "-",
+   "recipe": "tiles"
+  },
+  "claustra": {
+   "name": "Claustra bois — Teck",
+   "hex": "#8A5A34",
+   "ral": "-",
+   "recipe": "wood"
+  },
+  "encadrement": {
+   "name": "Encadrement enduit lissé — Sable",
+   "hex": "#C9A57A",
+   "ral": "RAL 1001",
+   "recipe": "plaster_smooth"
+  },
+  "peinture_bandeau": {
+   "name": "Peinture bandeau — Grège",
+   "hex": "#8E8170",
+   "ral": "RAL 7006",
+   "recipe": "plaster"
+  },
+  "soubassement": {
+   "name": "Parement pierre de corail",
+   "hex": "#D8CDB8",
+   "ral": "-",
+   "recipe": "coral_stone"
+  },
+  "peinture_accent": {
+   "name": "Peinture accent — Sable",
+   "hex": "#C9A57A",
+   "ral": "RAL 1001",
+   "recipe": "plaster"
+  },
+  "pergola": {
+   "name": "Pergola bois — Teck",
+   "hex": "#8A5A34",
+   "ral": "-",
+   "recipe": "wood"
+  },
+  "jardiniere": {
+   "name": "Jardinière maçonnée — Sable",
+   "hex": "#C9A57A",
+   "ral": "RAL 1001",
+   "recipe": "plaster"
+  },
+  "terre": {
+   "name": "Terre végétale + paillage",
+   "hex": "#6B4F36",
+   "ral": "-",
+   "recipe": "soil"
+  },
+  "cloture": {
+   "name": "Peinture clôture — Blanc chaud",
+   "hex": "#EEE8DC",
+   "ral": "RAL 9001",
+   "recipe": "plaster"
+  },
+  "pavage": {
+   "name": "Pavé béton — Ton pierre",
+   "hex": "#CDBFA8",
+   "ral": "-",
+   "recipe": "pavers"
+  },
+  "terrain": {
+   "name": "Terrain naturel (sable)",
+   "hex": "#C8B394",
+   "ral": "-",
+   "recipe": "sand"
+  },
+  "gazon": {
+   "name": "Gazon (Paspalum)",
+   "hex": "#6E8B3D",
+   "ral": "-",
+   "recipe": "grass"
+  }
+ },
+ "vegetation": [
+  {
+   "species": "frangipanier",
+   "kind": "tree",
+   "x": 5.3,
+   "y": 0.9,
+   "z": 6.58,
+   "h": 2.62,
+   "crown": 2.25,
+   "leaf": "#5C7D35",
+   "flower": "#F7F1E1",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "laurier_rose",
+   "kind": "shrub",
+   "x": 5.3,
+   "y": 3.5,
+   "z": 6.58,
+   "h": 1.2,
+   "crown": 0.98,
+   "leaf": "#4D6A33",
+   "flower": "#E9839B",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "palmier_dattier",
+   "kind": "palm",
+   "x": 11.5,
+   "y": -1.45,
+   "z": -0.15,
+   "h": 6.5,
+   "crown": 4.5,
+   "leaf": "#5F7A3A",
+   "flower": null,
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "palmier_dattier",
+   "kind": "palm",
+   "x": -2.5,
+   "y": -1.45,
+   "z": -0.15,
+   "h": 5.98,
+   "crown": 4.14,
+   "leaf": "#5F7A3A",
+   "flower": null,
+   "context": false,
+   "rot": 0.7
+  },
+  {
+   "species": "palmier_dattier",
+   "kind": "palm",
+   "x": -2.5,
+   "y": 7.45,
+   "z": -0.15,
+   "h": 5.46,
+   "crown": 3.78,
+   "leaf": "#5F7A3A",
+   "flower": null,
+   "context": false,
+   "rot": 1.4
+  },
+  {
+   "species": "frangipanier",
+   "kind": "tree",
+   "x": -2.45,
+   "y": 3.0,
+   "z": -0.15,
+   "h": 3.5,
+   "crown": 3.0,
+   "leaf": "#5C7D35",
+   "flower": "#F7F1E1",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "bougainvillier",
+   "kind": "climber",
+   "x": -2.45,
+   "y": 4.7,
+   "z": -0.15,
+   "h": 2.6,
+   "crown": 1.6,
+   "leaf": "#4F6E2C",
+   "flower": "#C2236B",
+   "context": false,
+   "rot": 2.6
+  },
+  {
+   "species": "bougainvillier",
+   "kind": "climber",
+   "x": 6.1,
+   "y": -1.45,
+   "z": -0.15,
+   "h": 2.6,
+   "crown": 1.6,
+   "leaf": "#4F6E2C",
+   "flower": "#C2236B",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "bougainvillier",
+   "kind": "climber",
+   "x": 8.7,
+   "y": -1.45,
+   "z": -0.15,
+   "h": 2.6,
+   "crown": 1.6,
+   "leaf": "#4F6E2C",
+   "flower": "#C2236B",
+   "context": false,
+   "rot": 1.3
+  },
+  {
+   "species": "bougainvillier",
+   "kind": "climber",
+   "x": 1.1,
+   "y": -1.45,
+   "z": -0.15,
+   "h": 2.6,
+   "crown": 1.6,
+   "leaf": "#4F6E2C",
+   "flower": "#C2236B",
+   "context": false,
+   "rot": 1.3
+  },
+  {
+   "species": "laurier_rose",
+   "kind": "shrub",
+   "x": 5.625,
+   "y": -0.275,
+   "z": -0.15,
+   "h": 1.44,
+   "crown": 1.17,
+   "leaf": "#4D6A33",
+   "flower": "#E9839B",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "agave",
+   "kind": "succulent",
+   "x": 6.875,
+   "y": -0.275,
+   "z": -0.15,
+   "h": 0.9,
+   "crown": 1.1,
+   "leaf": "#7E9A86",
+   "flower": null,
+   "context": false,
+   "rot": 0.9
+  },
+  {
+   "species": "laurier_rose",
+   "kind": "shrub",
+   "x": 8.125,
+   "y": -0.275,
+   "z": -0.15,
+   "h": 1.44,
+   "crown": 1.17,
+   "leaf": "#4D6A33",
+   "flower": "#E9839B",
+   "context": false,
+   "rot": 1.8
+  },
+  {
+   "species": "agave",
+   "kind": "succulent",
+   "x": 9.375,
+   "y": -0.275,
+   "z": -0.15,
+   "h": 0.9,
+   "crown": 1.1,
+   "leaf": "#7E9A86",
+   "flower": null,
+   "context": false,
+   "rot": 2.7
+  },
+  {
+   "species": "laurier_rose",
+   "kind": "shrub",
+   "x": 0.625,
+   "y": -0.275,
+   "z": -0.15,
+   "h": 1.44,
+   "crown": 1.17,
+   "leaf": "#4D6A33",
+   "flower": "#E9839B",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "agave",
+   "kind": "succulent",
+   "x": 1.875,
+   "y": -0.275,
+   "z": -0.15,
+   "h": 0.9,
+   "crown": 1.1,
+   "leaf": "#7E9A86",
+   "flower": null,
+   "context": false,
+   "rot": 0.9
+  },
+  {
+   "species": "laurier_rose",
+   "kind": "shrub",
+   "x": -0.375,
+   "y": 0.625,
+   "z": -0.15,
+   "h": 1.44,
+   "crown": 1.17,
+   "leaf": "#4D6A33",
+   "flower": "#E9839B",
+   "context": false,
+   "rot": 0.0
+  },
+  {
+   "species": "neem",
+   "kind": "tree",
+   "x": -6.2,
+   "y": -3.1,
+   "z": -0.08,
+   "h": 6.0,
+   "crown": 5.0,
+   "leaf": "#4E6E2E",
+   "flower": null,
+   "context": true,
+   "rot": 0.4
+  },
+  {
+   "species": "neem",
+   "kind": "tree",
+   "x": 15.5,
+   "y": -3.1,
+   "z": -0.08,
+   "h": 5.52,
+   "crown": 4.6,
+   "leaf": "#4E6E2E",
+   "flower": null,
+   "context": true,
+   "rot": 2.1
+  }
+ ],
+ "context": [
+  {
+   "name": "trottoir",
+   "box": [
+    -28.0,
+    -4.2,
+    -0.4,
+    37.0,
+    -2.0,
+    -0.08000000000000002
+   ],
+   "mat": "sidewalk"
+  },
+  {
+   "name": "bordure",
+   "box": [
+    -28.0,
+    -4.35,
+    -0.4,
+    37.0,
+    -4.2,
+    -0.06
+   ],
+   "mat": "curb"
+  },
+  {
+   "name": "chaussee",
+   "box": [
+    -28.0,
+    -12.35,
+    -0.5,
+    37.0,
+    -4.35,
+    -0.22
+   ],
+   "mat": "asphalt"
+  },
+  {
+   "name": "bordure_face",
+   "box": [
+    -28.0,
+    -12.5,
+    -0.4,
+    37.0,
+    -12.35,
+    -0.06
+   ],
+   "mat": "curb"
+  },
+  {
+   "name": "trottoir_face",
+   "box": [
+    -28.0,
+    -14.7,
+    -0.4,
+    37.0,
+    -12.5,
+    -0.08000000000000002
+   ],
+   "mat": "sidewalk"
+  },
+  {
+   "name": "sol_lointain",
+   "box": [
+    -403.0,
+    -402.0,
+    -0.7,
+    412.0,
+    408.0,
+    -0.51
+   ],
+   "mat": "sand"
+  },
+  {
+   "name": "voisin_droit",
+   "box": [
+    12.0,
+    1.0,
+    -0.2,
+    23.0,
+    9.0,
+    5.9
+   ],
+   "mat": "neighbour_a"
+  },
+  {
+   "name": "voisin_droit_acro",
+   "box": [
+    12.0,
+    1.0,
+    5.9,
+    23.0,
+    1.15,
+    6.6
+   ],
+   "mat": "neighbour_a"
+  },
+  {
+   "name": "cloture_voisin_droit",
+   "box": [
+    12.01,
+    -2.2,
+    -0.2,
+    23.0,
+    -2.0,
+    1.7
+   ],
+   "mat": "neighbour_a"
+  },
+  {
+   "name": "voisin_arriere",
+   "box": [
+    -4.0,
+    8.01,
+    -0.2,
+    13.0,
+    17.0,
+    7.4
+   ],
+   "mat": "neighbour_b"
+  },
+  {
+   "name": "voisin_gauche",
+   "box": [
+    -15.0,
+    1.0,
+    -0.2,
+    -3.25,
+    9.0,
+    3.4
+   ],
+   "mat": "neighbour_c"
+  },
+  {
+   "name": "cloture_voisin_gauche",
+   "box": [
+    -15.0,
+    -2.2,
+    -0.2,
+    -3.25,
+    -2.0,
+    1.7
+   ],
+   "mat": "neighbour_c"
+  }
+ ],
+ "facades": [
+  {
+   "wall": "M1",
+   "normal": [
+    0,
+    -1
+   ],
+   "face": 0.0,
+   "span": [
+    0.0,
+    12.0
+   ],
+   "H": true,
+   "main": true
+  },
+  {
+   "wall": "M2",
+   "normal": [
+    -1,
+    0
+   ],
+   "face": 0.0,
+   "span": [
+    0.0,
+    8.0
+   ],
+   "H": false,
+   "main": false
+  }
+ ],
+ "windows": [
+  {
+   "id": "o1",
+   "wall": "M1",
+   "door": false,
+   "H": true,
+   "a": 0.7,
+   "b": 1.3,
+   "z1": 1.6,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o2",
+   "wall": "M1",
+   "door": true,
+   "H": true,
+   "a": 3.5,
+   "b": 4.5,
+   "z1": 0.0,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o3",
+   "wall": "M1",
+   "door": false,
+   "H": true,
+   "a": 4.8,
+   "b": 5.8,
+   "z1": 1.0,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o4",
+   "wall": "M1",
+   "door": false,
+   "H": true,
+   "a": 6.9,
+   "b": 8.1,
+   "z1": 1.0,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o5",
+   "wall": "M1",
+   "door": false,
+   "H": true,
+   "a": 9.85,
+   "b": 11.05,
+   "z1": 1.0,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o6",
+   "wall": "M2",
+   "door": false,
+   "H": false,
+   "a": 0.7,
+   "b": 1.3,
+   "z1": 1.6,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    -1,
+    0
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o7",
+   "wall": "M2",
+   "door": false,
+   "H": false,
+   "a": 2.5,
+   "b": 3.5,
+   "z1": 1.2,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    -1,
+    0
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o8",
+   "wall": "M2",
+   "door": false,
+   "H": false,
+   "a": 6.8,
+   "b": 7.7,
+   "z1": 1.0,
+   "z2": 2.2,
+   "face": 0.0,
+   "normal": [
+    -1,
+    0
+   ],
+   "level": "RDC",
+   "facade": true
+  },
+  {
+   "id": "o15",
+   "wall": "N1",
+   "door": false,
+   "H": true,
+   "a": 0.95,
+   "b": 2.15,
+   "z1": 4.0600000000000005,
+   "z2": 5.260000000000001,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "R+1",
+   "facade": true
+  },
+  {
+   "id": "o16",
+   "wall": "N1",
+   "door": false,
+   "H": true,
+   "a": 3.7,
+   "b": 5.3,
+   "z1": 4.0600000000000005,
+   "z2": 5.260000000000001,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "R+1",
+   "facade": true
+  },
+  {
+   "id": "o17",
+   "wall": "N1",
+   "door": false,
+   "H": true,
+   "a": 6.7,
+   "b": 8.3,
+   "z1": 4.0600000000000005,
+   "z2": 5.260000000000001,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "R+1",
+   "facade": true
+  },
+  {
+   "id": "o18",
+   "wall": "N1",
+   "door": false,
+   "H": true,
+   "a": 9.85,
+   "b": 11.05,
+   "z1": 4.0600000000000005,
+   "z2": 5.260000000000001,
+   "face": 0.0,
+   "normal": [
+    0,
+    -1
+   ],
+   "level": "R+1",
+   "facade": true
+  },
+  {
+   "id": "o19",
+   "wall": "N2",
+   "door": false,
+   "H": false,
+   "a": 1.4,
+   "b": 2.4,
+   "z1": 4.0600000000000005,
+   "z2": 5.260000000000001,
+   "face": 0.0,
+   "normal": [
+    -1,
+    0
+   ],
+   "level": "R+1",
+   "facade": true
+  },
+  {
+   "id": "o20",
+   "wall": "N2",
+   "door": false,
+   "H": false,
+   "a": 5.0,
+   "b": 5.6,
+   "z1": 4.66,
+   "z2": 5.26,
+   "face": 0.0,
+   "normal": [
+    -1,
+    0
+   ],
+   "level": "R+1",
+   "facade": true
+  },
+  {
+   "id": "o21",
+   "wall": "N2",
+   "door": true,
+   "H": false,
+   "a": 6.8,
+   "b": 7.7,
+   "z1": 3.06,
+   "z2": 5.26,
+   "face": 0.0,
+   "normal": [
+    -1,
+    0
+   ],
+   "level": "R+1",
+   "facade": true
+  }
+ ],
+ "bbox": [
+  0.0,
+  0.0,
+  0,
+  12.0,
+  8.0,
+  6.859999999999999
+ ],
+ "parcel": [
+  -3.0,
+  -2.0,
+  12.0,
+  8.0
+ ],
+ "entrance": {
+  "a": 3.5,
+  "b": 4.5,
+  "face": 0.0,
+  "normal": [
+   0,
+   -1
+  ],
+  "H": true
+ },
+ "fence": {
+  "segments": [
+   {
+    "p": [
+     12.0,
+     -2.0
+    ],
+    "q": [
+     12.0,
+     -0.02
+    ],
+    "n": [
+     -1.0,
+     0.0
+    ],
+    "street": 0.0
+   },
+   {
+    "p": [
+     -0.02,
+     8.0
+    ],
+    "q": [
+     -3.0,
+     8.0
+    ],
+    "n": [
+     -0.0,
+     -1.0
+    ],
+    "street": 0.0
+   },
+   {
+    "p": [
+     -3.0,
+     8.0
+    ],
+    "q": [
+     -3.0,
+     -2.0
+    ],
+    "n": [
+     1.0,
+     0.0
+    ],
+    "street": 0.0
+   },
+   {
+    "p": [
+     -3.0,
+     -2.0
+    ],
+    "q": [
+     12.0,
+     -2.0
+    ],
+    "n": [
+     -0.0,
+     1.0
+    ],
+    "street": 1.0
+   }
+  ],
+  "h": 2.0,
+  "solid": 1.1,
+  "t": 0.2,
+  "TN": -0.2,
+  "type": "mixte"
+ },
+ "levels": [
+  {
+   "name": "RDC",
+   "z_floor": 0.0,
+   "ffl": 0.0,
+   "wall_top": 2.8,
+   "slab_top": 3.0
+  },
+  {
+   "name": "R+1",
+   "z_floor": 3.0,
+   "ffl": 3.06,
+   "wall_top": 5.859999999999999,
+   "slab_top": 6.06
+  }
+ ],
+ "code": "maison_r1_2apparts",
+ "stair": {
+  "x1": -1.2,
+  "x2": 0.0,
+  "y1": 1.66,
+  "y2": 6.700000000000001,
+  "z_top": 3.0610000000000004
+ },
+ "gate": [
+  [
+   3.3499999999999996,
+   -2.0
+  ],
+  [
+   4.65,
+   -2.0
+  ],
+  [
+   -0.0,
+   1.0
+  ]
+ ]
+}

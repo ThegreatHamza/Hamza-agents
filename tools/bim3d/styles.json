@@ -1,0 +1,103 @@
+{
+  "_doc": "Architectural style presets for the 3D/BIM agent. Each material key is used in the IFC (IfcMaterial + IfcSurfaceStyle + Pset_Finition) and by the renderer (recipe). Colours are sRGB hex. 'ral' is an indicative paint reference for the DQE/peinture; the client confirms the final reference on site.",
+
+  "djibouti-contemporain": {
+    "label": "Djibouti contemporain — blanc chaud, accents sable, pierre de corail, menuiseries anthracite",
+    "materials": {
+      "peinture_facade":   {"name": "Peinture façade — Blanc chaud", "hex": "#F1ECE2", "ral": "RAL 9001", "recipe": "plaster"},
+      "peinture_accent":   {"name": "Peinture accent — Sable",       "hex": "#C9A57A", "ral": "RAL 1001", "recipe": "plaster"},
+      "peinture_bandeau":  {"name": "Peinture bandeau — Grège",      "hex": "#8E8170", "ral": "RAL 7006", "recipe": "plaster"},
+      "soubassement":      {"name": "Parement pierre de corail",     "hex": "#D8CDB8", "ral": "-",        "recipe": "coral_stone"},
+      "encadrement":       {"name": "Encadrement enduit lissé — Sable", "hex": "#C9A57A", "ral": "RAL 1001", "recipe": "plaster_smooth"},
+      "menuiserie":        {"name": "Menuiserie aluminium — Anthracite", "hex": "#33363A", "ral": "RAL 7016", "recipe": "metal_painted"},
+      "vitrage":           {"name": "Vitrage clair 4/12/4",          "hex": "#9DB8C4", "ral": "-",        "recipe": "glass"},
+      "porte_entree":      {"name": "Porte d'entrée — Bois teck",    "hex": "#7A4E2D", "ral": "-",        "recipe": "wood"},
+      "ferronnerie":       {"name": "Ferronnerie — Anthracite",      "hex": "#2B2D30", "ral": "RAL 7021", "recipe": "metal_painted"},
+      "claustra":          {"name": "Claustra bois — Teck",          "hex": "#8A5A34", "ral": "-",        "recipe": "wood"},
+      "couvertine":        {"name": "Couvertine béton blanc",        "hex": "#E6E2DA", "ral": "-",        "recipe": "concrete_smooth"},
+      "beton":             {"name": "Béton brut lissé",              "hex": "#BDB8AF", "ral": "-",        "recipe": "concrete"},
+      "cloture":           {"name": "Peinture clôture — Blanc chaud", "hex": "#EEE8DC", "ral": "RAL 9001", "recipe": "plaster"},
+      "pavage":            {"name": "Pavé béton — Ton pierre",       "hex": "#CDBFA8", "ral": "-",        "recipe": "pavers"},
+      "dallage_terrasse":  {"name": "Carrelage terrasse — Grès beige", "hex": "#D4C3A6", "ral": "-",      "recipe": "tiles"},
+      "gazon":             {"name": "Gazon (Paspalum)",              "hex": "#6E8B3D", "ral": "-",        "recipe": "grass"},
+      "terre":             {"name": "Terre végétale + paillage",     "hex": "#6B4F36", "ral": "-",        "recipe": "soil"},
+      "gravier":           {"name": "Gravier décoratif blanc",       "hex": "#DCD6CB", "ral": "-",        "recipe": "gravel"},
+      "jardiniere":        {"name": "Jardinière maçonnée — Sable",   "hex": "#C9A57A", "ral": "RAL 1001", "recipe": "plaster"},
+      "pergola":           {"name": "Pergola bois — Teck",           "hex": "#8A5A34", "ral": "-",        "recipe": "wood"},
+      "terrain":           {"name": "Terrain naturel (sable)",       "hex": "#C8B394", "ral": "-",        "recipe": "sand"}
+    },
+    "facade": {"encadrements": true, "appuis": true, "casquettes": true, "bandeaux": true, "soubassement": true, "acrotere_couvertine": true, "auvent_entree": true, "claustra_escalier": true, "pergola_terrasse": true, "ailettes": false},
+    "cloture": {"hauteur": 2.0, "partie_pleine": 1.1, "type": "mixte", "piliers": true},
+    "vegetation": {"palette": ["palmier_dattier", "bougainvillier", "laurier_rose", "neem", "frangipanier", "agave"], "densite": "genereuse"}
+  },
+
+  "djibouti-traditionnel": {
+    "label": "Djibouti traditionnel (arabo-swahili) — chaux blanche, volets bleus, bois sculpté, pierre de corail",
+    "materials": {
+      "peinture_facade":   {"name": "Badigeon de chaux — Blanc",     "hex": "#F4F1EA", "ral": "RAL 9010", "recipe": "plaster"},
+      "peinture_accent":   {"name": "Peinture accent — Bleu Djibouti", "hex": "#2E6DA4", "ral": "RAL 5017", "recipe": "plaster"},
+      "peinture_bandeau":  {"name": "Bandeau chaux — Ocre",          "hex": "#C9964F", "ral": "RAL 1024", "recipe": "plaster"},
+      "soubassement":      {"name": "Parement pierre de corail",     "hex": "#D3C6AE", "ral": "-",        "recipe": "coral_stone"},
+      "encadrement":       {"name": "Encadrement pierre de corail",  "hex": "#D9CDB5", "ral": "-",        "recipe": "coral_stone"},
+      "menuiserie":        {"name": "Menuiserie bois peint — Bleu",  "hex": "#2E6DA4", "ral": "RAL 5017", "recipe": "wood_painted"},
+      "vitrage":           {"name": "Vitrage clair",                 "hex": "#9DB8C4", "ral": "-",        "recipe": "glass"},
+      "porte_entree":      {"name": "Porte sculptée — Bois dur",     "hex": "#5E3B22", "ral": "-",        "recipe": "wood"},
+      "ferronnerie":       {"name": "Fer forgé — Noir",              "hex": "#1E1E1E", "ral": "RAL 9005", "recipe": "metal_painted"},
+      "claustra":          {"name": "Moucharabieh bois",             "hex": "#6E4426", "ral": "-",        "recipe": "wood"},
+      "couvertine":        {"name": "Couvertine chaux blanche",      "hex": "#EFEBE3", "ral": "-",        "recipe": "plaster_smooth"},
+      "beton":             {"name": "Béton enduit",                  "hex": "#CFC9BE", "ral": "-",        "recipe": "concrete"},
+      "cloture":           {"name": "Clôture chaux — Blanc",         "hex": "#F2EEE6", "ral": "RAL 9010", "recipe": "plaster"},
+      "pavage":            {"name": "Dalle pierre calcaire",         "hex": "#D6C8AE", "ral": "-",        "recipe": "pavers"},
+      "dallage_terrasse":  {"name": "Carreaux ciment terre cuite",   "hex": "#B9774E", "ral": "-",        "recipe": "tiles"},
+      "gazon":             {"name": "Gazon (Paspalum)",              "hex": "#6E8B3D", "ral": "-",        "recipe": "grass"},
+      "terre":             {"name": "Terre végétale + paillage",     "hex": "#6B4F36", "ral": "-",        "recipe": "soil"},
+      "gravier":           {"name": "Gravier ocre",                  "hex": "#CBB38C", "ral": "-",        "recipe": "gravel"},
+      "jardiniere":        {"name": "Jardinière chaux — Blanc",      "hex": "#F2EEE6", "ral": "RAL 9010", "recipe": "plaster"},
+      "pergola":           {"name": "Pergola bois foncé",            "hex": "#5E3B22", "ral": "-",        "recipe": "wood"},
+      "terrain":           {"name": "Terrain naturel (sable)",       "hex": "#C8B394", "ral": "-",        "recipe": "sand"}
+    },
+    "facade": {"encadrements": true, "appuis": true, "casquettes": false, "bandeaux": true, "soubassement": true, "acrotere_couvertine": true, "auvent_entree": true, "claustra_escalier": true, "pergola_terrasse": true, "ailettes": false},
+    "cloture": {"hauteur": 2.0, "partie_pleine": 2.0, "type": "pleine", "piliers": true},
+    "vegetation": {"palette": ["palmier_dattier", "bougainvillier", "neem", "laurier_rose", "frangipanier"], "densite": "genereuse"}
+  },
+
+  "sable-moderne": {
+    "label": "Moderne minimal — enduit sable, accents blancs, menuiseries noires, ailettes verticales",
+    "materials": {
+      "peinture_facade":   {"name": "Enduit taloché — Sable",        "hex": "#D8B892", "ral": "RAL 1001", "recipe": "plaster"},
+      "peinture_accent":   {"name": "Peinture accent — Blanc pur",   "hex": "#F6F5F1", "ral": "RAL 9010", "recipe": "plaster"},
+      "peinture_bandeau":  {"name": "Bandeau — Blanc pur",           "hex": "#F6F5F1", "ral": "RAL 9010", "recipe": "plaster"},
+      "soubassement":      {"name": "Parement pierre grise",         "hex": "#8F8B84", "ral": "-",        "recipe": "coral_stone"},
+      "encadrement":       {"name": "Encadrement — Blanc pur",       "hex": "#F6F5F1", "ral": "RAL 9010", "recipe": "plaster_smooth"},
+      "menuiserie":        {"name": "Menuiserie aluminium — Noir",   "hex": "#1D1D1F", "ral": "RAL 9005", "recipe": "metal_painted"},
+      "vitrage":           {"name": "Vitrage teinté gris",           "hex": "#7E8D96", "ral": "-",        "recipe": "glass"},
+      "porte_entree":      {"name": "Porte pivot — Noyer",           "hex": "#5A3A22", "ral": "-",        "recipe": "wood"},
+      "ferronnerie":       {"name": "Acier — Noir mat",              "hex": "#1D1D1F", "ral": "RAL 9005", "recipe": "metal_painted"},
+      "claustra":          {"name": "Ailettes bois — Noyer",         "hex": "#6A4529", "ral": "-",        "recipe": "wood"},
+      "couvertine":        {"name": "Couvertine alu — Blanc",        "hex": "#F2F2EF", "ral": "RAL 9010", "recipe": "metal_painted"},
+      "beton":             {"name": "Béton brut",                    "hex": "#B5B1A9", "ral": "-",        "recipe": "concrete"},
+      "cloture":           {"name": "Clôture enduit — Sable",        "hex": "#D3B48F", "ral": "RAL 1001", "recipe": "plaster"},
+      "pavage":            {"name": "Dalle grand format — Gris clair", "hex": "#C9C5BC", "ral": "-",      "recipe": "pavers"},
+      "dallage_terrasse":  {"name": "Dalle grès cérame — Gris",      "hex": "#A9A49B", "ral": "-",        "recipe": "tiles"},
+      "gazon":             {"name": "Gazon (Paspalum)",              "hex": "#6E8B3D", "ral": "-",        "recipe": "grass"},
+      "terre":             {"name": "Terre végétale + paillage",     "hex": "#5E4632", "ral": "-",        "recipe": "soil"},
+      "gravier":           {"name": "Galets gris",                   "hex": "#9C978F", "ral": "-",        "recipe": "gravel"},
+      "jardiniere":        {"name": "Jardinière béton — Gris",       "hex": "#A9A49B", "ral": "-",        "recipe": "concrete"},
+      "pergola":           {"name": "Pergola acier — Noir",          "hex": "#1D1D1F", "ral": "RAL 9005", "recipe": "metal_painted"},
+      "terrain":           {"name": "Terrain naturel (sable)",       "hex": "#C8B394", "ral": "-",        "recipe": "sand"}
+    },
+    "facade": {"encadrements": true, "appuis": true, "casquettes": true, "bandeaux": true, "soubassement": true, "acrotere_couvertine": true, "auvent_entree": true, "claustra_escalier": true, "pergola_terrasse": true, "ailettes": true},
+    "cloture": {"hauteur": 1.9, "partie_pleine": 1.0, "type": "mixte", "piliers": false},
+    "vegetation": {"palette": ["palmier_washingtonia", "agave", "laurier_rose", "neem", "bougainvillier"], "densite": "equilibree"}
+  },
+
+  "_species": {
+    "palmier_dattier":      {"label": "Palmier dattier (Phoenix dactylifera)", "kind": "palm",  "h": 6.5, "crown": 4.5, "leaf": "#5F7A3A"},
+    "palmier_washingtonia": {"label": "Palmier Washingtonia",                 "kind": "palm",  "h": 7.5, "crown": 3.2, "leaf": "#647F3F"},
+    "neem":                 {"label": "Neem (Azadirachta indica)",            "kind": "tree",  "h": 6.0, "crown": 5.0, "leaf": "#4E6E2E"},
+    "frangipanier":         {"label": "Frangipanier (Plumeria)",              "kind": "tree",  "h": 3.5, "crown": 3.0, "leaf": "#5C7D35", "flower": "#F7F1E1"},
+    "bougainvillier":       {"label": "Bougainvillier",                       "kind": "climber", "h": 2.6, "crown": 1.6, "leaf": "#4F6E2C", "flower": "#C2236B"},
+    "laurier_rose":         {"label": "Laurier-rose (Nerium oleander)",       "kind": "shrub", "h": 1.6, "crown": 1.3, "leaf": "#4D6A33", "flower": "#E9839B"},
+    "agave":                {"label": "Agave",                                 "kind": "succulent", "h": 0.9, "crown": 1.1, "leaf": "#7E9A86"}
+  }
+}
