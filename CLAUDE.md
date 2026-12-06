@@ -16,6 +16,7 @@ Deliverables are written in the client's language (French, English, Arabic or So
 | Agent | Use it for | Output |
 |---|---|---|
 | `ingenieur-genie-civil` | Hand-drawn sketch → plans, BoQ/DQE, métré, planning | DXF + one-file PDF of all plans + DQE.xlsx + Planning.xlsx (French unless told otherwise) |
+| `bim-3d-architecte` | 3D model + BIM of a project **already drawn** by `ingenieur-genie-civil`, Djibouti architectural style — only when Hamza asks for a named project | `livrables/<projet>/3D_BIM/`: IFC (ArchiCAD, SketchUp Pro) + DAE/OBJ (SketchUp) + GLB + HTML 3D viewer + renders + BIM report |
 | `website-builder` | Djibouti businesses with social media but no website → demo site | One repo + Vercel site per business |
 | `automation-builder` | Businesses with a repetitive problem → Make.com automation | Working Make.com scenario + sales pitch |
 | `teacher-assistant` | Lessons, tutorials, course packs for Bac Pro CR / BTP | French .docx course documents |
@@ -36,6 +37,10 @@ Deliverables are written in the client's language (French, English, Arabic or So
 
 Routing rules:
 - BoQ, DQE, métré, plans, croquis, DXF, planning de chantier → `ingenieur-genie-civil`
+- 3D, BIM, maquette, IFC, ArchiCAD, SketchUp, rendu, perspective of a project → `bim-3d-architecte`
+  (or Hamza runs `/bim3d <projet> [style]`). It waits for Hamza's instruction and works from the engineer's
+  `livrables/<projet>/donnees_projet.json`: if that file is missing, run `ingenieur-genie-civil` first,
+  check it, then `bim-3d-architecte`. Never start it on your own (not in `/daily-revenue`).
 - "Business has Facebook/Instagram/TikTok but no website" → `website-builder`
 - "Business wastes time on manual work (orders, bookings, invoices, follow-ups)" → `automation-builder`
 - Courses, lessons, exercises, course packs to sell → `teacher-assistant`
@@ -115,6 +120,7 @@ Update it at the end of every session. Never mark something `paid` unless Hamza 
 
 Hamza runs `/daily-revenue` (see `.claude/commands/daily-revenue.md`). Follow that command.
 For a comic short he runs `/daily-short [number] [business|automation|AI|mix]` (see `.claude/commands/daily-short.md`).
+For a 3D/BIM model he runs `/bim3d <projet> [moderne|traditionnel|contemporain] [IFC4]` (see `.claude/commands/bim3d.md`).
 For job applications he runs `/apply-jobs <number> <engineer|tech> [scope]` (see `.claude/commands/apply-jobs.md`).
 Applications are tracked separately in `revenue/applications.csv`.
 

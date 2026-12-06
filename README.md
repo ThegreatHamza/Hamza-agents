@@ -1,6 +1,6 @@
 # hamza-agents
 
-Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
+Hamza's Claude Code "agent HQ": one orchestrator plus its specialist subagents.
 
 ## How to use
 1. Open **Claude Code on the web** and start a session on this repo.
@@ -9,6 +9,8 @@ Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
    For jobs: `/apply-jobs 5 engineer` prepares 5 civil-engineering applications in Djibouti; `/apply-jobs 5 tech` prepares 5 developer / automation applications (Djibouti + remote).
    Open `revenue/outbox/<date>/candidatures/APPROVE.md` on your phone and tap each link to send.
    For videos: `/daily-short` makes one comic-style TikTok/Short on a brand-new business, automation or AI topic.
+   For 3D/BIM: `/bim3d maison_r1_2apparts` builds the Djibouti-style 3D model of a project already drawn by the
+   civil engineer — `.ifc` for ArchiCAD / SketchUp Pro, `.dae` for SketchUp, a 3D viewer you open on your phone, and renders.
 3. The orchestrator (`CLAUDE.md`) picks the right agent, prepares the work, and asks for your approval
    before anything is sent, published or invoiced.
 
@@ -17,6 +19,9 @@ Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
 |---|---|
 | `CLAUDE.md` | The orchestrator: goals, team, routing, safety rules, PayPal rules |
 | `.claude/agents/ingenieur-genie-civil.md` | Sketch → DXF plans, DQE, planning (French) |
+| `.claude/agents/bim-3d-architecte.md` | 3D model + BIM from the engineer's plans, Djibouti style (IFC, DAE, OBJ, GLB, viewer, renders) |
+| `.claude/commands/bim3d.md` | `/bim3d <projet> [moderne\|traditionnel\|contemporain] [IFC4]` |
+| `tools/bim3d/` | BIM engine: converter (`from_ingenieur.py`), builder (`build.py`), Djibouti style kit, model format |
 | `.claude/agents/website-builder.md` | Demo websites for Djibouti businesses (GitHub + Vercel) |
 | `.claude/agents/automation-builder.md` | Make.com automations with free OpenRouter AI |
 | `.claude/agents/teacher-assistant.md` | Bac Pro CR lessons, exercises and course packs (French .docx) |

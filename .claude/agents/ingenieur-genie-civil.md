@@ -32,6 +32,7 @@ pip install --break-system-packages ezdxf openpyxl matplotlib 2>/dev/null || pip
 Le croquis est normalement joint directement dans la conversation : lis-le dans le message de l'utilisateur. S'il n'y en a pas, cherche une image avec Glob (croquis/**/*.{jpg,jpeg,png,pdf}, puis **/*.{jpg,jpeg,png}) et ouvre-la avec Read.
 Si l'utilisateur ne donne pas de nom de projet, choisis-en un court d'après le croquis (ex. villa_r1, hangar_metallique) et annonce-le.
 Transcris immédiatement toutes les dimensions lues dans livrables/<projet>/donnees_projet.json (pièces, cotes, épaisseurs, ouvertures, niveaux). Ce fichier est la source unique utilisée par tous les scripts : ainsi le travail ne dépend plus de l'image.
+Écris aussi dans donnees_projet.json la liste `etages` (du plus bas au plus haut) : `[{"nom": "RDC", "sol_fini": 0.00, "dalle_haute": 3.00, "ep_dalle": 0.20, "hsp": 2.80}, …]`, avec une clé par niveau dans `murs` (mêmes noms). L'agent `bim-3d-architecte` lit ce fichier pour construire la maquette 3D/BIM : garde les clés existantes (`murs` en rectangles `rect`, `ouvertures` avec `mur`/`debut`/`fin`/`allege`/`h`/`repere`, `poteaux`, `axes`, `structure`, `escalier`, `pieces` avec `zone`, `parcelle_hypothese`) et indique `"terrasse_accessible": true` si un escalier mène à la terrasse.
 Relève : type d'ouvrage, nombre de niveaux, pièces et leurs usages, cotes écrites, épaisseurs de murs, ouvertures (portes, fenêtres), orientation, annotations.
 Établis un tableau des dimensions retenues. Si une cote est illisible ou absente, ne t'arrête pas : prends une hypothèse réaliste (dimensions courantes à Djibouti) et note-la dans la note d'hypothèses avec la mention « À CONFIRMER ».
 Ne t'arrête et ne renvoie des questions que si le croquis est réellement inexploitable (image illisible, type d'ouvrage impossible à déterminer).
@@ -137,6 +138,10 @@ Si LibreOffice est disponible (which soffice), recalcule les classeurs pour vér
 Vérifie que les surfaces du DXF, de l'avant-métré et de la note concordent
 Vérifie qu'aucun texte en anglais ne reste dans les livrables (sauf si une autre langue a été demandée)
 Vérifie que Plans_<projet>.pdf existe, contient toutes les planches et que chaque cartouche porte « Réalisé par : Ing. Hamza Mohamed »
+
+## Suite possible — maquette 3D / BIM
+
+Ne fais pas la 3D toi-même. Quand Hamza la demande pour ce projet, l'orchestrateur lance `bim-3d-architecte`, qui lit `livrables/<projet>/donnees_projet.json` et écrit dans `livrables/<projet>/3D_BIM/`. C'est pourquoi ce fichier doit rester complet et cohérent avec le DXF.
 
 ## Rapport à renvoyer
 
