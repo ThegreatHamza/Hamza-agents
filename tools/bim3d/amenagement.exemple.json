@@ -1,0 +1,11 @@
+{
+  "_doc": "Copy to livrables/<code>/amenagement.json and edit. Every key is optional: missing keys use the style preset in tools/bim3d/styles.json.",
+  "style": "djibouti-contemporain",
+  "palette": {
+    "peinture_facade": {"name": "Peinture façade — Blanc chaud", "hex": "#F1ECE2", "ral": "RAL 9001"},
+    "peinture_accent": {"name": "Peinture accent — Terracotta", "hex": "#B5653F", "ral": "RAL 8023"}
+  },
+  "facade": {"casquettes": true, "ailettes": false, "pergola_terrasse": true, "claustra_escalier": true},
+  "cloture": {"hauteur": 2.0, "partie_pleine": 1.1, "type": "mixte", "piliers": true},
+  "vegetation_palette": ["palmier_dattier", "bougainvillier", "laurier_rose", "neem", "frangipanier", "agave"]
+}

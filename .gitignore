@@ -11,3 +11,14 @@ shorts/**/preview/
 shorts/**/*-silent.mp4
 shorts/**/frame_*.png
 shorts/**/contact_sheet.png
+
+# 3D/BIM heavy exports (zipped into pack_3d_<code>.zip and shared via Drive)
+livrables/**/3d/*.blend
+livrables/**/3d/*.blend1
+livrables/**/3d/*.glb
+livrables/**/3d/*.fbx
+livrables/**/3d/*.obj
+livrables/**/3d/*.mtl
+livrables/**/3d/*.zip
+livrables/**/3d/rendus/*.png
+livrables/**/3d_variantes/

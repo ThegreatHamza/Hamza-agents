@@ -1,0 +1,23 @@
+{
+  "style": "djibouti-contemporain",
+  "facade": {
+    "casquettes": true,
+    "ailettes": false,
+    "pergola_terrasse": true,
+    "claustra_escalier": true
+  },
+  "cloture": {
+    "hauteur": 2.0,
+    "partie_pleine": 1.1,
+    "type": "mixte",
+    "piliers": true
+  },
+  "vegetation_palette": [
+    "palmier_dattier",
+    "bougainvillier",
+    "laurier_rose",
+    "neem",
+    "frangipanier",
+    "agave"
+  ]
+}

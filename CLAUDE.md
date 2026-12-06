@@ -16,6 +16,7 @@ Deliverables are written in the client's language (French, English, Arabic or So
 | Agent | Use it for | Output |
 |---|---|---|
 | `ingenieur-genie-civil` | Hand-drawn sketch → plans, BoQ/DQE, métré, planning | DXF + one-file PDF of all plans + DQE.xlsx + Planning.xlsx (French unless told otherwise) |
+| `architecte-3d-bim` | A project already drawn by `ingenieur-genie-civil` → IFC BIM + facade beautification, paint palette (RAL), landscaping and greenery, photoreal renders, A3 board (`tools/bim3d/`) | `livrables/<code>/3d/`: IFC (ArchiCAD/SketchUp) + 5 renders + Planche PDF + finishes/landscape quantities + 3D pack (FBX/GLB/OBJ/.blend) |
 | `website-builder` | Djibouti businesses with social media but no website → demo site | One repo + Vercel site per business |
 | `automation-builder` | Businesses with a repetitive problem → Make.com automation | Working Make.com scenario + sales pitch |
 | `teacher-assistant` | Lessons, tutorials, course packs for Bac Pro CR / BTP | French .docx course documents |
@@ -36,6 +37,12 @@ Deliverables are written in the client's language (French, English, Arabic or So
 
 Routing rules:
 - BoQ, DQE, métré, plans, croquis, DXF, planning de chantier → `ingenieur-genie-civil`
+- 3D, BIM, IFC, maquette, perspectives, rendus, façade, peinture, aménagement paysager, végétalisation → `architecte-3d-bim`,
+  only when Hamza names a project. It needs `livrables/<code>/donnees_projet.json`: if the project has none, run
+  `ingenieur-genie-civil` first, then `architecte-3d-bim`. Before delegating, ask Hamza for the style
+  (djibouti-contemporain / djibouti-traditionnel / sable-moderne, or "show me variants"), client wishes
+  (colours, plants, fence, pergola) and the board title. Pass `quantites_amenagement.csv` back to
+  `ingenieur-genie-civil` when the DQE must include the paint and landscaping lots.
 - "Business has Facebook/Instagram/TikTok but no website" → `website-builder`
 - "Business wastes time on manual work (orders, bookings, invoices, follow-ups)" → `automation-builder`
 - Courses, lessons, exercises, course packs to sell → `teacher-assistant`

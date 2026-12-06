@@ -1,6 +1,6 @@
 # hamza-agents
 
-Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
+Hamza's Claude Code "agent HQ": one orchestrator plus a team of specialist subagents (see the table below).
 
 ## How to use
 1. Open **Claude Code on the web** and start a session on this repo.
@@ -9,6 +9,7 @@ Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
    For jobs: `/apply-jobs 5 engineer` prepares 5 civil-engineering applications in Djibouti; `/apply-jobs 5 tech` prepares 5 developer / automation applications (Djibouti + remote).
    Open `revenue/outbox/<date>/candidatures/APPROVE.md` on your phone and tap each link to send.
    For videos: `/daily-short` makes one comic-style TikTok/Short on a brand-new business, automation or AI topic.
+   For 3D: "make the 3D of maison_r1_2apparts, style djibouti-traditionnel" → BIM + renders + board in `livrables/<code>/3d/`.
 3. The orchestrator (`CLAUDE.md`) picks the right agent, prepares the work, and asks for your approval
    before anything is sent, published or invoiced.
 
@@ -17,6 +18,9 @@ Hamza's Claude Code "agent HQ": one orchestrator plus six specialist subagents.
 |---|---|
 | `CLAUDE.md` | The orchestrator: goals, team, routing, safety rules, PayPal rules |
 | `.claude/agents/ingenieur-genie-civil.md` | Sketch → DXF plans, DQE, planning (French) |
+| `.claude/agents/architecte-3d-bim.md` | Engineer's project → IFC BIM, facade beautification, paint (RAL), landscaping, photoreal renders, A3 board, quantities |
+| `tools/bim3d/` | 3D/BIM pipeline: `make_3d.py` (one command), `build_ifc.py`, `render.py`, `board.py`, `styles.json` (3 Djibouti styles + plant species), `setup.sh` |
+| `.claude/skills/` | `archviz-djibouti` (design rules + quality loop) + Bonsai BIM skills (GPL-3.0) + DDC BIM skills (MIT) — see `THIRD_PARTY.md` |
 | `.claude/agents/website-builder.md` | Demo websites for Djibouti businesses (GitHub + Vercel) |
 | `.claude/agents/automation-builder.md` | Make.com automations with free OpenRouter AI |
 | `.claude/agents/teacher-assistant.md` | Bac Pro CR lessons, exercises and course packs (French .docx) |
