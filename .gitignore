@@ -7,3 +7,7 @@ node_modules/
 __pycache__/
 .DS_Store
 sites/
+shorts/**/preview/
+shorts/**/*-silent.mp4
+shorts/**/frame_*.png
+shorts/**/contact_sheet.png
