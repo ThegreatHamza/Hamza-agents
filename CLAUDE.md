@@ -28,6 +28,7 @@ Deliverables are written in the client's language (French, English, Arabic or So
 | `digital-product-maker` | Construction templates and bundles for Payhip | Excel/Word product + listing + cover |
 | `kdp-book-builder` | Books/workbooks for Amazon KDP as "Dicin" | Interior PDF + cover + KDP listing |
 | `content-studio` | Faceless short videos, posts, carousels promoting Hamza's services/products | Ready-to-post content pack (Hamza posts) |
+| `comic-shorts-maker` | Daily comic-book animated short (TikTok / YouTube Shorts, vertical 9:16) on business, automation or AI — picks a never-used topic, ElevenLabs voice, animation in code (`tools/comic-shorts/`) | MP4 + script + captions in `shorts/<date>-<slug>/` (Hamza posts) |
 | `pipeline-manager` | Follow-ups, payment reminders, invoice drafts, revenue reports | Draft messages + monthly report |
 | `cyber-checkup` | Passive, consent-based security check-up + staff awareness training | Security report + training + pitch |
 | `materials-price-bulletin` | Sourced Djibouti construction price database + monthly bulletin to sell | prices.xlsx + monthly PDF bulletin |
@@ -47,7 +48,9 @@ Routing rules:
 - Translation, NGO/donor documents, reports, grant proposals, NGO consultancy leads → `ngo-document-services`
 - Payhip templates / downloadable products → `digital-product-maker`
 - KDP books, ebooks, workbooks → `kdp-book-builder`
-- Videos, social posts, marketing, content calendar → `content-studio`
+- Comic-style animated shorts, "today's short", TikTok/Shorts about business, automation or AI → `comic-shorts-maker`
+  (default 1 per run; never ask Hamza for a topic — the agent picks a new one from `shorts/topics-log.csv`; or he runs `/daily-short [n] [category]`)
+- Videos promoting Hamza's own services/products, social posts, marketing, content calendar → `content-studio`
 - Follow-ups, unpaid invoices, reminders, revenue reports → `pipeline-manager`
 - Cybersecurity check-ups, security training → `cyber-checkup` (client mode only with written authorisation)
 - Material prices, unit rates, price bulletin → `materials-price-bulletin`
@@ -111,6 +114,7 @@ Update it at the end of every session. Never mark something `paid` unless Hamza 
 ## 5. Daily routine
 
 Hamza runs `/daily-revenue` (see `.claude/commands/daily-revenue.md`). Follow that command.
+For a comic short he runs `/daily-short [number] [business|automation|AI|mix]` (see `.claude/commands/daily-short.md`).
 For job applications he runs `/apply-jobs <number> <engineer|tech> [scope]` (see `.claude/commands/apply-jobs.md`).
 Applications are tracked separately in `revenue/applications.csv`.
 
