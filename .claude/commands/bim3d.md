@@ -18,6 +18,12 @@ Make the 3D / BIM model of a project for Hamza. Arguments: $ARGUMENTS
    tool (Hamza adds new skills often); report which skills you used."*
 4. Check the result yourself: open 2 renders with Read, confirm `"schema_errors": 0` and
    `"missing_geometry": 0`, and that the files are in `livrables/<projet>/3D_BIM/`.
-5. Report in the agent's short format with GitHub links to the `.ifc`, `.dae`, the viewer `.html` and one
+5. **Phone link:** publish `livrables/<projet>/3D_BIM/Visionneuse_3D_<projet>.html` as a private artifact with
+   the Artifact tools (`publish_files`, served as `index.html`, title "Maquette 3D – <nom du projet>", icon
+   `house`). On a re-run of the same project, republish to the same artifact (find it with `list_artifacts`)
+   instead of making a new one. Hamza opens the link in the Claude app or a browser on his phone: the model
+   turns with one finger, zooms with two, and the renders are below it. The link stays private until he
+   shares it himself.
+6. Report in the agent's short format with the phone link first, then GitHub links to the `.ifc`, `.dae` and one
    render. Remind Hamza: ArchiCAD → *File › Open* the `.ifc`; SketchUp → *File › Import* the `.ifc` (Pro)
    or the `.dae`, then *Save as* `.skp`.

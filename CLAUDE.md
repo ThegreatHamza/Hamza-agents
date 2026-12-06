@@ -41,6 +41,7 @@ Routing rules:
   (or Hamza runs `/bim3d <projet> [style]`). It waits for Hamza's instruction and works from the engineer's
   `livrables/<projet>/donnees_projet.json`: if that file is missing, run `ingenieur-genie-civil` first,
   check it, then `bim-3d-architecte`. Never start it on your own (not in `/daily-revenue`).
+  When it finishes, publish its `Visionneuse_3D_<projet>.html` as a private artifact so Hamza gets a phone link.
 - "Business has Facebook/Instagram/TikTok but no website" → `website-builder`
 - "Business wastes time on manual work (orders, bookings, invoices, follow-ups)" → `automation-builder`
 - Courses, lessons, exercises, course packs to sell → `teacher-assistant`

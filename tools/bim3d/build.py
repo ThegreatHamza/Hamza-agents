@@ -846,7 +846,7 @@ def export_glb(parts, path):
                               alphaMode="BLEND" if a < 0.999 else "OPAQUE")
             tm = trimesh.Trimesh(vertices=p["verts"], faces=p["faces"][sel], process=False)
             tm.visual = trimesh.visual.TextureVisuals(material=mat)
-            sc.add_geometry(tm, node_name=f"{safe(p['tag'] or p['name'])}_{i}_{mid}")
+            sc.add_geometry(tm, node_name=f"{safe(p['storey'])}__{safe(p['tag'] or p['name'])}_{i}_{mid}")
     # glTF is Y-up: rotate Z-up model
     rot = trimesh.transformations.rotation_matrix(-math.pi / 2, [1, 0, 0])
     sc.apply_transform(rot)
@@ -983,27 +983,131 @@ def render(parts, path, view, size=(1600, 1000), ground=None, title=None):
 VIEWER = """<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Maquette 3D – {name}</title>
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<title>Maquette 3D – @@NAME@@</title>
 <style>
- body{{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f4efe4;color:#222}}
- header{{padding:12px 16px;background:#1f5f8b;color:#fff}}
- header h1{{margin:0;font-size:18px}} header p{{margin:4px 0 0;font-size:13px;opacity:.9}}
- model-viewer{{width:100%;height:72vh;background:linear-gradient(#9cc4ec,#f3efe6)}}
- .info{{padding:10px 16px;font-size:14px;line-height:1.45}}
- .info code{{background:#fff;padding:1px 4px;border-radius:3px}}
+/* VOICE calm site-board · IDEA a builder's site panel (panneau de chantier) · PICTURE the turning 3D model
+   COLOUR Djibouti white walls, sand, turquoise doors · TYPE system sans · LAYOUT model first, then renders */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#16181b);--ink:light-dark(#1d1f22,#ece7dc);
+ --soft:light-dark(#5f5a50,#a9a397);--band:#1e7b8e;--card:light-dark(#fffdf8,#202328)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
-<header><h1>{name}</h1><p>{site} — avant-projet, maquette indicative à vérifier par un bureau d'études</p></header>
-<model-viewer src="data:model/gltf-binary;base64,{glb}" camera-controls touch-action="pan-y"
-  auto-rotate auto-rotate-delay="1500" shadow-intensity="0.8" exposure="1.05"
-  camera-orbit="-35deg 70deg auto" alt="Maquette 3D {name}"></model-viewer>
-<div class="info">
- <b>Faire pivoter :</b> un doigt · <b>Zoomer :</b> deux doigts · <b>Déplacer :</b> deux doigts glissés.<br>
- Fichiers : <code>{ifc}</code> (ArchiCAD / SketchUp Pro – BIM), <code>{dae}</code> (SketchUp),
- <code>{obj}</code> (tout logiciel 3D).<br>
- Réalisé par : Ing. Hamza Mohamed · {date}
-</div></body></html>
+<style>
+header{background:var(--band);color:#fff;padding:14px max(4vw,16px)}
+header h1{margin:0;font-size:clamp(20px,4.6vw,30px);line-height:1.1;text-wrap:balance}
+header p{margin:4px 0 0;font-size:14px;opacity:.92}
+.stage{position:relative;height:min(68vh,640px);background:linear-gradient(#8fbbe6,#f1ece2)}
+#mv{position:absolute;inset:0;touch-action:none}#mv canvas{display:block;width:100%;height:100%}
+#msg{position:absolute;inset:auto 0 12px 0;text-align:center;font-size:14px;color:#1d1f22}
+.tips{padding:10px max(4vw,16px);font-size:14px;color:var(--soft)}
+h2{font-size:20px;margin:18px max(4vw,16px) 8px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(4vw,16px) 8px}
+.gal figure{flex:0 0 min(88vw,720px);margin:0;scroll-snap-align:start;background:var(--card);border-radius:8px;overflow:hidden}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{padding:8px 10px;font-size:14px}
+.nav{display:flex;gap:8px;padding:4px max(4vw,16px)}
+.nav button{min-height:44px;min-width:44px;padding:0 16px;border:1px solid var(--soft);border-radius:8px;background:var(--card);color:var(--ink);font-size:16px}
+footer{padding:16px max(4vw,16px) 28px;font-size:14px;color:var(--soft)}
+footer code{overflow-wrap:anywhere}
+</style>
+<header><h1>@@NAME@@</h1><p>@@SITE@@ · avant-projet — maquette indicative à vérifier par un bureau d'études</p></header>
+<div class="stage">
+ <div id="mv" role="img" aria-label="Maquette 3D @@NAME@@"></div>
+ <div id="msg">Chargement de la maquette 3D…</div>
+</div>
+<p class="tips"><b>Tourner :</b> un doigt · <b>Zoomer :</b> pincer · <b>Déplacer :</b> deux doigts.</p>
+<h2>Rendus</h2>
+<div class="gal" id="gal">@@RENDERS@@</div>
+<div class="nav"><button id="prev" aria-label="Rendu précédent">‹</button><button id="next" aria-label="Rendu suivant">›</button></div>
+<footer>Fichiers BIM dans le dossier du projet : <code>@@IFC@@</code> (ArchiCAD / SketchUp Pro), <code>@@DAE@@</code> (SketchUp), <code>@@OBJ@@</code>.<br>Réalisé par : Ing. Hamza Mohamed · @@DATE@@</footer>
+<script id="glb" type="application/octet-stream">@@GLB@@</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+{
+ const msg = document.getElementById('msg');
+ const gal = document.getElementById('gal');
+ const step = d => { const f = gal.querySelector('figure'); if (f) gal.scrollBy({left: d * (f.offsetWidth + 12), behavior: 'smooth'}); };
+ document.getElementById('prev').onclick = () => step(-1);
+ document.getElementById('next').onclick = () => step(1);
+ const fail = () => { msg.textContent = "La 3D ne s'affiche pas ici : voir les rendus ci-dessous."; };
+ try {
+  const THREE = await import('three');
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const box = document.getElementById('mv');
+  const renderer = new THREE.WebGLRenderer({antialias: true, alpha: true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  box.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xb9a98a, 1.6));
+  const sun = new THREE.DirectionalLight(0xffffff, 2.2);
+  sun.position.set(-30, 50, 40);
+  scene.add(sun);
+  const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 2000);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.autoRotate = true;
+  controls.autoRotateSpeed = 0.8;
+  controls.maxPolarAngle = Math.PI * 0.49;
+  renderer.domElement.addEventListener('pointerdown', () => { controls.autoRotate = false; });
+  const b64 = document.getElementById('glb').textContent.trim();
+  const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0));
+  new GLTFLoader().parse(bin.buffer, '', gltf => {
+   const root = gltf.scene;
+   scene.add(root);
+   const bb = new THREE.Box3();
+   root.traverse(o => { if (o.isMesh && !/^Site__/.test(o.name)) bb.expandByObject(o); });
+   if (bb.isEmpty()) bb.setFromObject(root);
+   const c = bb.getCenter(new THREE.Vector3());
+   const r = bb.getSize(new THREE.Vector3()).length() / 2;
+   controls.target.copy(c);
+   camera.position.set(c.x - r * 1.5, c.y + r * 0.9, c.z + r * 1.6);
+   controls.minDistance = r * 0.3;
+   controls.maxDistance = r * 6;
+   msg.textContent = '';
+  }, fail);
+  const size = () => {
+   const w = box.clientWidth, h = box.clientHeight;
+   renderer.setSize(w, h, false);
+   camera.aspect = w / Math.max(h, 1);
+   camera.updateProjectionMatrix();
+  };
+  const ro = new ResizeObserver(size);
+  ro.observe(box);
+  size();
+  renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+ } catch (e) {
+  fail();
+ }
+}
+</script>
+</body></html>
 """
+
+
+def write_viewer(path, title, site, glb_path, renders, files, date):
+    from PIL import Image
+    import io
+    with open(glb_path, "rb") as fh:
+        glb64 = base64.b64encode(fh.read()).decode()
+    figs = []
+    for r in renders:
+        im = Image.open(r).convert("RGB")
+        im.thumbnail((1280, 1280))
+        buf = io.BytesIO()
+        im.save(buf, "JPEG", quality=82)
+        cap = os.path.splitext(os.path.basename(r))[0].split("_", 2)[-1].replace("_", " ")
+        figs.append(f'<figure><img alt="{cap}" src="data:image/jpeg;base64,{base64.b64encode(buf.getvalue()).decode()}">'
+                    f'<figcaption>{cap.capitalize()}</figcaption></figure>')
+    esc = lambda t: str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    html = (VIEWER.replace("@@NAME@@", esc(title)).replace("@@SITE@@", esc(site)).replace("@@DATE@@", esc(date))
+            .replace("@@IFC@@", files[0]).replace("@@DAE@@", files[1]).replace("@@OBJ@@", files[2])
+            .replace("@@RENDERS@@", "".join(figs) or "<p>Aucun rendu.</p>").replace("@@GLB@@", glb64))
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(html)
 
 
 def write_report(path, model, ifcm, files, parts, warnings):
@@ -1094,14 +1198,6 @@ def main():
     export_dae(parts, base + ".dae", title)
     export_obj(parts, base)
     glb_size = export_glb(parts, base + ".glb")
-    with open(base + ".glb", "rb") as fh:
-        glb64 = base64.b64encode(fh.read()).decode()
-    viewer = os.path.join(out, f"Visionneuse_3D_{code}.html")
-    with open(viewer, "w", encoding="utf-8") as fh:
-        fh.write(VIEWER.format(name=title, site=model["project"].get("site", ""), glb=glb64,
-                               ifc=os.path.basename(base + ".ifc"), dae=os.path.basename(base + ".dae"),
-                               obj=os.path.basename(base + ".obj"),
-                               date=model["project"].get("date", dt.date.today().strftime("%d/%m/%Y"))))
 
     renders = []
     if not a.no_renders:
@@ -1120,6 +1216,11 @@ def main():
                    title=f"{title} — {v.get('title', '')}")
             renders.append(pth)
             print("      ", os.path.basename(pth))
+
+    viewer = os.path.join(out, f"Visionneuse_3D_{code}.html")
+    write_viewer(viewer, title, model["project"].get("site", ""), base + ".glb", renders,
+                 [os.path.basename(base + e) for e in (".ifc", ".dae", ".obj")],
+                 model["project"].get("date", dt.date.today().strftime("%d/%m/%Y")))
 
     print("[6/6] report …")
     files = [("Maquette BIM IFC (ArchiCAD, SketchUp Pro, Revit)", base + ".ifc"),

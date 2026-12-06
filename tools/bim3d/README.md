@@ -24,7 +24,7 @@ Output in `livrables/<projet>/3D_BIM/`:
 | `Maquette_<projet>.dae` | SketchUp (File › Import › COLLADA) — one named group per element, nested by level |
 | `Maquette_<projet>.obj` + `.mtl` | SketchUp, Blender, 3ds Max, Lumion, Twinmotion… |
 | `Maquette_<projet>.glb` | web, Windows 3D Viewer, phones |
-| `Visionneuse_3D_<projet>.html` | any browser (phone OK) — rotate / zoom the model |
+| `Visionneuse_3D_<projet>.html` | one file: 3D model (three.js from jsDelivr, GLB embedded) + the renders. The orchestrator publishes it as a private claude.ai artifact so it opens on a phone; it also works when opened from a computer's browser |
 | `Rendu_*.png` | perspective renders (front, street, side, aerial) |
 | `Rapport_BIM_<projet>.md` | elements count, room areas, materials, style choices, import guide |
 
