@@ -276,7 +276,7 @@ def corrige(out, F_, R):
         ["à déduire P2", "–2", "0,80", "2,10", "–3,36"],
         ["**Total agglos 15**", "", "", "", f"**{pf(R['e2_ref'])}**"]],
         [6.6, 1.6, 2.4, 2.4, 4.4], align="lcccr")
-    d.step("3.", f"Agglos 20 : {pf(R['e2_ext'])} × 12,5 × 1,05 = {pf(R['e2_ext']*12.5*1.05)} → **{R['e2_agg20']}** ; "
+    d.step("3.", f"Agglos 20 : {pf(R['e2_ext'])} × 12,5 × 1,05 = {pf(R['e2_ext']*12.5*1.05)} → **{fri(R['e2_agg20'])}** ; "
                  f"agglos 15 : {pf(R['e2_ref'])} × 12,5 × 1,05 = {pf(R['e2_ref']*12.5*1.05)} → **{R['e2_agg15']}**")
     d.step("4.", f"Mortier : {pf(R['e2_ext'])} × 0,015 = {pf(R['e2_m20'])} m³ + {pf(R['e2_ref'])} × 0,012 = {pf(R['e2_m15'])} m³ "
                  f"= {pf(R['e2_m'])} m³")

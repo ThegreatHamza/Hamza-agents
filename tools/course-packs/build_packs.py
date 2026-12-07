@@ -145,6 +145,11 @@ def build_pack(slug, cfg):
     extra = []
     if slug == "pack-metre-batiment":
         x = p1_xlsx.build(os.path.join(outdir, "P1-07_Feuille_de_metre.xlsx"))
+        # store computed values in the file (phone previewers do not recalculate)
+        rc = glob.glob("/root/.claude/skills/synced/*/xlsx/scripts/recalc.py")
+        if rc:
+            out = subprocess.run([sys.executable, rc[0], x, "90"], capture_output=True, text=True).stdout
+            print("xlsx recalc:", " ".join(out.split())[:160])
         extra.append(x)
     # PDFs
     pdfs = [to_pdf(dx, pdfd) for dx in docs]
@@ -178,6 +183,10 @@ def build_pack(slug, cfg):
         for f in [g] + docs + extra:
             z.write(f, f"{slug}-v1/Word/{os.path.basename(f)}" if f.endswith(".docx") else f"{slug}-v1/{os.path.basename(f)}")
     total = sum(pages) + gn
+    # Payhip listing (seller document, not inside the zip)
+    lst = os.path.join(HERE, "listings", f"{slug}.md")
+    if os.path.exists(lst):
+        shutil.copy(lst, os.path.join(outdir, "listing.md"))
     return dict(outdir=outdir, docs=[g] + docs, extra=extra, pdf=full, zip=zp, cover=cov, pages=total,
                 per_doc=dict(zip([os.path.basename(x) for x in docs], pages)), results=results, pdfdir=pdfd)
 

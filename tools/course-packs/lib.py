@@ -400,7 +400,8 @@ from decimal import Decimal, ROUND_HALF_UP
 def r2(x, n=2):
     """Arrondi commercial (au plus proche, 0,5 vers le haut) comme sur une feuille de métré."""
     q = Decimal(1).scaleb(-n)
-    return float(Decimal(repr(x)).quantize(q, rounding=ROUND_HALF_UP))
+    # round(x, 9) first removes float noise (7.14*1.25 = 8.924999... -> 8.925 -> 8.93)
+    return float(Decimal(repr(round(x, 9))).quantize(q, rounding=ROUND_HALF_UP))
 
 
 def pf(x, n=2):
