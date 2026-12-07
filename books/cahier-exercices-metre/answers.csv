@@ -1,0 +1,101 @@
+exercice,titre,reponse,valeurs_brutes
+1.1,Sol d'une chambre,"15,12 m²",S=15.12
+1.2,Séjour en L,"25,02 m²",S=25.02
+1.3,Murs d'une pièce,"45,51 m²",S=45.51
+1.4,Mur pignon,"30,40 m²",S=30.4
+1.5,Terrain trapézoïdal,"508,50 m²",S=508.5
+1.6,Terrain par coordonnées,"1 093,12 m²",S=1093.12
+1.7,Triangle par la formule de Héron,"387,48 m²",S=387.484
+1.8,Radier circulaire,"32,17 m²",S=32.1699
+1.9,Couronne d'un regard,"0,754 m²",S=0.753982
+1.10,Toiture à deux pans,"117,60 m²",S=117.6
+2.1,Volume d'une dalle,"4,050 m³",V=4.05
+2.2,Citerne cylindrique,"14,726 m³ soit 14 726 L",V=14.7262
+2.3,Tas de gravier conique,"6,283 m³",V=6.28319
+2.4,Fossé trapézoïdal,"43,200 m³",V=43.2
+2.5,Réservoir et autonomie,"13 824 L ; 30,7 jours (soit 30 jours complets)",V=13.824; jours=30.72
+2.6,Semelle en tronc de pyramide,"0,336 m³",V=0.336
+2.7,Buse en béton,"0,553 m³ ; 1,38 t",V=0.55292; M=1.3823
+2.8,Poids propre d'une poutre,"0,400 m³ ; 10,00 kN",V=0.4; P=10
+2.9,Conversions de volumes,"a) 2,500 m³ ; b) 350 L ; c) 12,5 L ; d) 0,750 m³",
+2.10,Volume d'un mur pignon,"5,840 m³",V=5.84
+3.1,Décapage de terre végétale,"90,000 m³ en place ; 112,500 m³ foisonnés ; 12 rotations",Vp=90; Vf=112.5; n=12
+3.2,Fouille en pleine masse,"286,000 m³",V=286
+3.3,Tranchée pour semelles filantes,"30,912 m³",V=30.912
+3.4,Tranchée talutée,"gueule 3,80 m ; 103,500 m³",V=103.5
+3.5,Remblai compacté,"166,667 m³ en place ; 200,000 m³ transportés ; 17 rotations",Vp=166.667; Vf=200; n=17
+3.6,Équilibre déblai / remblai,"171,739 m³",evac=171.739
+3.7,Méthode de la moyenne des aires,"256,500 m³",V=256.5
+3.8,Volume par la méthode des carreaux,"237,000 m³",V=237
+3.9,Durée et coût d'une fouille à la pelle,"6,36 h ; 540,22 €",h=6.35556; cout=540.222
+3.10,Fouilles de semelles isolées,"25,920 m³ en place ; 32,400 m³ foisonnés",V=25.92; Vf=32.4
+4.1,Semelle isolée et béton de propreté,"semelle 0,504 m³ ; propreté 0,0845 m³",V=0.504; Vp=0.0845
+4.2,Semelles filantes par la méthode des axes,"43,50 m ; 6,525 m³",L=43.5; V=6.525
+4.3,Béton de propreté sous semelles filantes,"1,302 m³",V=1.302
+4.4,Longrines,"3,520 m³ ; 35,20 m²",V=3.52; C=35.2
+4.5,Tableau de semelles,"5,916 m³",V=5.916
+4.6,Coffrage de semelles,"11,76 m²",C=11.76
+4.7,Radier général,"34,224 m³ ; 240 sacs",V=34.224; sacs=240
+4.8,Puits en gros béton,"7,854 m³ ; 40 sacs",V=7.85398; sacs=40
+4.9,Semelle à redans,"0,890 m³",V=0.89
+4.10,Remblai autour d'une semelle,"2,209 m³",V=2.20913
+5.1,Poteaux d'un niveau,"2,319 m³ ; 37,10 m²",V=2.31875; C=37.1
+5.2,Poutre continue sous dalle,"0,580 m³ ; 8,12 m²",V=0.58; C=8.12
+5.3,Dalle pleine et ratio d'acier,"8,333 m³ ; 708,3 kg",V=8.3328; acier=708.288
+5.4,Nomenclature d'aciers,"93,27 kg",kg=93.2698
+5.5,Cadres d'une poutre,"28 cadres ; 1,20 m ; 7,46 kg",n=28; kg=7.45764
+5.6,Ratio d'acier d'un poteau,"83,8 kg/m³",ratio=83.7833
+5.7,Matériaux pour béton dosé à 350,"59 sacs ; sable 3,333 m³ ; gravier 6,666 m³ ; eau 1 458 L",sacs=59
+5.8,Escalier droit,"1,111 m³",V=1.1107
+5.9,Plancher à poutrelles et hourdis 16+4,"12 poutrelles de 5,20 m ; 300 hourdis ; 2,700 m³",np=12; nh=300; V=2.7
+5.10,Charge permanente d'une dalle,"G = 5,20 kN/m² ; 270,8 kN",G=5.2; Q=270.816
+6.1,Mur simple en parpaings,353 parpaings,n=353
+6.2,Mur avec ouvertures,"40,40 m² ; 425 parpaings",S=40.4; n=425
+6.3,Mortier de pose,"0,485 m³ ; 3 sacs ; 0,485 m³ de sable",Vm=0.4848; sacs=3
+6.4,Murs d'une maison,"91,20 m² ; 958 parpaings",S=91.2; n=958
+6.5,Déduction du chaînage,"560 parpaings ; 0,800 m³",n=560; Vc=0.8
+6.6,Mur en briques pleines,"66,89 briques/m² ; 1405 briques",per=66.8896; n=1405
+6.7,Pignon en parpaings,"20,70 m² ; 218 parpaings",S=20.7; n=218
+6.8,Coût d'un mur,"652,35 €",cout=652.35
+6.9,Durée de maçonnerie,8 jours,j=7.6
+6.10,Mur de clôture,"304,00 m² ; 3192 parpaings",S=304; n=3192
+7.1,Enduit intérieur d'une chambre,"51,17 m²",S=51.17
+7.2,Tableaux et voussures,"52,91 m²",S=52.91
+7.3,Volume de mortier d'enduit,"0,873 m³",V=0.873015
+7.4,Ciment et sable pour l'enduit,"7 sacs ; 0,873 m³ de sable",sacs=7
+7.5,Enduit de façade en trois couches,"46,32 m² ; 10 sacs",S=46.32; sacs=10
+7.6,Prix de l'enduit de façade,"481,00 € (10,38 €/m²)",cout=480.996
+7.7,Enduit plâtre sous plafond,"520,8 kg ; 21 sacs",sacs=21
+7.8,Planning d'enduit,6 jours,j=5.51278
+7.9,Enduit d'un mur de clôture,"464,00 m²",S=464
+7.10,Enduit monocouche prêt à l'emploi,"42 sacs ; 504,00 €",sacs=42
+8.1,Carrelage du séjour,19 cartons,ct=19
+8.2,Nombre de carreaux,104 carreaux,n=104
+8.3,Plinthes,"14,70 m ; 26 plinthes",n=26
+8.4,Faïence de salle de bains,"15,60 m² ; 12 cartons",S=15.6; ct=12
+8.5,Colle à carrelage,4 sacs,sacs=4
+8.6,Mortier de joint,"0,256 kg/m² ; 1 sac",C=0.256; sacs=1
+8.7,Pose droite ou en diagonale,"29,40 €",diff=29.4
+8.8,Carrelage d'escalier,"8,712 m²",S=8.712
+8.9,Chape de terrasse en pente,"9 cm ; 1,440 m³",V=1.44
+8.10,Coût complet du carrelage du séjour,"949,78 €",cout=949.78
+9.1,Peinture d'une chambre,3 pots,pots=3
+9.2,Impression et finition,"impression 4,26 L ; finition 10,23 L",Li=4.26417; Lf=10.234
+9.3,Portes en bois,"27,216 m² ; 2 pots",pots=2
+9.4,Garde-corps métallique,"3,86 L",L=3.85714
+9.5,Peinture de façade,2 seaux,seaux=2
+9.6,Coût de la peinture d'une chambre,"326,26 €",cout=326.265
+9.7,Temps de peinture,"12,28 h ; 2 jours",h=12.2808
+9.8,Métré de peinture d'un appartement,"184,52 m² ; 36,90 L",S=184.52; L=36.904
+9.9,Peinture d'un mur de clôture,8 seaux,seaux=8
+9.10,Choix entre deux peintures,"peinture B (145,71 €)",A=168; B=145.714
+10.1,Compléter un DQE,"Total HT = 6 143,73 €",HT=6143.73
+10.2,TVA et TTC,"6 758,10 € (10 %) ; 7 372,48 € (20 %)",TTC10=6758.1; TTC20=7372.48
+10.3,DQE d'une guérite de gardien,"HT 3 144,68 € ; TTC 3 459,15 €",HT=3144.68
+10.4,Sous-détail de prix d'un m³ de béton,"DS 218,50 € ; PV 294,98 €",DS=218.5; PV=294.975
+10.5,Calcul du coefficient K,"K = 1,3306 ; 290,73 €",K=1.33056
+10.6,Comparer deux offres,"Offre B ; écart 0,74 %",TA=40690; TB=40392
+10.7,Situation de travaux,"net 24 985,00 €",net=24985
+10.8,Avance de démarrage,"avance 18 000,00 € ; net 24 000,00 €",net=24000
+10.9,Estimation par ratio,"74 400,00 €",T=74400
+10.10,Trouver l'erreur dans un devis,"total corrigé 4 384,20 €",total=4384.2

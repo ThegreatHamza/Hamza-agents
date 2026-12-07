@@ -1,0 +1,642 @@
+# Format: fr | genre | en | ar | so | flag
+# genre: m, f, mpl, fpl, v (verbe), loc (locution), interj
+# flag: B = terme somali emprunté (italien, anglais, arabe...), V = à vérifier par un locuteur natif, BV = les deux
+## materiaux|Matériaux|Materials|مواد البناء|Agabka dhismaha
+ciment|m|cement|إسمنت|sibidh|B
+ciment blanc|m|white cement|إسمنت أبيض|sibidh cad|B
+ciment résistant aux sulfates|m|sulphate-resisting cement|إسمنت مقاوم للكبريتات|sibidh u adkaysta milixda|V
+sable|m|sand|رمل|ciid|
+sable de mer|m|sea sand|رمل البحر|ciid badeed|
+sable de rivière (oued)|m|river sand, wadi sand|رمل الوادي|ciid tog|
+gravier|m|gravel|حصى|quruurux|
+gravillon|m|fine gravel, chippings|حصى ناعم|quruurux yar|
+granulat|m|aggregate|ركام|quruurux iyo ciid (isku-dar)|V
+tout-venant|m|all-in aggregate, crusher run|ركام غير مصنف|quruurux isku-jira|V
+caillou|m|pebble, small stone|حجر صغير|dhagax yar|
+pierre|f|stone|حجر|dhagax|
+moellon|m|rubble stone|دبش|dhagax aan la qorin|V
+pierre de taille|f|dressed stone, cut stone|حجر منحوت|dhagax la jarjaray|V
+basalte|m|basalt|بازلت|dhagax madow (basalt)|V
+pouzzolane|f|pozzolana|بوزولانا|bosolaan|BV
+chaux|f|lime|جير|nuuro|
+plâtre|m|plaster (gypsum)|جبس|jibis|B
+gypse|m|gypsum (raw)|جبس خام|jibis ceyriin|B
+liant|m|binder|مادة رابطة|walax isku-haysa|V
+eau de gâchage|f|mixing water|ماء الخلط|biyaha lagu qaso|
+mortier|m|mortar|مونة|isku-darka sibidhka iyo ciidda|V
+béton|m|concrete|خرسانة|shub|
+béton armé|m|reinforced concrete|خرسانة مسلحة|shub bir leh|V
+béton de propreté|m|blinding concrete|خرسانة النظافة|shubka hoose (nadiifinta)|V
+béton cyclopéen|m|cyclopean concrete|خرسانة بالدبش|shub dhagaxyo waaweyn leh|V
+béton prêt à l'emploi|m|ready-mixed concrete|خرسانة جاهزة|shub diyaarsan|V
+adjuvant|m|admixture|مادة مضافة للخرسانة|walax shubka lagu daro|V
+dosage|m|mix proportion|نسبة الخلط|qiyaasta isku-darka|
+sac de ciment (50 kg)|m|cement bag (50 kg)|كيس إسمنت|kiishka sibidhka|B
+acier|m|steel|فولاذ|bolad|BV
+fer à béton|m|reinforcing bar, rebar|حديد التسليح|birta shubka|V
+barre haute adhérence (HA)|f|deformed bar, high-bond bar|قضيب محزز|bir xariijin leh|V
+fer rond lisse|m|plain round bar|حديد أملس|bir siman|V
+treillis soudé|m|welded mesh|شبك ملحوم|shabag bir ah oo la alxamay|V
+fil de fer recuit|m|annealed tie wire|سلك تربيط|silig xidhid|
+fer plat|m|flat bar|حديد مسطح|bir fidsan|V
+cornière|f|angle iron, angle section|زاوية حديد|bir xagal leh|V
+profilé en I (IPE)|m|I-beam, I-section|مقطع حديدي على شكل I|bir qaabka I leh|V
+tube carré|m|square hollow section|أنبوب مربع|tuubo afargees ah|B
+fer galvanisé|m|galvanised steel|حديد مجلفن|bir galfanaysan|BV
+acier inoxydable (inox)|m|stainless steel|فولاذ مقاوم للصدأ|bir aan daxalaysan|V
+rouille|f|rust|صدأ|daxal|
+bois|m|timber, wood|خشب|alwaax|
+bois dur|m|hardwood|خشب صلب|alwaax adag|
+bois de coffrage|m|formwork timber|خشب الشدات|alwaaxa qaalibka|V
+planche|f|plank, board|لوح خشب|loox|
+madrier|m|heavy plank|عارضة خشبية سميكة|loox qaro weyn|V
+chevron|m|rafter|مَرين (عارضة سقف)|alwaaxa saqafka|V
+contreplaqué|m|plywood|خشب رقائقي|loox isku-dheggan|V
+panneau sandwich|m|sandwich panel|لوح ساندويتش|loox sandwij|BV
+parpaing (bloc béton)|m|concrete block|بلوك إسمنتي|blook|B
+brique|f|brick|طوب|leben|B
+brique creuse|f|hollow brick|طوب مفرّغ|leben god leh|V
+tuile|f|roof tile|قرميد|qarmiid|BV
+tôle ondulée|f|corrugated sheet|صفيح مموّج|jiingad|
+carreau|m|tile|بلاطة|taayl|B
+faïence|f|glazed wall tile|قيشاني|taaylka derbiga|B
+marbre|m|marble|رخام|marmar|B
+granit|m|granite|غرانيت|garaniit|B
+peinture|f|paint|دهان|rinji|
+vernis|m|varnish|ورنيش|farniish|BV
+enduit|m|render, plaster coat|لياسة|malaas|V
+colle à carrelage|f|tile adhesive|لاصق البلاط|xabagta taaylka|V
+mortier de jointoiement|m|grout|مونة الترويب|buuxiyaha kala-dhexeeya taaylka|V
+mastic|m|sealant, putty|معجون|maastig|BV
+silicone|m|silicone|سيليكون|silikoon|B
+bitume|m|bitumen|بيتومين (قار)|daamur|
+membrane d'étanchéité|f|waterproofing membrane|غشاء عازل للماء|go' biyo-celis ah|V
+isolant thermique|m|thermal insulation|عازل حراري|dahaarka kulaylka|V
+polystyrène|m|polystyrene|بوليستيرين|bolistaariin|BV
+verre|m|glass|زجاج|muraayad|
+aluminium|m|aluminium|ألمنيوم|aluminyam|B
+tube PVC|m|PVC pipe|أنبوب بي في سي|tuubo PVC|B
+tube galvanisé|m|galvanised pipe|أنبوب مجلفن|tuubo galfanaysan|B
+câble électrique|m|electric cable|كابل كهربائي|fiilo koronto|B
+gaine électrique|f|electrical conduit|أنبوب تمديد كهربائي|tuubada fiilada|B
+clou|m|nail|مسمار|musmaar|
+vis|f|screw|برغي|iskuruu|BV
+boulon|m|bolt|مسمار ملولب|bool|B
+écrou|m|nut|صامولة|naat|BV
+cheville|f|wall plug, anchor|خابور (فيشر)|dibbel|BV
+fil barbelé|m|barbed wire|سلك شائك|silig-qodxeed|
+grillage|m|wire mesh, wire fencing|شبك سلكي|shabag silig ah|
+eau|f|water|ماء|biyo|
+gasoil|m|diesel|سولار (ديزل)|naafto|
+huile de décoffrage|f|form release oil|زيت فك الشدات|saliidda qaalibka|V
+terre|f|soil, earth|تربة|carro|
+terre végétale|f|topsoil|التربة الزراعية|carro beereed|
+argile|f|clay|طين|dhoobo|
+latérite|f|laterite|لاتريت|carro casaan|
+sel (chlorures)|m|salt (chlorides)|ملح (كلوريدات)|milix|
+## grosoeuvre|Gros œuvre : terrassement, fondations, structure|Structural works: earthworks, foundations, frame|الأعمال الإنشائية: الحفر والأساسات والهيكل|Dhismaha aasaasiga: carrada, saldhigga, qalfoofka
+gros œuvre|m|structural works, shell|الأعمال الإنشائية (الهيكل)|shaqada dhismaha aasaasiga|V
+chantier|m|construction site|موقع البناء (ورشة)|goobta dhismaha|
+implantation|f|setting out|توقيع المبنى على الأرض|calaamadinta dhismaha|V
+piquet|m|stake, peg|وتد|qori calaamadeed|V
+cordeau|m|string line|خيط التخطيط|xadhig toosin|V
+chaise d'implantation|f|profile board, batter board|لوحة التوقيع|loox calaamadeed|V
+nivellement|m|levelling|تسوية المناسيب|sinnayn|V
+terrassement|m|earthworks|أعمال الحفر والردم|shaqada carrada|V
+décapage|m|topsoil stripping|كشط التربة السطحية|xoqidda carrada sare|V
+déblai|m|cut, excavation|حفر (قطع)|qodis|
+remblai|m|fill, backfill|ردم|buuxin|
+fouille|f|excavation, pit|حفرية|god la qoday|
+tranchée|f|trench|خندق|god dheer|V
+talus|m|embankment slope|منحدر ترابي|jiinka carrada|V
+blindage de fouille|m|trench shoring|تدعيم جوانب الحفر|xoojinta darbiyada godka|V
+épuisement (pompage)|m|dewatering|نزح المياه|biyo-ka-saarid|
+compactage|m|compaction|دمك|cadaadin (adkayn)|V
+foisonnement|m|bulking, swell|انتفاش التربة|bararka carrada|V
+nappe phréatique|f|water table|منسوب المياه الجوفية|biyaha dhulka hoostiisa|
+sol de fondation|m|bearing stratum|تربة التأسيس|dhulka saldhigga|V
+portance du sol|f|bearing capacity|قدرة تحمّل التربة|awoodda culays-qaadka dhulka|V
+fondation|f|foundation|أساس|saldhig (aasaas)|
+semelle isolée|f|pad footing, isolated footing|قاعدة منفصلة|saldhig gooni ah|V
+semelle filante|f|strip footing|قاعدة شريطية|saldhig dheer|V
+radier|m|raft foundation|لبشة|saldhig fidsan|V
+longrine|f|ground beam, tie beam|ميدة (جسر أرضي)|biimka dhulka|BV
+pieu|m|pile|خازوق|tiir dhulka la dhex geliyo|V
+gros béton|m|mass concrete|خرسانة عادية كتلية|shub aan bir lahayn|V
+hérisson|m|hardcore layer|طبقة دبش|lakab dhagax ah|V
+dallage|m|ground-bearing slab|بلاطة أرضية|sagxad shub ah|V
+soubassement|m|plinth wall, base course|قاعدة الجدار|salka derbiga|V
+poteau|m|column|عمود|tiir|
+poutre|f|beam|كمرة (جسر)|biim|BV
+chaînage|m|ring beam, tie|حزام خرساني (سملة)|suun shub ah|V
+linteau|m|lintel|عتبة علوية (أعتاب)|jiifka dusha daaqadda|V
+dalle|f|slab|بلاطة|saqaf shub ah|V
+dalle pleine|f|solid slab|بلاطة مصمتة|saqaf shub buuxa ah|V
+plancher|m|floor structure|سقف (أرضية الطابق)|dabaq|
+plancher à hourdis|m|rib-and-block floor|سقف هوردي|saqaf hurdis ah|BV
+hourdis|m|hollow infill block|بلوك هوردي|hurdis|B
+poutrelle|f|precast joist, rib|جائز صغير مسبق الصب|biim yar|BV
+dalle de compression|f|topping slab|طبقة الضغط|lakabka sare ee saqafka|V
+porte-à-faux|m|cantilever|بروز (كابولي)|qayb hawada u taagan (cantilever)|V
+escalier|m|staircase|درج|jaranjaro|
+marche|f|step, tread|درجة|tallaabo|
+contremarche|f|riser|قائمة الدرجة|joogga tallaabada|V
+palier|m|landing|بسطة الدرج|meesha nasashada ee jaranjarada|V
+mur porteur|m|load-bearing wall|جدار حامل|derbi culays qaada|V
+voile en béton|m|concrete wall, shear wall|جدار خرساني|derbi shub ah|V
+mur de soutènement|m|retaining wall|جدار استنادي|derbi celis ah|V
+coffrage|m|formwork|شدة (قوالب)|qaalib|B
+décoffrage|m|striking formwork|فك الشدة|furidda qaalibka|V
+étai|m|prop, shore|دعامة|tiir taageero|V
+armature|f|reinforcement|تسليح|birta xoojinta|V
+ferraillage|m|steel fixing|أعمال حديد التسليح|xidhidda birta|V
+cadre (étrier)|m|stirrup, link|كانة|bir wareeg ah (kaanad)|V
+enrobage|m|concrete cover|الغطاء الخرساني|daboolka shubka ee birta|V
+fers en attente|mpl|starter bars|أشاير|birta ka soo baxda (sugaysa)|V
+recouvrement|m|lap splice|تراكب الحديد|isku-dul-saarka birta|V
+coulage|m|pouring|صب|shubid|
+vibration du béton|f|vibration of concrete|هز الخرسانة|gariirinta shubka|
+vibreur (aiguille)|m|poker vibrator|هزاز خرسانة|mashiinka gariirinta|V
+cure du béton|f|curing|معالجة الخرسانة|waraabinta shubka|
+reprise de bétonnage|f|construction joint|فاصل صب|isku-xidhka shub cusub iyo mid hore|V
+joint de dilatation|m|expansion joint|فاصل تمدد|kala-goynta ballaarashada|V
+maçonnerie|f|masonry|أعمال البناء بالطوب|dhismaha blookka iyo dhagaxa|V
+maçon|m|mason, bricklayer|بنّاء|wastaad|B
+assise|f|course (of masonry)|مدماك|saf blook ah|V
+joint de mortier|m|mortar joint|فاصل المونة|xariiqda isku-darka ee u dhexeysa blookka|V
+appui de fenêtre|m|window sill|جلسة الشباك|salka daaqadda|V
+acrotère|m|parapet|سترة السطح|derbi gaaban oo saqafka dushiisa ah|V
+toiture|f|roof|سقف|saqaf|
+toiture-terrasse|f|flat roof, roof terrace|سطح|saqaf fidsan|V
+charpente|f|roof framing|هيكل السقف|qalfoofka saqafka|V
+pente|f|slope, fall|ميل|janjeer|
+réservation|f|box-out, sleeve|فتحة مسبقة في الخرسانة|dalool hore loo dhigay|V
+trémie|f|floor opening (stairwell)|فتحة في البلاطة|daloolka saqafka|V
+ossature|f|frame, structure|هيكل|qalfoof|
+contreventement|m|bracing|تكتيف (تقوية جانبية)|xoojin dhinac|V
+essai de compression|m|compression test|اختبار الضغط|tijaabada cadaadiska|
+éprouvette|f|test specimen, test cube|عينة اختبار|muunad tijaabo|
+affaissement au cône|m|slump|هبوط المخروط (السلامب)|hoos-u-dhaca shubka (slump)|V
+fissure|f|crack|شق (تشقّق)|dillaac|
+drain|m|drain|مصرف|tuubo biyo-mareen|V
+regard|m|manhole, inspection chamber|غرفة تفتيش|god-baadhis|V
+fosse septique|f|septic tank|خزان تحليل (بيّارة)|ceelka musqusha|V
+puisard (puits perdu)|m|soakaway|بئر امتصاص|ceel biyo-nuug|V
+citerne|f|water tank, cistern|خزان ماء|taangi biyo|B
+## secondoeuvre|Second œuvre et finitions|Finishing works and fit-out|أعمال التشطيب|Dhammaystirka iyo qurxinta
+second œuvre|m|finishing works, fit-out|أعمال التشطيب|shaqada dhammaystirka|
+menuiserie|f|joinery|نجارة|nijaarad|B
+menuisier|m|joiner, carpenter|نجّار|nijaar|B
+porte|f|door|باب|albaab|
+porte d'entrée|f|front door|باب المدخل|albaabka hore|
+seuil|m|threshold|عتبة الباب|salka albaabka|V
+fenêtre|f|window|نافذة (شباك)|daaqad|
+volet|m|shutter|مصراع (شيش)|daaqad-xidhe|V
+dormant (cadre)|m|frame (door, window)|حلق (إطار)|qaabka albaabka (fireem)|BV
+serrure|f|lock|قفل|quful|
+poignée|f|handle|مقبض|gacan-qabsi|V
+charnière|f|hinge|مفصلة|isku-xidhaha albaabka|V
+vitrage|m|glazing|تزجيج|muraayad-gelin|V
+vitrier|m|glazier|زجّاج|muraayad-yaqaan|V
+métallerie|f|metalwork|أعمال الحدادة المعمارية|shaqada birtumaha|
+grille de protection|f|security grille|شبك حماية حديدي|shabag-ilaalin bir ah|V
+garde-corps|m|guardrail, balustrade|درابزين|ilaaliye dhinac (derbi gaaban)|V
+portail|m|gate|بوابة|irid|
+moustiquaire|f|insect screen|شبك ناموسية|shabag kaneeco|
+store|m|blind|ستارة|daah|
+placard|m|built-in cupboard|خزانة حائط|armaajo derbi|B
+plomberie|f|plumbing|سباكة|shaqada tuubooyinka|V
+plombier|m|plumber|سبّاك|tuubiste|V
+robinet|m|tap, faucet|حنفية|rubinto|BV
+vanne|f|valve|محبس (صمام)|fura-xidhe biyo|V
+évier|m|kitchen sink|حوض المطبخ|weelka dhaqidda jikada|V
+lavabo|m|washbasin|مغسلة|lafaabo|BV
+WC (cuvette)|m|toilet, WC pan|مرحاض|musqul|
+réservoir de chasse|m|WC cistern|خزان الطرد|taangiga musqusha|B
+douche|f|shower|دش|qubays|
+baignoire|f|bathtub|حوض استحمام|barkadda qubayska|V
+chauffe-eau|m|water heater|سخان ماء|kululeeye biyo|V
+siphon|m|trap|كوع مانع للروائح (سيفون)|sifoon|B
+raccord|m|fitting, coupling|وصلة|isku-xidhe tuubo|V
+coude|m|elbow, bend|كوع|xagal tuubo|V
+té|m|tee|وصلة على شكل T|tuubo T ah|B
+compteur d'eau|m|water meter|عداد ماء|mitirka biyaha|B
+évacuation des eaux usées|f|waste water drainage|صرف المياه العادمة|bixinta biyaha wasakhda|V
+électricité|f|electricity, electrical works|كهرباء|koronto|B
+électricien|m|electrician|كهربائي|korontoole|BV
+tableau électrique|m|distribution board|لوحة توزيع كهربائية|sanduuqa korontada|V
+disjoncteur|m|circuit breaker|قاطع كهربائي|jebiyaha korontada (breaker)|BV
+disjoncteur différentiel (30 mA)|m|residual current device (RCD)|قاطع تفاضلي|ilaaliyaha korontada (RCD)|V
+prise de courant|f|socket outlet|مقبس كهربائي|fiishka korontada|BV
+interrupteur|m|switch|مفتاح كهربائي|shide-demiye|V
+ampoule|f|light bulb|مصباح (لمبة)|laambad|BV
+luminaire|m|light fitting|وحدة إنارة|nal|
+câblage|m|wiring|تمديد الأسلاك|fiilo-gelin|BV
+mise à la terre|f|earthing, grounding|تأريض|dhul-ku-xidhid (earthing)|V
+climatiseur|m|air conditioner|مكيّف هواء|qaboojiye|
+ventilateur|m|fan|مروحة|marawaxad|
+bouche d'aération|f|air vent|فتحة تهوية|dalool hawo|
+panneau solaire|m|solar panel|لوح شمسي|looxa qorraxda|
+onduleur|m|inverter|عاكس كهربائي (إنفرتر)|inferter|B
+plafond|m|ceiling|سقف داخلي|saqafka hoose ee qolka|V
+faux plafond|m|suspended ceiling|سقف مستعار|saqaf-hoosaad|V
+cloison|f|partition wall|جدار فاصل|derbi kala-qaybiye|V
+plaque de plâtre|f|plasterboard|لوح جبسي|loox jibis ah|B
+gobetis|m|scratch coat, spatterdash|طرطشة|lakabka koowaad ee malaaska|V
+enduit au ciment|m|cement render|لياسة إسمنتية|malaas sibidh|V
+lissage|m|skim coat, smoothing|تنعيم|siman-ka-dhigid|V
+chape|f|screed|طبقة تسوية للأرضية|lakabka sinnaanta sagxadda|V
+ragréage|m|floor levelling compound|معجون تسوية الأرضية|sinnaanta sagxadda|V
+revêtement de sol|m|floor covering|تغطية الأرضيات|dahaarka sagxadda|V
+carrelage|m|tiling|تبليط|taayl-dhigid|B
+carreleur|m|tiler|مبلّط|taayl-dhige|B
+plinthe|f|skirting|وزرة|taaylka hoose ee derbiga|BV
+parquet|m|wooden floor|باركيه|sagxad alwaax ah|V
+peintre|m|painter|دهّان|rinjiile|
+sous-couche (primaire)|f|primer|طبقة أساس (برايمر)|lakabka hore ee rinjiga|V
+couche de finition|f|finishing coat|الطبقة النهائية|lakabka u dambeeya|
+peinture à l'eau|f|water-based paint|دهان مائي|rinji biyo ku dhisan|V
+peinture glycéro (à l'huile)|f|oil-based paint|دهان زيتي|rinji saliid ah|
+rouleau|m|paint roller|رولة دهان|rooleeto|BV
+pinceau|m|paintbrush|فرشاة|burush|B
+ponçage|m|sanding|صنفرة|xoqid|V
+papier de verre|m|sandpaper|ورق صنفرة|warqad xoqid|V
+étanchéité|f|waterproofing|عزل مائي|biyo-celin|V
+isolation|f|insulation|عزل|dahaarid|V
+quincaillerie|f|ironmongery, hardware|خردوات|agabka birta yar-yar|V
+cuisine équipée|f|fitted kitchen|مطبخ مجهّز|jiko qalabaysan|
+VRD (voirie et réseaux)|f|external works and utilities|الطرق والشبكات|waddooyinka iyo shabakadaha|V
+caniveau|m|gutter, channel|قناة تصريف|kanaal|B
+gouttière|f|roof gutter|مزراب|biyo-mareenka saqafka|V
+descente d'eau pluviale|f|downpipe|ماسورة تصريف المطر|tuubada biyaha roobka|
+clôture|f|fence, boundary wall|سور|deyr|
+pavés|mpl|paving blocks|بلاط الأرصفة (إنترلوك)|dhagax-dhig waddo|V
+bordure de trottoir|f|kerb|حجر الرصيف|dhagaxa geeska waddada|V
+aménagement paysager|m|landscaping|تنسيق الحدائق|beer-qurxin|V
+## outils|Outils et petit matériel|Tools and small equipment|العُدد والأدوات|Qalabka iyo aaladaha
+outil|m|tool|أداة|qalab|
+caisse à outils|f|toolbox|صندوق العدة|sanduuqa qalabka|
+pelle|f|shovel|مجرفة (كريك)|majarafad|
+pioche|f|pickaxe|معول|faas-qode|V
+marteau|m|hammer|مطرقة (شاكوش)|dubbe|
+massette|f|club hammer|مطرقة ثقيلة صغيرة|dubbe culus|
+masse|f|sledgehammer|مرزبّة|dubbe weyn|
+maillet|m|mallet|مطرقة خشبية|dubbe alwaax ah|
+truelle|f|trowel|مسطرين|malaasad|V
+taloche|f|float (plastering)|مالج|loox malaas|V
+lisseuse|f|finishing trowel|مالج تنعيم|malaasad siman|V
+spatule|f|filling knife|سكينة معجون|mindi maastig|BV
+règle de maçon|f|straightedge|قدّة (مسطرة البنّاء)|loox toosin|V
+niveau à bulle|m|spirit level|ميزان ماء|miisaan biyood|V
+fil à plomb|m|plumb line|شاقول (ميزان خيط)|xadhig culays leh (toosiye)|V
+équerre|f|square, set square|زاوية قائمة (كوس)|xagal-qabe|V
+mètre ruban|m|tape measure|شريط قياس (متر)|mitir|B
+mètre pliant|m|folding rule|متر قابل للطي|mitir laab-laab ah|B
+décamètre|m|surveyor's tape|شريط قياس طويل|mitir dheer|B
+cordeau à tracer|m|chalk line|خيط التعليم|xadhig calaamadeed|V
+crayon de charpentier|m|carpenter's pencil|قلم نجار|qalin nijaar|B
+cutter|m|utility knife|سكين قطع (كتر)|mindi|
+seau|m|bucket|دلو (سطل)|baaldi|B
+brouette|f|wheelbarrow|عربة يدوية|gaari-gacan|V
+auge|f|mortar tub|حوض المونة|weelka isku-darka|V
+tamis|m|sieve|غربال|shaandho|
+bétonnière|f|concrete mixer|خلاطة خرسانة|mashiinka isku-darka shubka|V
+scie|f|saw|منشار|miinshaar|
+scie circulaire|f|circular saw|منشار دائري|miinshaar wareeg ah|
+meuleuse (disqueuse)|f|angle grinder|جلّاخة (صاروخ قطع)|mashiin goyn (grinder)|BV
+perceuse|f|drill|مثقاب (دريل)|dalooliye|V
+perforateur|m|rotary hammer drill|مثقاب هزاز|dalooliye dubbe leh|V
+foret|m|drill bit|ريشة مثقاب|birta dalooliyaha|V
+tournevis|m|screwdriver|مفك براغي|furayaal iskuruu|BV
+clé plate|f|spanner, open-end wrench|مفتاح ربط|kiyaawe|B
+clé à molette|f|adjustable spanner|مفتاح قابل للضبط (إنجليزي)|kiyaawe la hagaajin karo|B
+pince|f|pliers|كمّاشة (زرادية)|biinso|B
+pince coupante|f|wire cutters|قطّاعة أسلاك|biinso silig-jare|BV
+tenaille|f|tower pincers|كمّاشة حدّاد|biinso birta xidhidda|BV
+cintreuse|f|bar bender|ثنّاية حديد|qalooce birta|V
+coupe-boulons|m|bolt cutter|مقص حديد|jare bir|V
+burin|m|cold chisel|إزميل|qalab-jare bir ah|V
+ciseau à bois|m|wood chisel|إزميل نجارة|qalab-jare alwaax|V
+rabot|m|plane (woodworking)|فارة نجارة|siman-ka-dhige alwaax|V
+lime|f|file|مبرد|feyl|BV
+serre-joint|m|clamp|ملزمة|qabato|V
+pied-de-biche|m|crowbar, wrecking bar|عتلة|birta kala-qaadka|V
+poste à souder|m|welding machine|ماكينة لحام|mashiinka alxanka|
+soudeur|m|welder|لحّام|alxamiste|V
+échelle|f|ladder|سلّم|sallaan|
+échafaudage|m|scaffolding|سقالة|isqaadhsiin (scaffolding)|BV
+tréteau|m|trestle|حامل خشبي|loox-sare taageere|V
+corde|f|rope|حبل|xadhig|
+dame (pilon)|f|hand tamper|مدكّة يدوية|dubbe-cadaadiye|V
+pilonneuse|f|rammer, jumping jack|مدكة آلية|mashiin cadaadiye yar|V
+plaque vibrante|f|plate compactor|مدكّة هزازة|mashiin cadaadiye siman|V
+règle vibrante|f|vibrating screed|قدّة هزازة|loox gariiraya|V
+groupe électrogène|m|generator|مولّد كهربائي|matoor koronto|B
+rallonge|f|extension lead|سلك تمديد|fiilo dheereyn|B
+lampe torche|f|torch, flashlight|مصباح يدوي|tooj|B
+compresseur|m|compressor|ضاغط هواء|kombresoor|B
+marteau-piqueur|m|jackhammer, breaker|مطرقة هوائية (كسّارة)|dubbe-hawo|V
+pompe à eau|f|water pump|مضخة ماء|bambo biyo|B
+tuyau d'arrosage|m|hose|خرطوم|tuubo jilicsan|V
+coupe-carreaux|m|tile cutter|قطّاعة بلاط|jare taayl|B
+croisillons|mpl|tile spacers|فواصل البلاط|kala-fogeeyaha taaylka|V
+ponceuse|f|sander|ماكينة صنفرة|mashiin xoqe|V
+station totale|f|total station|محطة مساحية شاملة (توتال ستيشن)|qalabka sahaminta (total station)|BV
+niveau optique|m|automatic level, dumpy level|جهاز الميزانية (ليفل)|qalabka heerka (level)|BV
+mire|f|levelling staff|قامة الميزانية|ul-qiyaas|V
+théodolite|m|theodolite|تيودوليت|tiyodoliit|B
+laser rotatif|m|rotating laser|ليزر دوّار|leysar wareeg ah|B
+calculatrice|f|calculator|آلة حاسبة|xisaabiye|
+gants|mpl|gloves|قفازات|galoofis|B
+bâche|f|tarpaulin|مشمّع|shiraac|
+cric|m|jack|رافعة يدوية (جك)|jaag|B
+jerrican|m|jerry can|جركن|caag|
+## securite|Sécurité et santé au travail|Health and safety at work|السلامة والصحة المهنية|Badbaadada iyo caafimaadka shaqada
+sécurité|f|safety|السلامة|badbaado|
+santé|f|health|الصحة|caafimaad|
+équipement de protection individuelle (EPI)|m|personal protective equipment (PPE)|معدات الوقاية الشخصية|qalabka ilaalinta shakhsiga|
+protection collective|f|collective protection|الحماية الجماعية|ilaalin wadareed|V
+casque|m|safety helmet, hard hat|خوذة|koofiyad adag|
+chaussures de sécurité|fpl|safety boots|أحذية السلامة|kabo badbaado|
+gilet haute visibilité|m|high-visibility vest|سترة عاكسة|jaakad iftiin-celis ah|V
+lunettes de protection|fpl|safety glasses|نظارات واقية|muraayado indho-ilaalin|
+protection auditive|f|hearing protection|واقي السمع|ilaaliyaha dhegaha|
+masque anti-poussière|m|dust mask|كمامة غبار|af-xidh boodh|
+harnais de sécurité|m|safety harness|حزام أمان كامل|suunka badbaadada|
+ligne de vie|f|lifeline|حبل النجاة|xadhigga badbaadada|V
+chute de hauteur|f|fall from height|السقوط من مرتفع|ka-dhicid meel sare|
+chute d'objets|f|falling objects|سقوط الأجسام|walxo sare ka dhaca|
+travail en hauteur|m|work at height|العمل على ارتفاع|shaqo meel sare ah|
+risque|m|risk|مخاطرة|khatar|
+danger|m|hazard, danger|خطر|khatar|
+danger de mort|m|danger of death|خطر الموت|khatar dhimasho|
+accident|m|accident|حادث|shil|
+blessure|f|injury|إصابة|dhaawac|
+brûlure|f|burn|حرق|gubasho|
+coupure|f|cut, laceration|جرح قطعي|jeexdin|V
+fracture|f|fracture|كسر|jab|
+saignement|m|bleeding|نزيف|dhiig-bax|
+évanouissement|m|fainting|إغماء|suuxdin|
+premiers secours|mpl|first aid|الإسعافات الأولية|gargaarka degdegga ah|
+trousse de secours|f|first-aid kit|حقيبة الإسعافات الأولية|sanduuqa gargaarka degdegga|
+brancard|m|stretcher|نقّالة|naqaalad|B
+ambulance|f|ambulance|سيارة إسعاف|ambalaas|B
+médecin|m|doctor|طبيب|dhakhtar|
+extincteur|m|fire extinguisher|طفاية حريق|dab-demiye|
+incendie|m|fire|حريق|dab|
+alarme|f|alarm|إنذار|digniin|
+sortie de secours|f|emergency exit|مخرج الطوارئ|albaabka gurmadka|V
+point de rassemblement|m|assembly point|نقطة التجمع|goobta isu-imaatinka|V
+signalisation|f|safety signs|اللافتات التحذيرية|calaamadaha digniinta|
+panneau d'interdiction|m|prohibition sign|لافتة منع|calaamad mamnuuc|
+rubalise|f|barrier tape|شريط تحذيري|xadhig calaamadeed (cas iyo cad)|V
+consigne de sécurité|f|safety instruction|تعليمات السلامة|tilmaamaha badbaadada|
+accueil sécurité|m|safety induction|التوجيه الأمني للعمال الجدد|hagitaanka badbaadada ee shaqaalaha cusub|V
+port obligatoire|m|must be worn|ارتداء إلزامي|xidhashadu waa qasab|
+responsable HSE|m|HSE officer, safety officer|مسؤول السلامة|sarkaalka badbaadada|
+plan de sécurité|m|site safety plan|خطة السلامة|qorshaha badbaadada|
+permis de travail|m|permit to work|تصريح العمل|ogolaansho shaqo|
+inspection|f|inspection|تفتيش|kormeer|
+électrocution|f|electrocution|صعق كهربائي|koronto-qabad|V
+consignation électrique|f|lockout-tagout|عزل الطاقة وقفلها|koronto-goyn iyo quful-saar|V
+espace confiné|m|confined space|مكان مغلق ضيق|meel cidhiidhi ah oo xidhan|V
+éboulement|m|collapse, cave-in|انهيار التربة|burbur carro|
+ensevelissement|m|burial (in a trench)|الطمر تحت التربة|ku-aasmid carro|V
+tranchée blindée|f|shored trench|خندق مدعّم|god la xoojiyay|V
+manutention manuelle|f|manual handling|المناولة اليدوية|gacan ku qaadid|V
+charge lourde|f|heavy load|حمل ثقيل|culays|
+poussière|f|dust|غبار|boodh|
+bruit|m|noise|ضوضاء|buuq|
+chaleur|f|heat|حرارة|kulayl|
+coup de chaleur|m|heat stroke|ضربة حرارة|kulayl-ku-dhac|V
+déshydratation|f|dehydration|جفاف (نقص السوائل)|fuuq-bax|
+eau potable|f|drinking water|ماء الشرب|biyo la cabbo|
+ombre|f|shade|ظل|hadh|
+pause|f|break, rest|استراحة|nasasho|
+ventilation|f|ventilation|تهوية|hawo-wareejin|V
+produit dangereux|m|hazardous substance|مادة خطرة|walax khatar ah|
+fiche de données de sécurité|f|safety data sheet (SDS)|صحيفة بيانات السلامة|warqadda xogta badbaadada|V
+gardien|m|watchman, security guard|حارس|waardiye|
+clôture de chantier|f|site hoarding|سور الموقع|deyrka goobta|
+éclairage de chantier|m|site lighting|إنارة الموقع|iftiinka goobta|
+évacuer|v|to evacuate|إخلاء|daadguree|V
+alerter|v|to raise the alarm|إطلاق الإنذار|digniin bixi|V
+arrêter le travail|v|to stop work|إيقاف العمل|shaqada jooji|
+attention !|interj|caution! watch out!|انتبه!|iska jir!|
+stop !|interj|stop!|قِف!|joog!|
+## plans|Plans, dessin et métré|Drawings, measurement and quantities|المخططات وحساب الكميات|Naqshadaha iyo xisaabinta qiyaasaha
+plan|m|drawing, plan|مخطط|naqshad|
+plan de masse|m|site plan|مخطط الموقع العام|naqshadda guud ee goobta|V
+plan de situation|m|location plan|مخطط الموضع|naqshadda meesha uu dhismuhu ku yaal|V
+vue en plan|f|plan view|مسقط أفقي|muuqaalka dusha|V
+coupe|f|section|مقطع|qayb-goyn|V
+façade|f|elevation, facade|واجهة|wejiga dhismaha|
+détail|m|detail drawing|تفصيلة|faahfaahin|
+plan d'architecte|m|architectural drawing|مخطط معماري|naqshadda naqshadeeyaha|V
+plan de coffrage|m|formwork drawing|مخطط الشدات|naqshadda qaalibka|V
+plan de ferraillage|m|reinforcement drawing|مخطط التسليح|naqshadda birta|V
+plan d'exécution|m|construction drawing|مخطط تنفيذي|naqshadda fulinta|V
+plan de récolement|m|as-built drawing|مخطط كما نُفِّذ|naqshadda sidii loo dhisay|V
+DAO (dessin assisté par ordinateur)|m|CAD (computer-aided design)|الرسم بالحاسوب|naqshadaynta kombiyuutarka (CAD)|BV
+échelle (d'un plan)|f|scale|مقياس الرسم|miisaanka naqshadda (scale)|V
+cote|f|dimension|بُعد|cabbir|
+cotation|f|dimensioning|وضع الأبعاد|cabbir-qorid|V
+axe|m|axis, grid line|محور|dhidib|
+légende|f|legend, key|مفتاح الرسم|furaha naqshadda|V
+cartouche|m|title block|جدول بيانات المخطط|sanduuqa xogta naqshadda|V
+hachures|fpl|hatching|تهشير|xariijimo|V
+nord|m|north|الشمال|waqooyi|
+rez-de-chaussée|m|ground floor|الطابق الأرضي|dabaqa hoose|
+étage|m|storey, upper floor|طابق|dabaq|
+sous-sol|m|basement|طابق سفلي (قبو)|dabaqa dhulka hoostiisa|
+ouverture (baie)|f|opening|فتحة|dalool|
+hauteur sous plafond|f|ceiling height|الارتفاع الصافي|joogga qolka|
+niveau fini|m|finished level|المنسوب النهائي|heerka dhammaadka|V
+longueur|f|length|طول|dherer|
+largeur|f|width|عرض|ballac|
+hauteur|f|height|ارتفاع|joog|
+épaisseur|f|thickness|سماكة|dhumuc|
+profondeur|f|depth|عمق|qoto|
+surface (aire)|f|area|مساحة|bed|
+volume|m|volume|حجم|mug|
+périmètre|m|perimeter|محيط|wareeg|
+diamètre|m|diameter|قطر|dhexroor|
+rayon|m|radius|نصف القطر|gacan|V
+angle|m|angle|زاوية|xagal|
+angle droit|m|right angle|زاوية قائمة|xagal qumman|
+carré|m|square|مربع|labajibbaarane|
+rectangle|m|rectangle|مستطيل|laydi|
+triangle|m|triangle|مثلث|saddexagal|
+trapèze|m|trapezium (UK), trapezoid (US)|شبه منحرف|afargeesle leh laba dhinac oo barbar socda|V
+cercle|m|circle|دائرة|goobo|
+cylindre|m|cylinder|أسطوانة|dhululubo|
+mètre (m)|m|metre|متر|mitir|B
+mètre linéaire (ml)|m|linear metre|متر طولي|mitir dherer ah|B
+mètre carré (m²)|m|square metre|متر مربع|mitir labajibbaaran|B
+mètre cube (m³)|m|cubic metre|متر مكعب|mitir saddexjibbaaran|B
+kilogramme (kg)|m|kilogram|كيلوغرام|kiilo|B
+tonne (t)|f|tonne|طن|tan|B
+litre (L)|m|litre|لتر|litir|B
+métré|m|quantity take-off|حساب الكميات|xisaabinta qiyaasaha|V
+métreur|m|quantity surveyor|مُقدِّر كميات|xisaabiyaha qiyaasaha|V
+avant-métré|m|preliminary take-off|حساب كميات تمهيدي|qiyaas hordhac ah|V
+calepin de métré|m|dimension sheet|ورقة القياسات|warqadda cabbirada|V
+attachement|m|record of measured work|كشف الكميات المنفذة|diiwaanka shaqada la qabtay|V
+quantité|f|quantity|كمية|tiro|
+unité|f|unit|وحدة|halbeeg|
+article (de devis)|m|item|بند|qodob|
+désignation|f|item description|البيان (الوصف)|sharaxaad|
+lot|m|trade package, lot|حزمة أعمال|qayb shaqo|V
+prix unitaire|m|unit rate|سعر الوحدة|qiimaha halbeegga|
+bordereau des prix|m|schedule of rates|جدول الأسعار|liiska qiimaha|
+devis quantitatif estimatif (DQE)|m|bill of quantities (BoQ)|جدول الكميات والأسعار التقديري|liiska qiyaasta iyo qiimaha (BoQ)|V
+devis estimatif|m|cost estimate|تقدير التكلفة|qiyaasta kharashka|
+forfait|m|lump sum|مبلغ مقطوع|lacag go'an|V
+total|m|total|المجموع|wadar|
+sous-total|m|subtotal|المجموع الفرعي|wadar-hoosaad|
+pourcentage|m|percentage|نسبة مئوية|boqolley|
+TVA|f|VAT|ضريبة القيمة المضافة|cashuurta qiimaha la kordhiyay (VAT)|V
+perte (chute)|f|waste allowance|هالك|khasaare|
+coefficient de foisonnement|m|bulking factor|معامل الانتفاش|isku-dhufashada bararka|V
+ratio d'acier|m|steel ratio (kg/m³)|نسبة الحديد|saamiga birta|V
+rendement|m|output rate, productivity|إنتاجية|wax-soo-saar|
+relevé|m|measured survey|رفع مساحي|sahan|
+topographie|f|land surveying, topography|المساحة (الطبوغرافيا)|sahaminta dhulka|V
+géomètre|m|land surveyor|مسّاح|sahamiye|
+courbe de niveau|f|contour line|خط كنتوري|xariiqda heerka|V
+repère de nivellement|m|benchmark|نقطة مرجعية للمنسوب|calaamadda heerka|V
+coordonnées|fpl|coordinates|إحداثيات|isku-duwayaal|
+altitude|f|altitude|الارتفاع عن سطح البحر|joogga ka sarreeya badda|
+## engins|Engins, levage et transport|Plant, lifting and transport|المعدات الثقيلة والرفع والنقل|Makiinadaha, kor-u-qaadka iyo gaadiidka
+engin|m|plant, heavy machine|آلية (معدة ثقيلة)|makiinad culus|
+pelle hydraulique|f|hydraulic excavator|حفّارة هيدروليكية|qodaha weyn (excavator)|V
+mini-pelle|f|mini excavator|حفّارة صغيرة|qode yar|V
+chargeuse|f|wheel loader|جرّافة (لودر)|loodar|B
+tractopelle|f|backhoe loader|حفّار لودر (باكهو)|baakhoo|BV
+bulldozer|m|bulldozer|جرّافة مجنزرة (بلدوزر)|buldoosar|B
+niveleuse|f|motor grader|ممهّدة (جريدر)|gareedar|B
+compacteur|m|roller, compactor|مدحلة|roolar|BV
+camion|m|lorry, truck|شاحنة|baabuur xamuul|
+camion-benne|m|tipper truck, dump truck|شاحنة قلّابة|baabuur shubaya (tipper)|BV
+tombereau|m|articulated dump truck|قلّاب مفصلي|baabuur shubaya oo weyn|V
+camion toupie|m|truck mixer|شاحنة خلط الخرسانة|baabuurka isku-darka shubka|V
+pompe à béton|f|concrete pump|مضخّة خرسانة|bambada shubka|B
+centrale à béton|f|batching plant|محطة خلط الخرسانة|warshadda shubka|V
+concasseur|m|crusher|كسّارة|dhagax-jajabiye|V
+foreuse|f|drilling rig|حفّارة آبار|qalabka ceel-qodista|V
+camion-citerne à eau|m|water bowser|صهريج ماء|boosar biyo|B
+remorque|f|trailer|مقطورة|tareeler|B
+porte-engins|m|low-loader|ناقلة معدات|baabuur makiinado qaada|V
+grue|f|crane|رافعة|wiish|BV
+grue à tour|f|tower crane|رافعة برجية|wiish dheer (tower crane)|BV
+grue mobile|f|mobile crane|رافعة متحركة|wiish socda|BV
+chariot élévateur|m|forklift|رافعة شوكية|fooklif|B
+nacelle élévatrice|f|aerial work platform|منصة رفع|sanduuq kor-u-qaade|V
+monte-charge|m|goods hoist|مصعد بضائع|wiishka alaabta|BV
+élingue|f|sling|حمّالة رفع|xadhig-qaade|V
+crochet|m|hook|خطّاف|jillaab|V
+flèche|f|jib, boom|ذراع الرافعة|gacanta wiishka|V
+contrepoids|m|counterweight|ثقل موازن|miisaan-celis|V
+charge maximale|f|maximum load|الحمولة القصوى|culayska ugu badan|
+godet|m|bucket (of excavator)|دلو الحفّارة|baaldiga qodaha|BV
+chenilles|fpl|tracks, crawlers|جنازير|silsiladaha (taako)|V
+pneu|m|tyre|إطار|taayir|B
+moteur|m|engine|محرّك|matoor|B
+batterie|f|battery|بطارية|baytari|B
+klaxon|m|horn|بوق (زمّور)|hoon|B
+ceinture de sécurité|f|seat belt|حزام الأمان|suunka kursiga|
+gyrophare|m|rotating beacon|ضوء تحذيري دوّار|nal digniin oo wareegaya|V
+alarme de recul|f|reversing alarm|إنذار الرجوع للخلف|digniinta dib-u-socodka|V
+marche arrière|f|reverse (gear)|الرجوع للخلف|dib-u-socod|
+signaleur|m|banksman, signaller|مُرشد الإشارات|calaamadiye|V
+conducteur d'engins|m|plant operator|سائق معدات ثقيلة|wadaha makiinadaha|V
+chauffeur|m|driver|سائق|darawal|
+mécanicien|m|mechanic|ميكانيكي|makaanik|B
+entretien|m|maintenance|صيانة|dayactir|
+vidange|f|oil change|تغيير الزيت|saliid-beddel|
+panne|f|breakdown|عطل|cillad|
+carburant|m|fuel|وقود|shidaal|
+location d'engins|f|plant hire|تأجير المعدات|kiraynta makiinadaha|
+rotation (de camion)|f|round trip|رحلة ذهاب وإياب|socdaal tag-iyo-imaad ah|V
+capacité|f|capacity|سعة|awood (qaadis)|
+chargement|m|loading|تحميل|rarid|
+déchargement|m|unloading|تفريغ|dejin|
+transport|m|transport, haulage|نقل|gaadiid|
+## administration|Administration du chantier et marchés|Site administration and contracts|إدارة الموقع والعقود|Maamulka goobta iyo qandaraasyada
+maître d'ouvrage|m|client, employer|صاحب العمل (المالك)|milkiilaha mashruuca|
+maître d'œuvre|m|engineer, supervising consultant|الاستشاري المشرف|kormeeraha mashruuca|V
+entreprise générale|f|main contractor|المقاول الرئيسي|qandaraaslaha guud|
+sous-traitant|m|subcontractor|مقاول من الباطن|qandaraasle-hoosaad|
+bureau d'études|m|design office, consultancy|مكتب دراسات|xafiiska naqshadaynta|V
+architecte|m|architect|مهندس معماري|naqshadeeye|
+ingénieur|m|engineer|مهندس|injineer|B
+conducteur de travaux|m|works manager|مدير الأشغال|maamulaha shaqada goobta|V
+chef de chantier|m|site foreman, site supervisor|رئيس الموقع|madaxa goobta|
+chef d'équipe|m|chargehand, team leader|رئيس الفرقة|madaxa kooxda|
+compagnon|m|skilled tradesman|حِرَفي ماهر|farsamo-yaqaan|
+ouvrier|m|worker|عامل|shaqaale|
+manœuvre|m|labourer|عامل عادي|shaqaale caadi ah|
+apprenti|m|apprentice|متدرّب|barte|
+marché (contrat)|m|contract|عقد|qandaraas|
+appel d'offres|m|call for tenders|مناقصة|tartanka qandaraaska (tender)|V
+offre|f|bid, tender|عرض|dalab|
+cahier des charges|m|specifications|دفتر الشروط|buugga shuruudaha|V
+avenant|m|variation, contract amendment|ملحق العقد|wax-ka-beddelka heshiiska|
+ordre de service|m|site instruction, works order|أمر مباشرة (أمر خدمة)|amar shaqo|
+date de démarrage|f|start date|تاريخ البدء|taariikhda bilowga|
+délai|m|time for completion, deadline|المدة|muddo|
+planning|m|schedule, programme|الجدول الزمني|jadwal|
+retard|m|delay|تأخير|dib-u-dhac|
+pénalités de retard|fpl|delay damages|غرامات التأخير|ganaaxa dib-u-dhaca|
+réunion de chantier|f|site meeting|اجتماع الموقع|shirka goobta|
+compte rendu|m|minutes, report|محضر الاجتماع|warbixin|
+journal de chantier|m|site diary|يومية الموقع|buugga maalinlaha goobta|
+avancement|m|progress|تقدّم الأعمال|horumarka shaqada|
+pourcentage d'avancement|m|percent complete|نسبة الإنجاز|boqolleyda horumarka|
+rapport mensuel|m|monthly report|تقرير شهري|warbixin bille ah|
+situation de travaux|f|interim payment application|مستخلص|codsiga lacag-bixinta marxaladda|V
+facture|f|invoice|فاتورة|qaansheeg|
+paiement|m|payment|دفع|lacag-bixin|
+acompte|m|down payment|دفعة مقدّمة|horudhac|
+avance de démarrage|f|advance payment|سلفة البدء|horudhaca bilowga|V
+retenue de garantie|f|retention money|المحتجزات (ضمان)|lacagta dammaanadda la haysto|V
+caution bancaire|f|bank guarantee|ضمان بنكي|dammaanad bangi|
+garantie|f|warranty, guarantee|ضمان|dammaanad|
+budget|m|budget|ميزانية|miisaaniyad|
+coût|m|cost|تكلفة|kharash|
+prix|m|price|سعر|qiime|
+fournisseur|m|supplier|مورّد|alaab-keene|
+bon de commande|m|purchase order|أمر شراء|dalabka iibsiga|
+bon de livraison|m|delivery note|إشعار تسليم|warqadda keenista|
+livraison|f|delivery|توريد (توصيل)|keenis|
+magasin de chantier|m|site store|مخزن الموقع|bakhaarka goobta|
+magasinier|m|storekeeper|أمين المخزن|bakhaar-haye|
+stock|m|stock|مخزون|kayd|
+inventaire|m|stocktake, inventory|جرد|tirakoobka alaabta|
+pointage|m|timekeeping|تسجيل الحضور|diiwaanka imaanshaha|
+salaire|m|wage, salary|أجر (راتب)|mushahar|
+fiche de paie|f|payslip|كشف الراتب|warqadda mushaharka|
+heures supplémentaires|fpl|overtime|ساعات إضافية|saacado dheeraad ah|
+journée de travail|f|working day|يوم عمل|maalin shaqo|
+congé|m|leave|إجازة|fasax|
+contrat de travail|m|employment contract|عقد عمل|heshiis shaqo|
+installation de chantier|f|site set-up, mobilisation|تجهيز الموقع|diyaarinta goobta|
+repli de chantier|m|demobilisation|إخلاء الموقع|ka-guurista goobta|V
+bureau de chantier|m|site office|مكتب الموقع|xafiiska goobta|
+sanitaires|mpl|welfare facilities, toilets|دورات المياه|musqulaha|
+permis de construire|m|building permit|رخصة بناء|ogolaanshaha dhismaha|
+cadastre|m|land registry|السجل العقاري|diiwaanka dhulka|
+titre foncier|m|land title deed|سند الملكية العقارية|warqadda lahaanshaha dhulka|V
+assurance|f|insurance|تأمين|caymis|
+contrôle qualité|m|quality control|مراقبة الجودة|xakamaynta tayada|
+non-conformité|f|non-conformity|عدم المطابقة|waafaqsanaan-la'aan|V
+procès-verbal (PV)|m|official record, certificate|محضر|warqad rasmi ah (PV)|V
+signature|f|signature|توقيع|saxiix|
+cachet|m|stamp, seal|ختم|shaabad|
+réclamation|f|claim|مطالبة|sheegasho (claim)|V
+litige|m|dispute|نزاع|khilaaf|
+réception des travaux|f|handover, taking-over|استلام الأعمال|wareejinta shaqada|
+réserves|fpl|snagging list|ملاحظات الاستلام|faallooyinka cillado-sheegga|V
+réception provisoire|f|provisional acceptance|الاستلام المؤقت|wareejin ku-meel-gaar ah|
+réception définitive|f|final acceptance|الاستلام النهائي|wareejin kama-dambays ah|
+fin des travaux|f|completion of works|انتهاء الأعمال|dhammaystirka shaqada|

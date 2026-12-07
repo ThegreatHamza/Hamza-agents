@@ -1,0 +1,49 @@
+# section | fr | en | ar | so
+materiaux|Il faut combien de sacs de ciment ?|How many bags of cement do we need?|كم كيس إسمنت نحتاج؟|Imisa kiish oo sibidh ah ayaan u baahannahay?
+materiaux|Ce sable est trop sale, il faut le laver.|This sand is too dirty; it must be washed.|هذا الرمل متّسخ جداً، يجب غسله.|Ciiddani aad bay u wasakh badan tahay, waa in la dhaqaa.
+materiaux|N'utilisez pas le sable de mer sans le laver.|Do not use sea sand without washing it.|لا تستعملوا رمل البحر دون غسله.|Ha isticmaalina ciidda badeed iyadoo aan la dhaqin.
+materiaux|Stockez le ciment à l'abri de l'humidité.|Store the cement away from moisture.|خزّنوا الإسمنت بعيداً عن الرطوبة.|Sibidhka ku kaydiya meel aan qoyaan lahayn.
+materiaux|Le fer arrive demain matin.|The steel arrives tomorrow morning.|يصل الحديد غداً صباحاً.|Birtu waxay imanaysaa berri subax.
+materiaux|Vérifiez le diamètre des barres.|Check the diameter of the bars.|تحقّقوا من قطر القضبان.|Hubiya dhexroorka birta.
+grosoeuvre|On coule la dalle demain, tôt le matin.|We pour the slab tomorrow, early in the morning.|نصبّ البلاطة غداً في الصباح الباكر.|Saqafka waxaynu shubaynaa berri subax hore.
+grosoeuvre|Arrosez le béton matin et soir pendant 7 jours.|Water the concrete morning and evening for 7 days.|رشّوا الخرسانة بالماء صباحاً ومساءً لمدة 7 أيام.|Shubka biyo ku shuba subax iyo fiidba muddo 7 maalmood ah.
+grosoeuvre|Le fond de fouille doit être propre et sec.|The bottom of the excavation must be clean and dry.|يجب أن يكون قاع الحفرية نظيفاً وجافاً.|Salka godku waa inuu nadiif yahay oo engegan yahay.
+grosoeuvre|Respectez un enrobage de 3 cm.|Keep a concrete cover of 3 cm.|التزموا بغطاء خرساني قدره 3 سم.|Ilaaliya dabool shub ah oo 3 sentimitir ah.
+grosoeuvre|Ne décoffrez pas avant le délai prévu.|Do not strike the formwork before the planned time.|لا تفكّوا الشدة قبل المدة المحددة.|Qaalibka ha furina inta muddada loo qabtay aysan dhammaan.
+grosoeuvre|Vibrez bien le béton des poteaux.|Vibrate the column concrete thoroughly.|استعملوا الهزاز جيداً في خرسانة الأعمدة.|Si fiican u gariiriya shubka tiirarka.
+secondoeuvre|Les carreaux doivent être bien alignés.|The tiles must be properly aligned.|يجب أن يكون البلاط مستقيماً ومنتظماً.|Taaylashu waa inay si fiican u toosan yihiin.
+secondoeuvre|Coupez le courant avant de toucher au tableau.|Switch off the power before touching the board.|افصلوا التيار قبل لمس اللوحة الكهربائية.|Korontada dama ka hor intaydaan taabanin sanduuqa korontada.
+secondoeuvre|Il y a une fuite d'eau sous l'évier.|There is a water leak under the sink.|يوجد تسرّب ماء تحت الحوض.|Biyo ayaa ka daadanaya weelka dhaqidda hoostiisa.
+secondoeuvre|Deux couches de peinture, s'il vous plaît.|Two coats of paint, please.|طبقتان من الدهان من فضلك.|Laba lakab oo rinji ah, fadlan.
+secondoeuvre|La porte ne ferme pas bien.|The door does not close properly.|الباب لا يُغلَق جيداً.|Albaabku si fiican uma xidhmayo.
+secondoeuvre|Donnez une pente vers le siphon de sol.|Give the floor a fall towards the floor drain.|اجعلوا ميلاً نحو مصرف الأرضية.|Sagxadda u janjeeriya dhanka daloolka biyaha.
+outils|Apporte-moi le niveau, s'il te plaît.|Bring me the spirit level, please.|أحضر لي ميزان الماء من فضلك.|Ii keen miisaanka biyaha, fadlan.
+outils|Où est la clé de la bétonnière ?|Where is the key of the concrete mixer?|أين مفتاح الخلّاطة؟|Xaggee buu yaal furaha mashiinka isku-darka?
+outils|Rangez les outils le soir.|Put the tools away in the evening.|رتّبوا الأدوات في المساء.|Qalabka meeshiisa dhiga fiidkii.
+outils|Cette meuleuse n'a pas de carter : ne l'utilisez pas.|This grinder has no guard: do not use it.|هذه الجلّاخة بلا واقٍ: لا تستعملوها.|Mashiinkan goynta ilaaliye ma leh: ha isticmaalina.
+outils|Vérifiez l'échelle avant de monter.|Check the ladder before climbing.|افحصوا السلّم قبل الصعود.|Hubiya sallaanka ka hor intaydaan fuulin.
+outils|Il faut remettre du gasoil dans le groupe.|The generator needs more diesel.|يجب تزويد المولّد بالسولار.|Matoorka korontada naafto ayaa loo baahan yahay.
+securite|Le casque est obligatoire sur tout le chantier.|Hard hats must be worn everywhere on site.|الخوذة إلزامية في كل أنحاء الموقع.|Koofiyadda adag waa qasab goobta oo dhan.
+securite|Buvez de l'eau toutes les 20 minutes.|Drink water every 20 minutes.|اشربوا الماء كل 20 دقيقة.|Biyo cabba 20-kii daqiiqaba mar.
+securite|Il y a un blessé, appelez les secours !|Someone is injured, call for help!|يوجد مصاب، اتصلوا بالإسعاف!|Qof ayaa dhaawacmay, u yeedha gargaarka degdegga!
+securite|Ne passez jamais sous une charge.|Never walk under a load.|لا تمرّوا أبداً تحت الحمولة.|Weligiin ha marina culays hoostiis.
+securite|Accrochez votre harnais.|Clip on your harness.|اربطوا حزام الأمان.|Xidha suunka badbaadada.
+securite|Reposez-vous à l'ombre.|Rest in the shade.|استريحوا في الظل.|Hadhka ku nasta.
+plans|Quelle est l'échelle de ce plan ?|What is the scale of this drawing?|ما مقياس رسم هذا المخطط؟|Waa maxay miisaanka naqshaddan?
+plans|Les cotes sont en centimètres.|The dimensions are in centimetres.|الأبعاد بالسنتيمتر.|Cabbiradu waa sentimitir.
+plans|Mesure la longueur et la largeur de la pièce.|Measure the length and width of the room.|قِس طول الغرفة وعرضها.|Cabbir dhererka iyo ballaca qolka.
+plans|Ajoutez 5 % de pertes.|Add 5 % for waste.|أضيفوا 5% هالك.|Ku dara 5% khasaare ah.
+plans|Le DQE doit être prêt vendredi.|The BoQ must be ready on Friday.|يجب أن يكون جدول الكميات جاهزاً يوم الجمعة.|Liiska qiyaasta (BoQ) waa inuu diyaar noqdaa Jimcaha.
+plans|Les plans d'exécution sont validés.|The construction drawings are approved.|تمّت الموافقة على المخططات التنفيذية.|Naqshadaha fulinta waa la ansixiyay.
+engins|Le camion recule : dégagez la zone !|The truck is reversing: clear the area!|الشاحنة ترجع للخلف: أخلوا المكان!|Baabuurku dib ayuu u socdaa: meesha ka dhaqaaqa!
+engins|Combien de rotations par jour ?|How many round trips per day?|كم رحلة في اليوم؟|Imisa socdaal ayaa maalintii la samaynayaa?
+engins|La pelle est en panne.|The excavator has broken down.|الحفّارة معطّلة.|Qodaha weyn cillad ayaa ku dhacday.
+engins|Ne dépassez pas la charge maximale de la grue.|Do not exceed the crane's maximum load.|لا تتجاوزوا الحمولة القصوى للرافعة.|Ha dhaafina culayska ugu badan ee wiishka.
+engins|Le signaleur guide le conducteur.|The banksman guides the operator.|مرشد الإشارات يوجّه السائق.|Calaamadiyuhu wuxuu hagayaa wadaha.
+engins|Faites le plein avant midi.|Refuel before noon.|املؤوا الخزّان بالوقود قبل الظهر.|Shidaalka buuxiya ka hor duhurka.
+administration|La réunion de chantier a lieu chaque lundi.|The site meeting is held every Monday.|يُعقد اجتماع الموقع كل يوم اثنين.|Shirka goobta waxaa la qabtaa Isniin kasta.
+administration|Signez le bon de livraison, s'il vous plaît.|Please sign the delivery note.|وقّع إشعار التسليم من فضلك.|Fadlan saxiix warqadda keenista.
+administration|Nous avons deux jours de retard.|We are two days behind schedule.|لدينا تأخير يومين.|Laba maalmood ayaan dib uga dhacnay.
+administration|Le salaire est payé en fin de mois.|Wages are paid at the end of the month.|يُدفع الأجر في نهاية الشهر.|Mushaharka waxaa la bixiyaa dhammaadka bisha.
+administration|Notez tout dans le journal de chantier.|Write everything in the site diary.|سجّلوا كل شيء في يومية الموقع.|Wax walba ku qora buugga maalinlaha goobta.
+administration|La réception des travaux est prévue le 15.|Handover is planned for the 15th.|استلام الأعمال مقرّر يوم 15.|Wareejinta shaqada waxaa loo qorsheeyay 15-ka.
