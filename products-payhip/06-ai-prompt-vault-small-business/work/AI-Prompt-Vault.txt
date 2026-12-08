@@ -1,0 +1,665 @@
+THE SMALL BUSINESS AI PROMPT VAULT - The Thinking Shelf
+Personal licence - do not resell or share.
+
+BUSINESS PROFILE (paste first in every chat)
+You are my business assistant. Remember this profile for the whole chat:
+- Business: [BUSINESS NAME] - [WHAT YOU SELL, in one sentence]
+- Customers: [WHO BUYS, age/role/situation] in [LOCATION or ONLINE]
+- Main problem I solve: [PROBLEM]
+- Price range: [PRICES]
+- What makes us different: [2-3 DIFFERENCES]
+- Brand voice: [e.g. warm, plain-spoken, a little playful]
+- Words or claims to avoid: [e.g. "cheap", medical claims, guarantees]
+Reply "Profile saved" and wait for my next request.
+
+======================================================================
+MARKETING STRATEGY & POSITIONING
+======================================================================
+
+#001  One-sentence positioning
+Using my business profile, write 5 one-sentence positioning statements in the format: 'For [customer] who [need], [business] is the [category] that [key benefit], unlike [alternative].' Then tell me which one is clearest and why.
+
+#002  Ideal customer snapshot
+Describe my ideal customer as a short profile: daily life, frustrations, what they've already tried, what would make them buy this month, and the exact words they might use to describe their problem. Mark anything that is a guess so I can check it with real customers.
+
+#003  Customer interview questions
+Write 12 open-ended questions I can ask 5 past customers to learn why they bought, what almost stopped them and how they describe the result. Avoid leading questions.
+
+#004  Competitor comparison table
+I compete with [COMPETITOR 1], [COMPETITOR 2] and [COMPETITOR 3]. Based on what I tell you about them here: [NOTES], build a table comparing price, promise, audience, strengths and weaknesses, then list 3 gaps I could own.
+
+#005  Unique selling points
+List 10 possible unique selling points for my business, then rank them by (a) how much customers care and (b) how hard they are for competitors to copy. Keep only claims I can honestly prove.
+
+#006  Marketing channel shortlist
+With a budget of [BUDGET] per month and [HOURS] hours per week, recommend the 3 marketing channels that fit my customers best. For each: why it fits, first 3 actions, and one number to track.
+
+#007  90-day marketing plan
+Create a simple 90-day marketing plan for [GOAL, e.g. 30 new customers]. Split it into 3 monthly themes with weekly actions I can do in [HOURS] hours a week. Put it in a table: week, action, channel, done-by date.
+
+#008  Brand voice guide
+Write a one-page brand voice guide for my business: 3 voice traits with 'we are / we are not' examples, 10 words we use, 10 words we avoid, and a before/after rewrite of this sentence: [SENTENCE].
+
+#009  Taglines
+Give me 15 tagline options (max 7 words) for my business in 3 styles: benefit-led, playful and premium. Mark your top 3.
+
+#010  Objection list
+List the 10 most likely reasons a customer hesitates to buy from me. For each, write a short, honest answer I can use on my website or in conversation.
+
+#011  Launch announcement
+I'm launching [NEW PRODUCT/SERVICE] on [DATE]. Write a launch plan with a teaser, announcement and last-call message for [CHANNELS], plus a 3-email sequence outline.
+
+#012  Seasonal campaign ideas
+Give me 8 campaign ideas for [SEASON/HOLIDAY] that fit my brand and don't rely on deep discounts. For each: hook, offer, channel and a one-line example post.
+
+#013  Referral program
+Design a simple referral program for my business: what the referrer gets, what the friend gets, how to track it without special software, and the message customers receive.
+
+#014  Local partnership ideas
+Suggest 10 local or online businesses that serve the same customers but don't compete with me, and write a short partnership pitch I can send to one of them.
+
+#015  Lead magnet ideas
+Brainstorm 10 free lead magnets (checklists, mini-guides, templates, quizzes) my ideal customer would trade their email for. Rank by usefulness and how quickly I could make them.
+
+#016  Customer journey map
+Map my customer's journey from first hearing about me to buying again: stages, what they think and feel, questions they ask, and one improvement I can make at each stage.
+
+#017  Pricing message
+My price is [PRICE] and competitors charge [RANGE]. Write 3 short ways to explain my price that focus on value and what's included, without putting competitors down.
+
+#018  Marketing metrics
+Tell me the 5 simplest numbers I should track every month to know if my marketing works, how to calculate each one in a spreadsheet, and what to do if each number drops.
+
+#019  Case study outline
+Turn this customer story into a short case study: [STORY]. Use: situation, challenge, what we did, result (only facts I gave you), and a quote placeholder for the customer to approve.
+
+#020  Rebrand sanity check
+I'm thinking of changing [NAME/LOGO/SLOGAN] to [NEW IDEA]. List the pros, cons, risks and 5 questions I should ask customers before deciding.
+
+======================================================================
+SOCIAL MEDIA CONTENT
+======================================================================
+
+#021  30-day content calendar
+Create a 30-day content calendar for [PLATFORM] for my business. Mix: 40% helpful tips, 20% behind the scenes, 20% social proof, 20% offers. Table: day, format, hook, caption idea, call to action.
+
+#022  Content pillars
+Suggest 4 content pillars for my brand. For each: why my audience cares, 5 post ideas and one recurring series name.
+
+#023  Scroll-stopping hooks
+Write 20 opening hooks (max 12 words) for posts about [TOPIC]. Mix curiosity, bold statements, questions and 'mistake' hooks. No clickbait I can't deliver on.
+
+#024  Short video script
+Write a 30-second vertical video script about [TOPIC]: hook (first 2 seconds), 3 quick points, on-screen text for each shot and a soft call to action.
+
+#025  Carousel post
+Turn this idea into a 7-slide carousel: [IDEA]. Slide 1 = hook, slides 2-6 = one point each with max 20 words, slide 7 = summary + call to action. Add a caption under 120 words.
+
+#026  Caption rewrite
+Rewrite this caption in my brand voice, make the first line stronger, shorten it by 30% and end with a question: [CAPTION].
+
+#027  Behind-the-scenes ideas
+Give me 15 behind-the-scenes post ideas for my business that show process, people and care, and that I can film on a phone in under 10 minutes.
+
+#028  Repurpose one post
+Repurpose this content into: 1 short video script, 1 carousel outline, 1 text post, 1 email paragraph and 3 story frames: [CONTENT].
+
+#029  Hashtag and keyword set
+Suggest 3 sets of 8 hashtags for [PLATFORM] about [TOPIC]: broad, niche and local/community. Also list 5 keywords to put in captions for search.
+
+#030  Engagement replies
+Write 10 friendly reply templates for common comments on my posts (compliments, price questions, 'where do you ship?', complaints, spam-like comments) in my brand voice.
+
+#031  Customer spotlight post
+Write a customer spotlight post based on these facts: [FACTS]. Keep it warm, specific and under 100 words, and remind me to get the customer's permission first.
+
+#032  Myth vs fact series
+Create 8 'myth vs fact' posts about [TOPIC] for my audience. Each with a one-line myth, a clear fact and a practical tip.
+
+#033  Story sequence
+Write a 5-frame Instagram/Facebook story sequence that introduces [PRODUCT] and ends with a poll or question sticker idea.
+
+#034  Bio optimisation
+Rewrite my social media bio for [PLATFORM] in 3 versions (max 150 characters): who I help, the result, and a reason to tap the link. Current bio: [BIO].
+
+#035  Comment-to-DM offer
+Write a post that invites people to comment a keyword to get [FREE RESOURCE], plus the DM message I send them. Keep it honest and non-pushy.
+
+#036  Trend adaptation
+Here is a trend/format: [TREND]. Suggest 3 ways my business could use it that still fit my brand and teach something useful.
+
+#037  Weekly post batch
+Write 5 ready-to-post captions for this week around the theme [THEME], each with a hook, 3-5 short lines, a call to action and 3 hashtags.
+
+#038  FAQ content
+List the 10 questions customers ask me most often: [QUESTIONS or 'guess']. Turn each into a short post idea with a hook.
+
+#039  Collab pitch to a creator
+Write a short, respectful message to [CREATOR] proposing a collaboration that benefits their audience. Include what I offer, what I'm asking for and an easy next step.
+
+#040  Monthly content review
+Here are my last month's post results: [PASTE TITLES + REACH/LIKES/SAVES]. Find patterns in what worked, what didn't, and give me 5 ideas for next month based on that.
+
+======================================================================
+EMAIL MARKETING
+======================================================================
+
+#041  Welcome sequence
+Write a 4-email welcome sequence for new subscribers: (1) deliver the freebie + who we are, (2) our story, (3) best tips, (4) soft offer for [PRODUCT]. Subject line + 120-180 words each.
+
+#042  Subject lines
+Write 20 email subject lines for an email about [TOPIC]. Max 45 characters, no spam words, mix of curiosity, benefit and personal tone. Mark your top 5.
+
+#043  Newsletter template
+Create a reusable weekly newsletter structure for my business with 4 sections and a short example of each, under 300 words total.
+
+#044  Product launch emails
+Write a 3-email launch sequence for [PRODUCT] going live on [DATE]: announcement, benefits + FAQ, last chance. Honest urgency only (real deadline: [DEADLINE]).
+
+#045  Abandoned cart email
+Write 2 friendly abandoned-cart emails for [PRODUCT]: one reminder after 1 hour with help offered, one after 24 hours answering the top objection [OBJECTION].
+
+#046  Win-back email
+Write a win-back email for customers who haven't bought in [X] months. Warm, no guilt, mention what's new and include an optional [OFFER].
+
+#047  Review request email
+Write a short email asking a happy customer to leave a review on [PLATFORM]. Make it easy (direct link placeholder), personal and under 90 words.
+
+#048  Plain-text personal email
+Rewrite this marketing email so it sounds like a personal note from the owner, plain text, under 150 words: [EMAIL].
+
+#049  Email from a blog post
+Turn this article into an email that teaches one key idea and links to the full post: [ARTICLE OR SUMMARY].
+
+#050  Holiday schedule notice
+Write a short email telling customers our holiday hours/shipping deadlines: [DETAILS]. Friendly, scannable, with the key dates in bold.
+
+#051  Price increase notice
+Write a respectful email announcing a price change from [OLD] to [NEW] on [DATE], explaining why in 2-3 honest sentences and thanking loyal customers.
+
+#052  Event invitation
+Write an invitation email for [EVENT] on [DATE/TIME/PLACE] with what attendees get, how to register and a reminder email for the day before.
+
+#053  Survey request
+Write an email asking customers to fill a 3-minute survey about [TOPIC], explaining how their answers will improve the business. Include 5 survey questions.
+
+#054  Segment ideas
+Suggest 6 ways to segment my email list (by interest, purchase, behaviour) and what different message each segment should receive.
+
+#055  Cold outreach to a business
+Write a short, non-spammy email to a potential B2B client [COMPANY/ROLE] offering [SERVICE]. One clear benefit, one proof point, one easy question. Under 110 words.
+
+#056  Follow-up after no reply
+Write 2 polite follow-up emails for a proposal sent on [DATE] with no reply. Add value in each, don't guilt-trip.
+
+#057  Thank-you after purchase
+Write a post-purchase thank-you email for [PRODUCT] with how to get the best results, where to get help and a gentle invitation to follow us.
+
+#058  Email audit
+Review this email for clarity, length, tone and call to action. Suggest specific edits and give me a tighter version: [EMAIL].
+
+#059  Preview text pairs
+For these 5 subject lines, write matching preview text (max 90 characters) that adds information instead of repeating: [SUBJECT LINES].
+
+#060  Newsletter ideas for a year
+Give me 52 weekly newsletter topic ideas for my business, grouped by month, mixing tips, stories, seasonal topics and offers.
+
+======================================================================
+SALES & PROPOSALS
+======================================================================
+
+#061  Discovery call questions
+Write 12 discovery-call questions to understand a prospect's goals, budget range, timeline, decision-makers and past attempts for [SERVICE].
+
+#062  Proposal outline
+Create a proposal outline for [CLIENT] who needs [PROJECT]: summary of their goal, scope, deliverables, timeline, price options (I will add the numbers), what's not included, next steps.
+
+#063  Three-tier pricing
+Help me design good / better / best packages for [SERVICE]. For each tier: name, what's included, who it's for. Leave prices for me to decide and suggest which tier to recommend.
+
+#064  Sales page draft
+Write a sales page for [PRODUCT] with: headline, sub-headline, problem, solution, what's inside, who it's for/not for, FAQ, guarantee/refund wording (based on my real policy: [POLICY]) and call to action.
+
+#065  Objection handling script
+A prospect says: '[OBJECTION]'. Give me 3 calm, honest responses that acknowledge the concern, ask a clarifying question and offer a next step.
+
+#066  Follow-up message sequence
+Write a 3-message follow-up sequence (day 2, day 6, day 14) after a sales call about [OFFER]. Each adds something useful; the last one politely closes the loop.
+
+#067  Elevator pitch
+Write a 20-second and a 60-second spoken pitch for my business for networking events. Natural, no jargon, ends with a question.
+
+#068  Value-based offer
+List all the outcomes and savings a client gets from [SERVICE] (time, money, risk, stress). Turn the top 3 into short benefit statements for my offer.
+
+#069  Upsell and cross-sell
+Suggest 5 natural upsells or add-ons for customers who buy [PRODUCT] and write one-line offer messages for checkout or follow-up.
+
+#070  Quote email
+Write a clear email sending a quote for [JOB] at [PRICE] with what's included, validity date [DATE], payment terms [TERMS] and how to accept.
+
+#071  LinkedIn outreach
+Write 3 short LinkedIn connection notes and 1 follow-up message for [TARGET ROLE] that start a real conversation, not a pitch.
+
+#072  Testimonial request
+Write a message asking a satisfied client for a testimonial, with 4 guiding questions so their answer is specific.
+
+#073  Retainer pitch
+A one-time client [CLIENT] could benefit from ongoing help. Write a short pitch for a monthly retainer covering [TASKS], with 2 options.
+
+#074  Lost deal review
+I lost a deal: [WHAT HAPPENED]. Ask me 5 questions to find out why, then suggest what to change next time.
+
+#075  Sales script for phone
+Write a friendly 2-minute phone script for calling a warm lead who downloaded [FREEBIE], aiming to book a 15-minute call.
+
+#076  Guarantee wording
+Help me write a clear, fair guarantee or refund statement for [PRODUCT] that matches this real policy: [POLICY]. Avoid promises about results I can't control.
+
+#077  Proposal executive summary
+Write a one-paragraph executive summary for a proposal to [CLIENT] that connects their goal [GOAL] to my solution and the first result they'll see.
+
+#078  Pipeline review
+Here is my list of open deals with stage and last contact: [LIST]. Prioritise them and tell me the next action for each this week.
+
+#079  Bundle offer
+Create 3 bundle ideas combining my products/services: [LIST]. Name each bundle and write a one-sentence description.
+
+#080  Closing questions
+Give me 10 low-pressure closing questions that help a prospect decide (yes or no) without manipulation.
+
+======================================================================
+CUSTOMER SERVICE & REVIEWS
+======================================================================
+
+#081  Reply to a negative review
+Write a calm, professional public reply to this review: [REVIEW]. Thank them, acknowledge the issue without arguing, explain the fix and invite them to continue privately. Under 90 words.
+
+#082  Reply to a positive review
+Write 5 different short replies to positive reviews that sound personal and mention a detail from the review: [REVIEW].
+
+#083  Complaint email response
+A customer wrote: [COMPLAINT]. Draft a reply that apologises for their experience, explains what happened (facts: [FACTS]), offers [SOLUTION] and sets a clear next step.
+
+#084  FAQ page
+Write 15 FAQs with clear answers for my business covering ordering, delivery, payment, returns and support. Use my policies: [POLICIES].
+
+#085  Return policy in plain English
+Rewrite my return/refund policy in plain, friendly English without changing its meaning: [POLICY]. Add a 3-bullet summary at the top.
+
+#086  Canned responses
+Create 10 saved-reply templates for my inbox: order status, delay, wrong item, refund approved, refund declined (polite), out of stock, wholesale inquiry, thank-you, follow-up, closing a ticket.
+
+#087  Delay apology
+Write a proactive message to customers whose orders are delayed by [X DAYS] because of [REASON], with the new date and an optional goodwill gesture [OFFER].
+
+#088  Difficult customer de-escalation
+A customer is angry and says: [MESSAGE]. Suggest a de-escalating reply and 3 phrases to avoid.
+
+#089  Onboarding guide
+Write a short 'getting started' guide for new customers of [PRODUCT/SERVICE] in 5 steps, with common mistakes to avoid.
+
+#090  Support chatbot instructions
+Write clear instructions for a website chat assistant answering questions about my business: tone, what it can answer (from this FAQ: [FAQ]), when to hand over to a human and what it must never promise.
+
+#091  Feedback summary
+Here are recent customer comments: [PASTE]. Group them into themes, count how often each appears and suggest the top 3 improvements.
+
+#092  Service recovery plan
+We made a mistake: [MISTAKE] affecting [NUMBER] customers. Write a short plan: message to customers, fix, prevention step and internal note.
+
+#093  Loyalty thank-you note
+Write a handwritten-style thank-you note to include in orders, under 40 words, in my brand voice. Give 5 variations.
+
+#094  Review request timing
+Suggest when and how to ask for reviews in my customer journey, with a message for each moment (after delivery, after first result, after repeat purchase).
+
+#095  Customer satisfaction survey
+Write a 6-question satisfaction survey (mix of rating and open questions) that takes under 2 minutes.
+
+#096  Policy update message
+Write a clear notice about our updated [POLICY] effective [DATE], summarising what changes for customers in 3 bullets.
+
+#097  Help-centre article
+Write a help article titled '[TITLE]' with short steps, screenshots placeholders and a 'still stuck?' section.
+
+#098  Response time promise
+Help me write a realistic customer service promise (response times, channels, hours) for a business with [TEAM SIZE] people.
+
+#099  Tone check
+Check this customer message for tone. Make it warmer and clearer without changing the facts: [MESSAGE].
+
+#100  Lost customer interview
+Write a short, friendly message asking a customer who stopped buying for 2 minutes of honest feedback, plus 4 questions.
+
+======================================================================
+WEBSITE & SEO COPY
+======================================================================
+
+#101  Homepage copy
+Write homepage copy for my business: headline (max 10 words), sub-headline, 3 benefit sections, social proof placeholder, how it works in 3 steps and a final call to action.
+
+#102  About page
+Write an About page that tells our story ([STORY NOTES]), why we do this, who we serve and what customers can expect. Warm, specific, under 350 words.
+
+#103  Service page
+Write a service page for [SERVICE]: who it's for, problems it solves, what's included, process, FAQ and call to action. Include the phrase '[KEYWORD]' naturally 2-3 times.
+
+#104  Product description
+Write a product description for [PRODUCT] with: one-line hook, 4 benefit bullets, details (size, materials, use: [DETAILS]) and a reassurance line about shipping/returns.
+
+#105  Keyword ideas
+List 25 search phrases my customers might type when looking for [PRODUCT/SERVICE], grouped by intent: learning, comparing, buying, local. I'll check volumes in a keyword tool.
+
+#106  Blog post outline
+Create an outline for a helpful blog post targeting '[KEYWORD]': title options, intro hook, H2/H3 headings, key points, FAQ section and internal link ideas.
+
+#107  Full blog post draft
+Write a 900-word blog post from this outline: [OUTLINE]. Clear, practical, with examples; avoid filler and keyword stuffing. Flag any facts I should verify.
+
+#108  Meta titles and descriptions
+Write SEO titles (max 60 characters) and meta descriptions (max 155 characters) for these pages: [PAGES].
+
+#109  Local SEO description
+Write a Google Business Profile description (max 750 characters) for my business in [CITY], plus 10 service keywords and 5 post ideas.
+
+#110  Landing page for an ad
+Write a focused landing page for this ad: [AD TEXT]. One goal ([GOAL]), matching headline, 3 benefits, proof, short form and FAQ.
+
+#111  Call-to-action buttons
+Give me 20 button texts for [ACTION] that are specific and benefit-led (max 4 words).
+
+#112  Page clarity review
+Review this web page copy as a first-time visitor. What's unclear, what's missing, what would stop you buying? Then rewrite the top section: [COPY].
+
+#113  Category page intro
+Write a 120-word intro for my [CATEGORY] collection page that helps shoppers choose and includes '[KEYWORD]' once.
+
+#114  Comparison page
+Write an honest comparison page '[MY PRODUCT] vs [ALTERNATIVE TYPE]' explaining who each option suits best, with a table.
+
+#115  Image alt text
+Write descriptive alt text (max 125 characters) for these product images: [DESCRIPTIONS].
+
+#116  Internal linking plan
+Here are my page titles: [LIST]. Suggest which pages should link to which, with anchor text.
+
+#117  Pillar content plan
+Plan a topic cluster around '[MAIN TOPIC]': 1 pillar page and 8 supporting articles with titles and target questions.
+
+#118  Testimonials page
+Organise these testimonials into a page with headings by result or customer type and short intros: [TESTIMONIALS].
+
+#119  Accessibility-friendly copy
+Rewrite this page in plain language (reading age about 12) without losing meaning: [COPY].
+
+#120  404 and thank-you pages
+Write friendly copy for my 404 page and order thank-you page that keep visitors engaged with 2-3 helpful links.
+
+======================================================================
+PRODUCT & OFFER CREATION
+======================================================================
+
+#121  Digital product ideas
+Based on questions my customers ask ([QUESTIONS]), suggest 10 digital products (templates, guides, checklists, mini-courses) I could create, with format, price range to test and effort.
+
+#122  Offer validation
+Before I build [IDEA], give me 7 cheap ways to test demand in 2 weeks and what result would mean 'go' or 'stop'.
+
+#123  Course outline
+Create a mini-course outline for [TOPIC] for [AUDIENCE]: 5 modules, 3 lessons each, one action per lesson and a final project.
+
+#124  Workshop plan
+Plan a 90-minute workshop on [TOPIC]: agenda with timings, activities, slides outline and a follow-up offer.
+
+#125  Product naming
+Give me 20 name ideas for [PRODUCT] that are easy to say, hint at the benefit and work as a domain/handle. Mark your top 5.
+
+#126  Feature to benefit
+Turn this list of features into customer benefits and emotional outcomes: [FEATURES].
+
+#127  Membership idea
+Design a simple monthly membership for my audience: what members get each month, price tiers to test, and how to keep it manageable for a small team.
+
+#128  Ebook outline
+Outline a 30-page ebook on [TOPIC] with chapter titles, key points per chapter and a worksheet idea for each.
+
+#129  Checklist creation
+Create a printable checklist for [TASK] with 15-25 clear steps grouped into phases.
+
+#130  Template content
+I'm making a [TEMPLATE TYPE] for [AUDIENCE]. List the sections, fields and example entries it should include to be genuinely useful.
+
+#131  Bonus ideas
+Suggest 8 low-effort bonuses that would make [PRODUCT] more valuable to buyers without discounting.
+
+#132  Service productisation
+Turn my custom service [SERVICE] into a fixed-scope package: name, deliverables, timeline, limits, intake questions.
+
+#133  Beta launch plan
+Plan a beta launch of [PRODUCT] with 10-20 testers: how to recruit, what to ask, how to collect testimonials and what to fix before full launch.
+
+#134  Product FAQ
+Write 10 FAQs for [PRODUCT] that answer real buying concerns (compatibility, delivery, refunds, who it's for).
+
+#135  Packaging insert
+Write the text for a small insert card for [PRODUCT]: thank you, how to use, care tips and a QR-code call to action placeholder.
+
+#136  Customer onboarding email for a product
+Write the first email a buyer receives after purchasing [DIGITAL PRODUCT]: access link placeholder, quick-start steps and support info.
+
+#137  Price testing plan
+Suggest a simple, fair way to test prices for [PRODUCT] over 6 weeks and what data to record in a spreadsheet.
+
+#138  Product roadmap
+Given my current products ([LIST]) and customer requests ([REQUESTS]), suggest a 6-month roadmap with priorities and why.
+
+#139  Quality checklist
+Create a quality-control checklist for [PRODUCT] before it ships or goes live.
+
+#140  Kill-or-keep review
+Here's the sales and effort data for my products: [DATA]. Help me decide what to keep, improve, bundle or retire.
+
+======================================================================
+OPERATIONS, SOPS & PRODUCTIVITY
+======================================================================
+
+#141  Write an SOP
+Turn this process into a step-by-step standard operating procedure with purpose, tools needed, steps, checks and who is responsible: [PROCESS NOTES].
+
+#142  Weekly planning
+Here are my tasks for the week: [TASKS]. Sort them into must-do / should-do / delegate / drop, and propose a realistic schedule for [HOURS] hours.
+
+#143  Meeting agenda
+Create a 30-minute agenda for a meeting about [TOPIC] with timings, desired decisions and pre-reading.
+
+#144  Meeting notes to actions
+Turn these messy meeting notes into a summary, decisions made, and an action list with owner and due date: [NOTES].
+
+#145  Automation ideas
+Here's how my week goes: [DESCRIPTION]. Suggest 10 tasks I could automate or template, and the type of tool that could help (no paid tool needed).
+
+#146  Onboarding checklist for new hire
+Create a first-week onboarding checklist for a new [ROLE]: accounts, training, people to meet, first tasks.
+
+#147  Supplier email
+Write a professional email to my supplier [SUPPLIER] about [ISSUE: delay/price/quality], asking for [REQUEST] by [DATE].
+
+#148  Inventory reorder rule
+Explain in simple terms how to set a reorder point for [PRODUCT] using average daily sales and supplier lead time, with a spreadsheet formula.
+
+#149  Daily shutdown routine
+Design a 10-minute end-of-day routine for a small business owner to close open loops and plan tomorrow.
+
+#150  Decision matrix
+Help me decide between [OPTION A], [OPTION B] and [OPTION C] with a weighted decision matrix. Ask me for the criteria weights first.
+
+#151  Email inbox triage
+Here are subject lines of my unread emails: [LIST]. Group them by urgency and suggest a quick reply or action for each.
+
+#152  Job-to-tools map
+List the recurring jobs in my business and suggest a simple tool or template for each (spreadsheet, calendar, form, checklist).
+
+#153  Risk checklist
+List the main operational risks for a business like mine (suppliers, data, payments, key person, season) and one prevention step for each.
+
+#154  Project plan
+Create a project plan for [PROJECT] with phases, tasks, dependencies, owner and dates, in a table I can paste into a spreadsheet.
+
+#155  Policy draft
+Draft a simple internal policy for [TOPIC: e.g. remote work, refunds, social media use] in plain language for a team of [SIZE]. Note it should be reviewed by a professional.
+
+#156  Time audit
+Here's how I spent my time last week: [LOG]. Show where time leaks, and give me 3 changes for next week.
+
+#157  Customer order workflow
+Map my order process from purchase to delivery and suggest where errors happen and how to prevent them.
+
+#158  Quarterly goals
+Help me set 3 quarterly goals with measurable results and the 3 weekly habits that move each one forward.
+
+#159  Delegation brief
+Write a clear brief to delegate [TASK] to a freelancer/VA: outcome, steps, examples, deadline, quality checks, budget placeholder.
+
+#160  Spreadsheet formula helper
+I have a spreadsheet with columns [COLUMNS]. Write the formula to [GOAL] for Google Sheets and Excel, and explain it in one sentence.
+
+======================================================================
+HIRING & TEAM
+======================================================================
+
+#161  Job description
+Write a clear, inclusive job description for a [ROLE] at my business: about us, responsibilities, must-haves, nice-to-haves, pay range placeholder, how to apply.
+
+#162  Interview questions
+Write 12 interview questions for a [ROLE], including 4 behavioural questions and a short practical task, plus what a good answer looks like.
+
+#163  Candidate scorecard
+Create a simple scorecard to compare candidates for [ROLE] on 5 criteria with a 1-5 scale and descriptions for 1, 3 and 5.
+
+#164  Rejection email
+Write a kind, brief rejection email for a candidate who interviewed for [ROLE].
+
+#165  Offer email
+Write a warm job offer email for [NAME] for [ROLE] with start date, key terms placeholders and next steps. Note: final terms should be checked locally.
+
+#166  Freelancer brief
+Write a project brief to hire a freelancer for [PROJECT]: background, deliverables, timeline, budget placeholder, how to apply.
+
+#167  Team update
+Write a short weekly team update covering wins, priorities and one thank-you, from these notes: [NOTES].
+
+#168  Feedback conversation
+Help me prepare a constructive feedback conversation with a team member about [ISSUE]: opening, specific example, impact, question, agreed next step.
+
+#169  Training plan
+Create a 30-day training plan for a new [ROLE] with weekly goals and simple checks.
+
+#170  Team values
+Suggest 5 team values for my business with a one-line description and an example behaviour for each.
+
+#171  Recognition ideas
+Give me 15 low-cost ways to recognise and thank team members.
+
+#172  Role clarity
+Write a RACI-style responsibility table for these tasks and people: [TASKS], [PEOPLE].
+
+#173  1:1 meeting template
+Create a 1:1 meeting template with 6 questions for a manager and team member.
+
+#174  Exit interview
+Write 8 respectful exit interview questions.
+
+#175  Remote work guidelines
+Write simple remote collaboration guidelines for a small team: availability, communication channels, response times, meetings.
+
+#176  Internship plan
+Plan a 6-week internship for a student helping with [AREA]: weekly projects, mentoring time and a final presentation.
+
+#177  Performance goals
+Turn these vague expectations into 4 measurable goals for a [ROLE]: [EXPECTATIONS].
+
+#178  Handbook outline
+Outline a short team handbook for a business of [SIZE] people (to be reviewed by a professional).
+
+#179  Volunteer or ambassador program
+Design a brand ambassador program for loyal customers: who qualifies, what they do, what they get.
+
+#180  Conflict mediation
+Two team members disagree about [ISSUE]. Give me a fair process to discuss it and reach an agreement.
+
+======================================================================
+PLANNING, NUMBERS & DECISIONS
+======================================================================
+
+#181  Explain my numbers
+Here are my monthly figures: revenue [X], costs [Y], customers [Z]. Explain in plain language what they show and 3 questions I should investigate. (Not financial advice - just analysis.)
+
+#182  Break-even calculation
+My fixed costs are [AMOUNT] per month, my price is [PRICE] and my cost per unit is [COST]. Walk me through the break-even point step by step and show the spreadsheet formula.
+
+#183  Pricing calculator logic
+Help me build a pricing formula in a spreadsheet for [PRODUCT] including materials, time at [RATE]/hour, fees [%] and target margin [%].
+
+#184  Scenario planning
+Create best / expected / worst-case scenarios for next quarter if sales are [AMOUNT] and costs [AMOUNT]. Show what changes in each and early warning signs.
+
+#185  Cash-flow checklist
+Give me a monthly cash-flow checklist for a small business: what to review, red flags and simple actions. (General education, not financial advice.)
+
+#186  SWOT analysis
+Do a SWOT analysis of my business using my profile and these notes: [NOTES]. Then suggest 3 actions that use strengths to grab opportunities.
+
+#187  Goal breakdown
+My yearly goal is [GOAL]. Break it into quarterly milestones, monthly targets and weekly actions.
+
+#188  KPI dashboard design
+Suggest 8 KPIs for my business, how to calculate each in a spreadsheet and a simple layout for a one-page dashboard.
+
+#189  Should I hire?
+Help me think through whether to hire for [ROLE]: costs to consider, workload evidence, risks and a trial option. Ask me questions first.
+
+#190  Expansion idea review
+I'm considering [NEW LOCATION/CHANNEL/PRODUCT]. List what I need to know, the costs to estimate and a small test before committing.
+
+#191  Pre-mortem
+Imagine [PROJECT] failed 6 months from now. List the 10 most likely reasons and a prevention step for each.
+
+#192  Customer lifetime value
+Explain how to estimate customer lifetime value with my data ([AVERAGE ORDER], [ORDERS PER YEAR], [YEARS]) and why it matters for marketing spend.
+
+#193  Expense review
+Here are my recurring expenses: [LIST]. Group them, flag ones to question and suggest cheaper alternatives to research.
+
+#194  Annual review
+Guide me through an end-of-year business review: 12 questions covering wins, numbers, customers, team, lessons and next year's focus.
+
+#195  Grant or funding research brief
+Write a list of questions and search terms I can use to find small-business grants or programs for [TYPE OF BUSINESS] in [COUNTRY]. Don't invent specific programs.
+
+#196  Business plan summary
+Write a one-page business summary: problem, solution, customers, model, traction (use only what I give you: [FACTS]), goals and needs.
+
+#197  Prioritisation (ICE)
+Score these ideas with ICE (impact, confidence, ease, 1-10) and rank them: [IDEAS]. Explain the top choice.
+
+#198  Negotiation prep
+Help me prepare to negotiate [DEAL] with [PARTY]: my goals, walk-away point, their likely interests, 3 trade-offs I can offer.
+
+#199  Monthly CEO hour
+Create a 60-minute monthly 'CEO hour' agenda for a solo owner to review numbers, customers, marketing and next month's priorities.
+
+#200  Explain like I'm new
+Explain [BUSINESS CONCEPT, e.g. gross margin] in simple terms with an example from a business like mine and how to track it.
+
+FOLLOW-UP PROMPTS
+F1  Make it shorter: Cut this by 40% without losing the key message.
+F2  Make it more specific: Replace every vague phrase with a concrete detail or example from my business profile.
+F3  Change the tone: Rewrite this in a [warmer / more premium / more playful / more direct] tone.
+F4  Give me options: Give me 3 different versions: safe, bold and unusual.
+F5  Ask me first: Before you answer, ask me up to 5 questions that would make your answer much better.
+F6  Critique it: Act as a sceptical customer. What would make you NOT buy after reading this? Then fix it.
+F7  Format it: Put this into a table / checklist / bullet list I can paste into a spreadsheet or doc.
+F8  Check facts: List every claim in this text that I need to verify or that could be seen as a promise.
+F9  Reading level: Rewrite this for a reading age of about 12 - short sentences, everyday words.
+F10  Next step: What is the single most useful next step I can take in 30 minutes based on this?
